@@ -20,3 +20,10 @@ __pycache__/
 .pytest_cache/
 .Rhistory
 Icon?
+
+# outside the DTS-only scope; kept on disk, not in this repo
+credit_monetary/
+r_star/
+sample_code/
+data/derived/interest_expense_monthly.csv
+data/derived/interest_bills_est_monthly.csv
