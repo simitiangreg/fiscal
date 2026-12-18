@@ -1,0 +1,22 @@
+# secrets
+credit_monetary/fred_api_key.txt
+.claude/settings.local.json
+.env
+
+# personal application files
+sample_code/yale_budget_lab/
+
+# third-party material that can't be republished
+archive/socgen/
+# ICE BofA spreads come from FRED under a licence that bars redistribution;
+# fred_pull.py rebuilds these locally
+credit_monetary/fred_data/
+credit_monetary/macro_panel_monthly.csv
+
+# OS / tool junk
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.Rhistory
+Icon?

@@ -1,0 +1,318 @@
+[
+  {
+    "old": "Customs and Certain Excise Taxes",
+    "canonical": "DHS - Customs Duties, Taxes, and Fees"
+  },
+  {
+    "old": "DHS - Customs and Certain Excise Taxes",
+    "canonical": "DHS - Customs Duties, Taxes, and Fees"
+  },
+  {
+    "old": "Transportation Security Admin. (DHS)",
+    "canonical": "DHS - Transportation Security Admn (TSA)"
+  },
+  {
+    "old": "Air Transport Security Fees",
+    "canonical": "DHS - Transportation Security Admn (TSA)"
+  },
+  {
+    "old": "Unemployment Insurance Benefits",
+    "canonical": "DOL - Unemployment Benefits"
+  },
+  {
+    "old": "Fed. Highway Administration programs",
+    "canonical": "DOT - Federal Highway Administration"
+  },
+  {
+    "old": "USDA - Other Farm Service",
+    "canonical": "Dept of Agriculture (USDA) - misc"
+  },
+  {
+    "old": "Agriculture",
+    "canonical": "Dept of Agriculture (USDA) - misc"
+  },
+  {
+    "old": "Defense Vendor Payments (EFT)",
+    "canonical": "Dept of Defense (DoD) - misc"
+  },
+  {
+    "old": "Dept of Defense (DoD)",
+    "canonical": "Dept of Defense (DoD) - misc"
+  },
+  {
+    "old": "Education Department programs",
+    "canonical": "Dept of Education (ED)"
+  },
+  {
+    "old": "Energy Department programs",
+    "canonical": "Dept of Energy (DOE)"
+  },
+  {
+    "old": "Health and Human Services Grants (misc)",
+    "canonical": "Dept of Health & Human Serv (HHS) - misc"
+  },
+  {
+    "old": "Dept of Health & Human Serv (HHS) - Misc",
+    "canonical": "Dept of Health & Human Serv (HHS) - misc"
+  },
+  {
+    "old": "Housing and Urban Development programs",
+    "canonical": "Dept of Housing & Urban Dev (HUD) - misc"
+  },
+  {
+    "old": "Justice Department programs",
+    "canonical": "Dept of Justice (DOJ)"
+  },
+  {
+    "old": "Labor Dept. prgms (excl. unemployment)",
+    "canonical": "Dept of Labor (DOL) - misc"
+  },
+  {
+    "old": "State Department",
+    "canonical": "Dept of State (DOS)"
+  },
+  {
+    "old": "Dept of Transportation (DOT) - Misc",
+    "canonical": "Dept of Transportation (DOT) - misc"
+  },
+  {
+    "old": "DOT - Office of the Secretary",
+    "canonical": "Dept of Transportation (DOT) - misc"
+  },
+  {
+    "old": "Veterans Affairs programs",
+    "canonical": "Dept of Veterans Affairs (VA)"
+  },
+  {
+    "old": "Veterans Affairs Programs",
+    "canonical": "Dept of Veterans Affairs (VA)"
+  },
+  {
+    "old": "Military Active Duty Pay (EFT)",
+    "canonical": "DoD - Military Active Duty Pay"
+  },
+  {
+    "old": "GSA programs",
+    "canonical": "General Services Administration (GSA)"
+  },
+  {
+    "old": "GSA Programs",
+    "canonical": "General Services Administration (GSA)"
+  },
+  {
+    "old": "Medicaid",
+    "canonical": "HHS - Grants to States for Medicaid"
+  },
+  {
+    "old": "Marketplace Payments",
+    "canonical": "HHS - Marketplace Payments"
+  },
+  {
+    "old": "HHS - Payments to States",
+    "canonical": "HHS - Payments to Children and Families"
+  },
+  {
+    "old": "Temporary Assistance for Needy Families (HHS)",
+    "canonical": "HHS - Temp Assistance for Needy Families"
+  },
+  {
+    "old": "Foreign Deposits, Military Sales",
+    "canonical": "IAP - Foreign Military Sales"
+  },
+  {
+    "old": "Foreign Military Sales Program",
+    "canonical": "IAP - Foreign Military Sales"
+  },
+  {
+    "old": "IAP - Agency for Int'l Development (AID)",
+    "canonical": "IAP - USAID"
+  },
+  {
+    "old": "Interntl Security Assistance (DSCA)",
+    "canonical": "Int'l Assistance Programs (IAP) - misc"
+  },
+  {
+    "old": "Interest recd from T&L Depositaries",
+    "canonical": "Interest recd from cash investments"
+  },
+  {
+    "old": "U.S. District Courts (net)",
+    "canonical": "Judicial Branch - Courts"
+  },
+  {
+    "old": "Medicare Advantage - Part C&D Payments",
+    "canonical": "Medicare"
+  },
+  {
+    "old": "Medicare and Other CMS Payments",
+    "canonical": "Medicare"
+  },
+  {
+    "old": "HHS - Federal Hospital Insr Trust Fund",
+    "canonical": "Medicare"
+  },
+  {
+    "old": "HHS - Federal Supple Med Insr Trust Fund",
+    "canonical": "Medicare"
+  },
+  {
+    "old": "HHS - Medicare Prescription Drugs",
+    "canonical": "Medicare"
+  },
+  {
+    "old": "NASA programs",
+    "canonical": "NASA"
+  },
+  {
+    "old": "Federal Employees Insurance Payments",
+    "canonical": "OPM - Federal Employee Insurance Payment"
+  },
+  {
+    "old": "Social Security Benefits (EFT)",
+    "canonical": "SSA - Benefits Payments"
+  },
+  {
+    "old": "Deposits by States",
+    "canonical": "State Unemployment Insurance Deposits"
+  },
+  {
+    "old": "IRS Tax Refunds Business (EFT)",
+    "canonical": "Taxes - Business Tax Refunds (EFT)"
+  },
+  {
+    "old": "IRS Tax Refunds Individual (EFT)",
+    "canonical": "Taxes - Individual Tax Refunds (EFT)"
+  },
+  {
+    "old": "FTD's Received (Table IV)",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Cash FTD's Received (Table IV)",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Taxes - Withheld Individual/FICA",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Taxes - Corporate Income",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Taxes - Federal Unemployment (FUTA)",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Taxes - Miscellaneous Excise",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Taxes - Railroad Retirement",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Taxes - IRS Collected Estate, Gift, misc",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Taxes - Non Withheld Ind/SECA Electronic",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Taxes - Non Withheld Ind/SECA Other",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Taxes - Estate and Gift",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Individual Income and Employment Taxes, Not Withheld",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Estate and Gift Taxes",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Corporation Income Taxes",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Federal Unemployment Taxes",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Excise Taxes",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Individual Income Taxes",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Railroad Retirement Taxes",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Withheld Income and Employment Taxes",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Estate and Gift Taxes & Misc IRS Rcpts.",
+    "canonical": "Taxes - Total Receipts"
+  },
+  {
+    "old": "Food and Nutrition Service (misc)",
+    "canonical": "USDA - Child Nutrition"
+  },
+  {
+    "old": "Commodity Credit Corporation programs",
+    "canonical": "USDA - Commodity Credit Corporation"
+  },
+  {
+    "old": "Federal Crop Ins. Corp.",
+    "canonical": "USDA - Federal Crop Insurance Corp Fund"
+  },
+  {
+    "old": "USDA - Loan Payments",
+    "canonical": "USDA - Rural Services"
+  },
+  {
+    "old": "USDA - Loan Repayments",
+    "canonical": "USDA - Rural Services"
+  },
+  {
+    "old": "Agriculture Loan Repayments (misc)",
+    "canonical": "USDA - Rural Services"
+  },
+  {
+    "old": "Food Stamps",
+    "canonical": "USDA - Supp Nutrition Assist Prog (SNAP)"
+  },
+  {
+    "old": "Supple. Nutrition Assist. Program (SNAP)",
+    "canonical": "USDA - Supp Nutrition Assist Prog (SNAP)"
+  },
+  {
+    "old": "Other Withdrawals",
+    "canonical": "Unclassified"
+  },
+  {
+    "old": "Other Deposits",
+    "canonical": "Unclassified - Deposits"
+  },
+  {
+    "old": "Postal Service Money Orders and Other",
+    "canonical": "United States Postal Service (USPS)"
+  },
+  {
+    "old": "Postal Service",
+    "canonical": "United States Postal Service (USPS)"
+  },
+  {
+    "old": "Change in Balance of Uncollected Funds (closing balance $...)",
+    "canonical": "Change in Balance of Uncollected Funds"
+  }
+]

@@ -1,0 +1,32 @@
+Warning messages:
+1: package 'tis' was built under R version 4.3.3 
+2: package 'mFilter' was built under R version 4.3.3 
+3: package 'nloptr' was built under R version 4.3.3 
+4: package 'openxlsx' was built under R version 4.3.3 
+[1] "Stage 1: xi.00 from HP trend in log output"
+[1] "Fixing phi at 0"
+[1] "Stage 1: Initializing covariance matrix"
+[1] "Stage 1, calculate.covariance: The terminal conditions in nloptr are"
+[1] "NLOPT_XTOL_REACHED: Optimization stopped because xtol_rel or xtol_abs (above) was reached."
+[1] "Stage 1: The terminal conditions in nloptr are"
+[1] "NLOPT_XTOL_REACHED: Optimization stopped because xtol_rel or xtol_abs (above) was reached."
+[1] "Stage 2: xi.00 from HP trend in log output"
+[1] "Stage 2 initial IS: NLS without phi"
+[1] "Fixing phi at 0"
+[1] "Stage 2: Initializing covariance matrix"
+[1] "Stage 2, calculate.covariance: The terminal conditions in nloptr are"
+[1] "NLOPT_XTOL_REACHED: Optimization stopped because xtol_rel or xtol_abs (above) was reached."
+[1] "Stage 2: The terminal conditions in nloptr are"
+[1] "NLOPT_FTOL_REACHED: Optimization stopped because ftol_rel or ftol_abs (above) was reached."
+[1] "Stage 3: xi.00 from HP trend in log output"
+[1] "Stage 3 initial IS: OLS without phi"
+[1] "Setting a lower bound on b_2 of 0.025"
+[1] "Setting an upper bound on a_3 of -0.0025"
+[1] "Fixing phi at 0"
+[1] "Stage 3: Initializing covariance matrix"
+[1] "Stage 3, calculate.covariance: The terminal conditions in nloptr are"
+[1] "NLOPT_XTOL_REACHED: Optimization stopped because xtol_rel or xtol_abs (above) was reached."
+[1] "Stage 3: The terminal conditions in nloptr are"
+[1] "NLOPT_FTOL_REACHED: Optimization stopped because ftol_rel or ftol_abs (above) was reached."
+lambda.g 0.03714755 lambda.z 0.0158381 
+theta stage3: 1.6203 -0.6895 -0.0463 0.6087 0.1878 0.3409 1.1914 0.5884 0 0.9782 

@@ -1,0 +1,14 @@
+category,label,comparable_from,date,reason
+tax_receipts,Tax receipts (all),,2012-10-01,"Table IV line re-spelled ('FTD's Received' -> 'Cash FTD's Received'); stitched, ratio 0.98"
+tax_receipts,Tax receipts (all),,2023-02-14,"Table IV detail relocated into Table II and non-withheld split by channel; sum is invariant, sub-lines are not"
+tariffs,Customs duties (tariffs),,2020-05-11,"renamed 'DHS - Customs and Certain Excise Taxes'; stitched, ratio 0.83 in COVID window"
+health,Health (Medicare + Medicaid),,2020-03-09,Medicare re-cut into trust-fund lines; Part C moved inside SMI. CMS COVID advance payments inflate Mar-Jun 2020
+medicare,Medicare,,2020-03-09,as health
+veterans,Veterans (VA programs + benefits),,2020-01-13,"VA benefits split out of VA programs; summed here, ratio 0.81 at the seam"
+defense_vendor,Defense vendor payments / DoD misc,,2023-10-02,renamed from Defense Vendor Payments (EFT) and absorbed DoD activity previously in the residual; ratio 1.27 raw
+defense_pay_retirement,"Military pay, retirement, health",2024-10-01,2023-10-02,pay and retirement first reported as daily lines (previously inside Other Withdrawals)
+defense_pay_retirement,"Military pay, retirement, health",2024-10-01,2024-10-01,DoD - Health carved out of DoD misc
+defense_total,Defense (all DoD lines),2024-10-01,2023-10-02,+~700 $M/day of pay and retirement moved out of the residual; ~$175B/yr step is reclassification
+defense_total,Defense (all DoD lines),2024-10-01,2024-10-01,DoD - Health carved out of DoD misc (+~123 $M/day)
+tax_refunds,"Tax refunds (individual + business, EFT)",,2022-10-04,EIP and advance CTC rolled into individual refunds (unmapped before; see register A3)
+residual,Residual (Other / Unclassified),,2023-10-02,"Other Withdrawals -> Unclassified; dozens of lines carved out, residual steps down by design"

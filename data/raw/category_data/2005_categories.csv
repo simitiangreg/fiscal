@@ -1,0 +1,2491 @@
+record_date,transaction_catg,transaction_type,transaction_today_amt
+2005-10-03,Agriculture Loan Repayments (misc),Deposits,62
+2005-10-03,Food Stamps,Withdrawals,133
+2005-10-03,GSA programs,Withdrawals,312
+2005-10-03,Health and Human Services Grants (misc),Withdrawals,217
+2005-10-03,Housing and Urban Development programs,Withdrawals,1990
+2005-10-03,Interest on Treasury Securities,Withdrawals,525
+2005-10-03,Medicaid,Withdrawals,974
+2005-10-03,Justice Department programs,Withdrawals,9
+2005-10-03,Postal Service Money Orders and Other,Withdrawals,228
+2005-10-03,Fed. Highway Administration programs,Withdrawals,166
+2005-10-03,Medicare,Withdrawals,951
+2005-10-03,Other Withdrawals,Withdrawals,9469
+2005-10-03,Veterans Affairs programs,Withdrawals,88
+2005-10-03,NASA programs,Withdrawals,0
+2005-10-03,Temporary Assistance for Needy Families (HHS),Withdrawals,57
+2005-10-03,Social Security Benefits (EFT),Withdrawals,21187
+2005-10-03,Unemployment Insurance Benefits,Withdrawals,109
+2005-10-03,FTD's Received (Table IV),Deposits,18223
+2005-10-03,Energy Department programs,Withdrawals,85
+2005-10-03,Food and Nutrition Service (misc),Withdrawals,135
+2005-10-03,Federal Salaries (EFT),Withdrawals,525
+2005-10-03,Housing and Urban Development programs,Deposits,34
+2005-10-03,Customs and Certain Excise Taxes,Deposits,127
+2005-10-03,Labor Dept. prgms (excl. unemployment),Withdrawals,79
+2005-10-03,Deposits by States,Deposits,14
+2005-10-03,Education Department programs,Deposits,126
+2005-10-03,Energy Department programs,Deposits,60
+2005-10-03,Estate and Gift Taxes,Deposits,74
+2005-10-03,"Foreign Deposits, Military Sales",Deposits,434
+2005-10-03,Federal Reserve Earnings,Deposits,0
+2005-10-03,Defense Vendor Payments (EFT),Withdrawals,253
+2005-10-03,"Individual Income and Employment Taxes, Not Withheld",Deposits,353
+2005-10-03,Postal Service,Deposits,375
+2005-10-03,Commodity Credit Corporation programs,Deposits,61
+2005-10-03,Justice Department programs,Deposits,3
+2005-10-03,Education Department programs,Withdrawals,233
+2005-10-03,Interest recd from T&L Depositaries,Deposits,11
+2005-10-03,Federal Employees Insurance Payments,Withdrawals,108
+2005-10-03,Change in Balance of Uncollected Funds (closing balance $ 37),Deposits,21
+2005-10-03,Other Deposits,Deposits,116
+2005-10-03,Commodity Credit Corporation programs,Withdrawals,187
+2005-10-04,Temporary Assistance for Needy Families (HHS),Withdrawals,105
+2005-10-04,GSA programs,Withdrawals,38
+2005-10-04,Food Stamps,Withdrawals,87
+2005-10-04,Medicaid,Withdrawals,591
+2005-10-04,Health and Human Services Grants (misc),Withdrawals,438
+2005-10-04,Medicare,Withdrawals,1287
+2005-10-04,Postal Service Money Orders and Other,Withdrawals,174
+2005-10-04,Social Security Benefits (EFT),Withdrawals,0
+2005-10-04,FTD's Received (Table IV),Deposits,2175
+2005-10-04,Fed. Highway Administration programs,Withdrawals,109
+2005-10-04,NASA programs,Withdrawals,5
+2005-10-04,Commodity Credit Corporation programs,Deposits,57
+2005-10-04,Other Withdrawals,Withdrawals,3047
+2005-10-04,Veterans Affairs programs,Withdrawals,83
+2005-10-04,Unemployment Insurance Benefits,Withdrawals,158
+2005-10-04,Federal Salaries (EFT),Withdrawals,123
+2005-10-04,Food and Nutrition Service (misc),Withdrawals,69
+2005-10-04,Labor Dept. prgms (excl. unemployment),Withdrawals,18
+2005-10-04,Housing and Urban Development programs,Withdrawals,147
+2005-10-04,Justice Department programs,Withdrawals,20
+2005-10-04,Energy Department programs,Withdrawals,49
+2005-10-04,Education Department programs,Deposits,200
+2005-10-04,Energy Department programs,Deposits,16
+2005-10-04,Estate and Gift Taxes,Deposits,160
+2005-10-04,Federal Reserve Earnings,Deposits,0
+2005-10-04,"Foreign Deposits, Military Sales",Deposits,2
+2005-10-04,Housing and Urban Development programs,Deposits,32
+2005-10-04,Federal Employees Insurance Payments,Withdrawals,161
+2005-10-04,Defense Vendor Payments (EFT),Withdrawals,1720
+2005-10-04,Commodity Credit Corporation programs,Withdrawals,183
+2005-10-04,Agriculture Loan Repayments (misc),Deposits,49
+2005-10-04,Other Deposits,Deposits,65
+2005-10-04,Education Department programs,Withdrawals,210
+2005-10-04,"Individual Income and Employment Taxes, Not Withheld",Deposits,341
+2005-10-04,Customs and Certain Excise Taxes,Deposits,133
+2005-10-04,Interest recd from T&L Depositaries,Deposits,6
+2005-10-04,Interest on Treasury Securities,Withdrawals,-6
+2005-10-04,Change in Balance of Uncollected Funds (closing balance $ 129),Deposits,-92
+2005-10-04,Justice Department programs,Deposits,13
+2005-10-04,Postal Service,Deposits,565
+2005-10-04,Deposits by States,Deposits,25
+2005-10-05,Food Stamps,Withdrawals,82
+2005-10-05,GSA programs,Withdrawals,0
+2005-10-05,Health and Human Services Grants (misc),Withdrawals,241
+2005-10-05,Housing and Urban Development programs,Withdrawals,138
+2005-10-05,Interest on Treasury Securities,Withdrawals,3
+2005-10-05,Justice Department programs,Withdrawals,155
+2005-10-05,Medicaid,Withdrawals,704
+2005-10-05,Food and Nutrition Service (misc),Withdrawals,108
+2005-10-05,Social Security Benefits (EFT),Withdrawals,0
+2005-10-05,Unemployment Insurance Benefits,Withdrawals,103
+2005-10-05,Veterans Affairs programs,Withdrawals,53
+2005-10-05,FTD's Received (Table IV),Deposits,7692
+2005-10-05,Federal Salaries (EFT),Withdrawals,148
+2005-10-05,Medicare,Withdrawals,1384
+2005-10-05,Temporary Assistance for Needy Families (HHS),Withdrawals,25
+2005-10-05,NASA programs,Withdrawals,2
+2005-10-05,Labor Dept. prgms (excl. unemployment),Withdrawals,38
+2005-10-05,Postal Service Money Orders and Other,Withdrawals,171
+2005-10-05,Other Withdrawals,Withdrawals,2587
+2005-10-05,Energy Department programs,Withdrawals,67
+2005-10-05,Federal Employees Insurance Payments,Withdrawals,247
+2005-10-05,Fed. Highway Administration programs,Withdrawals,205
+2005-10-05,Deposits by States,Deposits,12
+2005-10-05,Education Department programs,Deposits,82
+2005-10-05,Energy Department programs,Deposits,-7
+2005-10-05,Estate and Gift Taxes,Deposits,117
+2005-10-05,Federal Reserve Earnings,Deposits,243
+2005-10-05,"Foreign Deposits, Military Sales",Deposits,11
+2005-10-05,Agriculture Loan Repayments (misc),Deposits,30
+2005-10-05,Housing and Urban Development programs,Deposits,22
+2005-10-05,Customs and Certain Excise Taxes,Deposits,94
+2005-10-05,Commodity Credit Corporation programs,Withdrawals,290
+2005-10-05,Postal Service,Deposits,473
+2005-10-05,Justice Department programs,Deposits,6
+2005-10-05,Interest recd from T&L Depositaries,Deposits,0
+2005-10-05,Change in Balance of Uncollected Funds (closing balance $ 127),Deposits,2
+2005-10-05,Commodity Credit Corporation programs,Deposits,31
+2005-10-05,"Individual Income and Employment Taxes, Not Withheld",Deposits,421
+2005-10-05,Education Department programs,Withdrawals,296
+2005-10-05,Defense Vendor Payments (EFT),Withdrawals,791
+2005-10-06,Commodity Credit Corporation programs,Deposits,49
+2005-10-06,Social Security Benefits (EFT),Withdrawals,0
+2005-10-06,Justice Department programs,Withdrawals,39
+2005-10-06,Unemployment Insurance Benefits,Withdrawals,86
+2005-10-06,Medicaid,Withdrawals,737
+2005-10-06,Labor Dept. prgms (excl. unemployment),Withdrawals,53
+2005-10-06,Postal Service Money Orders and Other,Withdrawals,169
+2005-10-06,Medicare,Withdrawals,935
+2005-10-06,Food and Nutrition Service (misc),Withdrawals,115
+2005-10-06,Federal Salaries (EFT),Withdrawals,141
+2005-10-06,Federal Employees Insurance Payments,Withdrawals,105
+2005-10-06,Other Withdrawals,Withdrawals,1741
+2005-10-06,Veterans Affairs programs,Withdrawals,162
+2005-10-06,NASA programs,Withdrawals,27
+2005-10-06,FTD's Received (Table IV),Deposits,1949
+2005-10-06,Interest on Treasury Securities,Withdrawals,2
+2005-10-06,Deposits by States,Deposits,20
+2005-10-06,Housing and Urban Development programs,Withdrawals,123
+2005-10-06,Temporary Assistance for Needy Families (HHS),Withdrawals,11
+2005-10-06,GSA programs,Withdrawals,87
+2005-10-06,"Foreign Deposits, Military Sales",Deposits,54
+2005-10-06,Estate and Gift Taxes,Deposits,117
+2005-10-06,"Individual Income and Employment Taxes, Not Withheld",Deposits,222
+2005-10-06,Federal Reserve Earnings,Deposits,0
+2005-10-06,Agriculture Loan Repayments (misc),Deposits,15
+2005-10-06,Housing and Urban Development programs,Deposits,1
+2005-10-06,Defense Vendor Payments (EFT),Withdrawals,723
+2005-10-06,Change in Balance of Uncollected Funds (closing balance $ 83),Deposits,44
+2005-10-06,Commodity Credit Corporation programs,Withdrawals,411
+2005-10-06,Energy Department programs,Withdrawals,80
+2005-10-06,Food Stamps,Withdrawals,81
+2005-10-06,Fed. Highway Administration programs,Withdrawals,201
+2005-10-06,Other Deposits,Deposits,62
+2005-10-06,Interest recd from T&L Depositaries,Deposits,5
+2005-10-06,Health and Human Services Grants (misc),Withdrawals,231
+2005-10-06,Education Department programs,Deposits,119
+2005-10-06,Customs and Certain Excise Taxes,Deposits,92
+2005-10-06,Energy Department programs,Deposits,3
+2005-10-06,Justice Department programs,Deposits,19
+2005-10-06,Postal Service,Deposits,431
+2005-10-06,Education Department programs,Withdrawals,314
+2005-10-07,Unemployment Insurance Benefits,Withdrawals,83
+2005-10-07,Fed. Highway Administration programs,Withdrawals,228
+2005-10-07,Postal Service Money Orders and Other,Withdrawals,210
+2005-10-07,Social Security Benefits (EFT),Withdrawals,0
+2005-10-07,Food Stamps,Withdrawals,94
+2005-10-07,Temporary Assistance for Needy Families (HHS),Withdrawals,83
+2005-10-07,Agriculture Loan Repayments (misc),Deposits,24
+2005-10-07,NASA programs,Withdrawals,4
+2005-10-07,Customs and Certain Excise Taxes,Deposits,104
+2005-10-07,Food and Nutrition Service (misc),Withdrawals,116
+2005-10-07,Medicare,Withdrawals,953
+2005-10-07,Other Withdrawals,Withdrawals,2034
+2005-10-07,Veterans Affairs programs,Withdrawals,120
+2005-10-07,Interest on Treasury Securities,Withdrawals,9
+2005-10-07,FTD's Received (Table IV),Deposits,5047
+2005-10-07,Commodity Credit Corporation programs,Deposits,55
+2005-10-07,Labor Dept. prgms (excl. unemployment),Withdrawals,45
+2005-10-07,Education Department programs,Deposits,102
+2005-10-07,Interest recd from T&L Depositaries,Deposits,0
+2005-10-07,Federal Reserve Earnings,Deposits,0
+2005-10-07,Housing and Urban Development programs,Withdrawals,124
+2005-10-07,"Foreign Deposits, Military Sales",Deposits,60
+2005-10-07,Housing and Urban Development programs,Deposits,11
+2005-10-07,Federal Salaries (EFT),Withdrawals,2447
+2005-10-07,Justice Department programs,Deposits,10
+2005-10-07,Energy Department programs,Withdrawals,84
+2005-10-07,Change in Balance of Uncollected Funds (closing balance $ 91),Deposits,-8
+2005-10-07,Defense Vendor Payments (EFT),Withdrawals,929
+2005-10-07,Federal Employees Insurance Payments,Withdrawals,140
+2005-10-07,Justice Department programs,Withdrawals,71
+2005-10-07,Other Deposits,Deposits,61
+2005-10-07,Estate and Gift Taxes,Deposits,34
+2005-10-07,Deposits by States,Deposits,16
+2005-10-07,GSA programs,Withdrawals,13
+2005-10-07,Medicaid,Withdrawals,929
+2005-10-07,Health and Human Services Grants (misc),Withdrawals,309
+2005-10-07,Energy Department programs,Deposits,11
+2005-10-07,Education Department programs,Withdrawals,321
+2005-10-07,Commodity Credit Corporation programs,Withdrawals,563
+2005-10-07,Postal Service,Deposits,390
+2005-10-07,"Individual Income and Employment Taxes, Not Withheld",Deposits,220
+2005-10-11,Postal Service Money Orders and Other,Withdrawals,400
+2005-10-11,Justice Department programs,Withdrawals,88
+2005-10-11,Medicaid,Withdrawals,813
+2005-10-11,Unemployment Insurance Benefits,Withdrawals,166
+2005-10-11,NASA programs,Withdrawals,7
+2005-10-11,Health and Human Services Grants (misc),Withdrawals,220
+2005-10-11,Social Security Benefits (EFT),Withdrawals,0
+2005-10-11,Education Department programs,Deposits,159
+2005-10-11,Other Withdrawals,Withdrawals,2531
+2005-10-11,Federal Salaries (EFT),Withdrawals,1521
+2005-10-11,Commodity Credit Corporation programs,Deposits,34
+2005-10-11,Medicare,Withdrawals,1116
+2005-10-11,Veterans Affairs programs,Withdrawals,130
+2005-10-11,Temporary Assistance for Needy Families (HHS),Withdrawals,214
+2005-10-11,Food and Nutrition Service (misc),Withdrawals,301
+2005-10-11,FTD's Received (Table IV),Deposits,9285
+2005-10-11,Federal Employees Insurance Payments,Withdrawals,253
+2005-10-11,Interest on Treasury Securities,Withdrawals,4
+2005-10-11,Labor Dept. prgms (excl. unemployment),Withdrawals,45
+2005-10-11,GSA programs,Withdrawals,44
+2005-10-11,Housing and Urban Development programs,Deposits,25
+2005-10-11,Federal Reserve Earnings,Deposits,0
+2005-10-11,Estate and Gift Taxes,Deposits,44
+2005-10-11,Justice Department programs,Deposits,9
+2005-10-11,"Individual Income and Employment Taxes, Not Withheld",Deposits,222
+2005-10-11,Deposits by States,Deposits,24
+2005-10-11,Interest recd from T&L Depositaries,Deposits,0
+2005-10-11,Change in Balance of Uncollected Funds (closing balance $ 46),Deposits,46
+2005-10-11,Education Department programs,Withdrawals,269
+2005-10-11,"Foreign Deposits, Military Sales",Deposits,5
+2005-10-11,Fed. Highway Administration programs,Withdrawals,220
+2005-10-11,Defense Vendor Payments (EFT),Withdrawals,922
+2005-10-11,Housing and Urban Development programs,Withdrawals,94
+2005-10-11,Customs and Certain Excise Taxes,Deposits,116
+2005-10-11,Agriculture Loan Repayments (misc),Deposits,18
+2005-10-11,Food Stamps,Withdrawals,308
+2005-10-11,Energy Department programs,Withdrawals,105
+2005-10-11,Commodity Credit Corporation programs,Withdrawals,761
+2005-10-11,Postal Service,Deposits,446
+2005-10-11,Other Deposits,Deposits,84
+2005-10-11,Energy Department programs,Deposits,8
+2005-10-12,Medicare,Withdrawals,1452
+2005-10-12,Postal Service Money Orders and Other,Withdrawals,256
+2005-10-12,Social Security Benefits (EFT),Withdrawals,4302
+2005-10-12,Interest on Treasury Securities,Withdrawals,3
+2005-10-12,Veterans Affairs programs,Withdrawals,47
+2005-10-12,Temporary Assistance for Needy Families (HHS),Withdrawals,137
+2005-10-12,Customs and Certain Excise Taxes,Deposits,142
+2005-10-12,Food and Nutrition Service (misc),Withdrawals,145
+2005-10-12,Fed. Highway Administration programs,Withdrawals,127
+2005-10-12,Agriculture Loan Repayments (misc),Deposits,24
+2005-10-12,NASA programs,Withdrawals,98
+2005-10-12,Other Withdrawals,Withdrawals,1281
+2005-10-12,Unemployment Insurance Benefits,Withdrawals,134
+2005-10-12,FTD's Received (Table IV),Deposits,3377
+2005-10-12,Medicaid,Withdrawals,1384
+2005-10-12,Commodity Credit Corporation programs,Deposits,23
+2005-10-12,Food Stamps,Withdrawals,141
+2005-10-12,Labor Dept. prgms (excl. unemployment),Withdrawals,47
+2005-10-12,Education Department programs,Deposits,113
+2005-10-12,Federal Reserve Earnings,Deposits,397
+2005-10-12,"Foreign Deposits, Military Sales",Deposits,16
+2005-10-12,Housing and Urban Development programs,Deposits,40
+2005-10-12,Justice Department programs,Withdrawals,60
+2005-10-12,Deposits by States,Deposits,37
+2005-10-12,Justice Department programs,Deposits,33
+2005-10-12,Interest recd from T&L Depositaries,Deposits,0
+2005-10-12,Defense Vendor Payments (EFT),Withdrawals,1627
+2005-10-12,Energy Department programs,Withdrawals,89
+2005-10-12,Commodity Credit Corporation programs,Withdrawals,582
+2005-10-12,"Individual Income and Employment Taxes, Not Withheld",Deposits,396
+2005-10-12,Other Deposits,Deposits,66
+2005-10-12,Education Department programs,Withdrawals,337
+2005-10-12,Housing and Urban Development programs,Withdrawals,99
+2005-10-12,Health and Human Services Grants (misc),Withdrawals,303
+2005-10-12,Federal Salaries (EFT),Withdrawals,112
+2005-10-12,Energy Department programs,Deposits,9
+2005-10-12,GSA programs,Withdrawals,41
+2005-10-12,Federal Employees Insurance Payments,Withdrawals,152
+2005-10-12,Estate and Gift Taxes,Deposits,108
+2005-10-12,Postal Service,Deposits,548
+2005-10-12,Change in Balance of Uncollected Funds (closing balance $ 271),Deposits,-226
+2005-10-13,Temporary Assistance for Needy Families (HHS),Withdrawals,247
+2005-10-13,Education Department programs,Deposits,128
+2005-10-13,Unemployment Insurance Benefits,Withdrawals,99
+2005-10-13,Commodity Credit Corporation programs,Deposits,59
+2005-10-13,GSA programs,Withdrawals,150
+2005-10-13,Deposits by States,Deposits,25
+2005-10-13,Federal Reserve Earnings,Deposits,0
+2005-10-13,Postal Service Money Orders and Other,Withdrawals,181
+2005-10-13,Estate and Gift Taxes,Deposits,129
+2005-10-13,Veterans Affairs programs,Withdrawals,67
+2005-10-13,Food Stamps,Withdrawals,86
+2005-10-13,NASA programs,Withdrawals,7
+2005-10-13,Social Security Benefits (EFT),Withdrawals,0
+2005-10-13,FTD's Received (Table IV),Deposits,5098
+2005-10-13,Federal Salaries (EFT),Withdrawals,666
+2005-10-13,Health and Human Services Grants (misc),Withdrawals,192
+2005-10-13,Energy Department programs,Deposits,15
+2005-10-13,Housing and Urban Development programs,Withdrawals,91
+2005-10-13,Other Deposits,Deposits,302
+2005-10-13,Education Department programs,Withdrawals,562
+2005-10-13,Postal Service,Deposits,434
+2005-10-13,Food and Nutrition Service (misc),Withdrawals,101
+2005-10-13,Interest recd from T&L Depositaries,Deposits,7
+2005-10-13,"Individual Income and Employment Taxes, Not Withheld",Deposits,440
+2005-10-13,Federal Employees Insurance Payments,Withdrawals,367
+2005-10-13,Housing and Urban Development programs,Deposits,13
+2005-10-13,Defense Vendor Payments (EFT),Withdrawals,835
+2005-10-13,Justice Department programs,Deposits,24
+2005-10-13,Fed. Highway Administration programs,Withdrawals,143
+2005-10-13,Medicaid,Withdrawals,994
+2005-10-13,"Foreign Deposits, Military Sales",Deposits,2
+2005-10-13,Interest on Treasury Securities,Withdrawals,3
+2005-10-13,Justice Department programs,Withdrawals,43
+2005-10-13,Labor Dept. prgms (excl. unemployment),Withdrawals,45
+2005-10-13,Other Withdrawals,Withdrawals,1456
+2005-10-13,Customs and Certain Excise Taxes,Deposits,112
+2005-10-13,Medicare,Withdrawals,1261
+2005-10-13,Change in Balance of Uncollected Funds (closing balance $ 97),Deposits,174
+2005-10-13,Agriculture Loan Repayments (misc),Deposits,18
+2005-10-13,Commodity Credit Corporation programs,Withdrawals,617
+2005-10-13,Energy Department programs,Withdrawals,142
+2005-10-14,Temporary Assistance for Needy Families (HHS),Withdrawals,36
+2005-10-14,Deposits by States,Deposits,35
+2005-10-14,Unemployment Insurance Benefits,Withdrawals,73
+2005-10-14,Justice Department programs,Withdrawals,49
+2005-10-14,GSA programs,Withdrawals,16
+2005-10-14,Veterans Affairs programs,Withdrawals,75
+2005-10-14,Commodity Credit Corporation programs,Deposits,135
+2005-10-14,Postal Service Money Orders and Other,Withdrawals,146
+2005-10-14,Federal Salaries (EFT),Withdrawals,390
+2005-10-14,Labor Dept. prgms (excl. unemployment),Withdrawals,45
+2005-10-14,Food Stamps,Withdrawals,119
+2005-10-14,Social Security Benefits (EFT),Withdrawals,0
+2005-10-14,Agriculture Loan Repayments (misc),Deposits,12
+2005-10-14,FTD's Received (Table IV),Deposits,7335
+2005-10-14,Customs and Certain Excise Taxes,Deposits,120
+2005-10-14,Other Withdrawals,Withdrawals,3746
+2005-10-14,Food and Nutrition Service (misc),Withdrawals,87
+2005-10-14,Medicaid,Withdrawals,774
+2005-10-14,Housing and Urban Development programs,Deposits,33
+2005-10-14,Justice Department programs,Deposits,10
+2005-10-14,"Individual Income and Employment Taxes, Not Withheld",Deposits,239
+2005-10-14,Interest recd from T&L Depositaries,Deposits,0
+2005-10-14,NASA programs,Withdrawals,11
+2005-10-14,Fed. Highway Administration programs,Withdrawals,243
+2005-10-14,Federal Employees Insurance Payments,Withdrawals,169
+2005-10-14,Other Deposits,Deposits,182
+2005-10-14,Energy Department programs,Withdrawals,180
+2005-10-14,Commodity Credit Corporation programs,Withdrawals,641
+2005-10-14,Change in Balance of Uncollected Funds (closing balance $ 88),Deposits,10
+2005-10-14,Education Department programs,Deposits,166
+2005-10-14,Defense Vendor Payments (EFT),Withdrawals,1079
+2005-10-14,Estate and Gift Taxes,Deposits,125
+2005-10-14,"Foreign Deposits, Military Sales",Deposits,14
+2005-10-14,Interest on Treasury Securities,Withdrawals,2
+2005-10-14,Medicare,Withdrawals,937
+2005-10-14,Housing and Urban Development programs,Withdrawals,153
+2005-10-14,Energy Department programs,Deposits,6
+2005-10-14,Postal Service,Deposits,371
+2005-10-14,Federal Reserve Earnings,Deposits,0
+2005-10-14,Education Department programs,Withdrawals,265
+2005-10-14,Health and Human Services Grants (misc),Withdrawals,373
+2005-10-17,"Foreign Deposits, Military Sales",Deposits,77
+2005-10-17,Commodity Credit Corporation programs,Deposits,25
+2005-10-17,Postal Service Money Orders and Other,Withdrawals,219
+2005-10-17,Health and Human Services Grants (misc),Withdrawals,201
+2005-10-17,Food and Nutrition Service (misc),Withdrawals,194
+2005-10-17,Customs and Certain Excise Taxes,Deposits,103
+2005-10-17,GSA programs,Withdrawals,44
+2005-10-17,Education Department programs,Deposits,166
+2005-10-17,Energy Department programs,Deposits,26
+2005-10-17,Estate and Gift Taxes,Deposits,46
+2005-10-17,Deposits by States,Deposits,39
+2005-10-17,FTD's Received (Table IV),Deposits,20993
+2005-10-17,Other Withdrawals,Withdrawals,1424
+2005-10-17,Agriculture Loan Repayments (misc),Deposits,4
+2005-10-17,Unemployment Insurance Benefits,Withdrawals,105
+2005-10-17,Medicaid,Withdrawals,868
+2005-10-17,Social Security Benefits (EFT),Withdrawals,0
+2005-10-17,Interest recd from T&L Depositaries,Deposits,0
+2005-10-17,Defense Vendor Payments (EFT),Withdrawals,1025
+2005-10-17,Food Stamps,Withdrawals,189
+2005-10-17,Postal Service,Deposits,392
+2005-10-17,Change in Balance of Uncollected Funds (closing balance $ 30),Deposits,58
+2005-10-17,Education Department programs,Withdrawals,331
+2005-10-17,Other Deposits,Deposits,168
+2005-10-17,Federal Employees Insurance Payments,Withdrawals,166
+2005-10-17,Fed. Highway Administration programs,Withdrawals,105
+2005-10-17,Federal Salaries (EFT),Withdrawals,165
+2005-10-17,Energy Department programs,Withdrawals,54
+2005-10-17,Temporary Assistance for Needy Families (HHS),Withdrawals,101
+2005-10-17,Commodity Credit Corporation programs,Withdrawals,630
+2005-10-17,"Individual Income and Employment Taxes, Not Withheld",Deposits,280
+2005-10-17,Justice Department programs,Deposits,8
+2005-10-17,Federal Reserve Earnings,Deposits,0
+2005-10-17,Medicare,Withdrawals,926
+2005-10-17,Interest on Treasury Securities,Withdrawals,2806
+2005-10-17,Housing and Urban Development programs,Withdrawals,113
+2005-10-17,Labor Dept. prgms (excl. unemployment),Withdrawals,37
+2005-10-17,NASA programs,Withdrawals,4
+2005-10-17,Veterans Affairs programs,Withdrawals,113
+2005-10-17,Housing and Urban Development programs,Deposits,34
+2005-10-17,Justice Department programs,Withdrawals,73
+2005-10-18,Energy Department programs,Deposits,7
+2005-10-18,NASA programs,Withdrawals,3
+2005-10-18,GSA programs,Withdrawals,37
+2005-10-18,Postal Service Money Orders and Other,Withdrawals,158
+2005-10-18,Federal Reserve Earnings,Deposits,0
+2005-10-18,Deposits by States,Deposits,56
+2005-10-18,Food and Nutrition Service (misc),Withdrawals,79
+2005-10-18,Housing and Urban Development programs,Deposits,23
+2005-10-18,Commodity Credit Corporation programs,Deposits,29
+2005-10-18,Agriculture Loan Repayments (misc),Deposits,21
+2005-10-18,Health and Human Services Grants (misc),Withdrawals,258
+2005-10-18,Medicaid,Withdrawals,562
+2005-10-18,FTD's Received (Table IV),Deposits,2214
+2005-10-18,Customs and Certain Excise Taxes,Deposits,139
+2005-10-18,Veterans Affairs programs,Withdrawals,81
+2005-10-18,Estate and Gift Taxes,Deposits,85
+2005-10-18,Temporary Assistance for Needy Families (HHS),Withdrawals,25
+2005-10-18,Federal Employees Insurance Payments,Withdrawals,159
+2005-10-18,Education Department programs,Deposits,53
+2005-10-18,Postal Service,Deposits,476
+2005-10-18,Justice Department programs,Deposits,8
+2005-10-18,Federal Salaries (EFT),Withdrawals,142
+2005-10-18,Other Deposits,Deposits,196
+2005-10-18,Defense Vendor Payments (EFT),Withdrawals,1210
+2005-10-18,Commodity Credit Corporation programs,Withdrawals,460
+2005-10-18,Change in Balance of Uncollected Funds (closing balance $ 79),Deposits,-49
+2005-10-18,Interest recd from T&L Depositaries,Deposits,0
+2005-10-18,Education Department programs,Withdrawals,837
+2005-10-18,Energy Department programs,Withdrawals,110
+2005-10-18,"Individual Income and Employment Taxes, Not Withheld",Deposits,864
+2005-10-18,Food Stamps,Withdrawals,94
+2005-10-18,Social Security Benefits (EFT),Withdrawals,0
+2005-10-18,Other Withdrawals,Withdrawals,1375
+2005-10-18,Labor Dept. prgms (excl. unemployment),Withdrawals,21
+2005-10-18,Justice Department programs,Withdrawals,36
+2005-10-18,Interest on Treasury Securities,Withdrawals,1
+2005-10-18,Unemployment Insurance Benefits,Withdrawals,164
+2005-10-18,Housing and Urban Development programs,Withdrawals,127
+2005-10-18,Medicare,Withdrawals,1219
+2005-10-18,"Foreign Deposits, Military Sales",Deposits,38
+2005-10-18,Fed. Highway Administration programs,Withdrawals,124
+2005-10-19,"Individual Income and Employment Taxes, Not Withheld",Deposits,1084
+2005-10-19,Deposits by States,Deposits,51
+2005-10-19,Education Department programs,Deposits,116
+2005-10-19,Energy Department programs,Deposits,7
+2005-10-19,Estate and Gift Taxes,Deposits,110
+2005-10-19,Federal Reserve Earnings,Deposits,509
+2005-10-19,Housing and Urban Development programs,Deposits,18
+2005-10-19,Agriculture Loan Repayments (misc),Deposits,16
+2005-10-19,Other Withdrawals,Withdrawals,1079
+2005-10-19,Food Stamps,Withdrawals,57
+2005-10-19,GSA programs,Withdrawals,71
+2005-10-19,FTD's Received (Table IV),Deposits,7951
+2005-10-19,"Foreign Deposits, Military Sales",Deposits,9
+2005-10-19,Postal Service Money Orders and Other,Withdrawals,159
+2005-10-19,Interest on Treasury Securities,Withdrawals,2
+2005-10-19,Justice Department programs,Withdrawals,53
+2005-10-19,Change in Balance of Uncollected Funds (closing balance $ 157),Deposits,-78
+2005-10-19,Justice Department programs,Deposits,11
+2005-10-19,Defense Vendor Payments (EFT),Withdrawals,969
+2005-10-19,Interest recd from T&L Depositaries,Deposits,0
+2005-10-19,Education Department programs,Withdrawals,400
+2005-10-19,Federal Employees Insurance Payments,Withdrawals,244
+2005-10-19,Fed. Highway Administration programs,Withdrawals,138
+2005-10-19,Federal Salaries (EFT),Withdrawals,135
+2005-10-19,Food and Nutrition Service (misc),Withdrawals,135
+2005-10-19,Commodity Credit Corporation programs,Withdrawals,482
+2005-10-19,Health and Human Services Grants (misc),Withdrawals,226
+2005-10-19,Housing and Urban Development programs,Withdrawals,77
+2005-10-19,Veterans Affairs programs,Withdrawals,54
+2005-10-19,Labor Dept. prgms (excl. unemployment),Withdrawals,46
+2005-10-19,Medicaid,Withdrawals,598
+2005-10-19,Medicare,Withdrawals,1506
+2005-10-19,NASA programs,Withdrawals,16
+2005-10-19,Temporary Assistance for Needy Families (HHS),Withdrawals,18
+2005-10-19,Social Security Benefits (EFT),Withdrawals,4267
+2005-10-19,Unemployment Insurance Benefits,Withdrawals,95
+2005-10-19,Energy Department programs,Withdrawals,139
+2005-10-19,Customs and Certain Excise Taxes,Deposits,135
+2005-10-19,Commodity Credit Corporation programs,Deposits,46
+2005-10-19,Postal Service,Deposits,366
+2005-10-20,Estate and Gift Taxes,Deposits,73
+2005-10-20,Housing and Urban Development programs,Deposits,28
+2005-10-20,Federal Salaries (EFT),Withdrawals,151
+2005-10-20,Interest recd from T&L Depositaries,Deposits,4
+2005-10-20,"Individual Income and Employment Taxes, Not Withheld",Deposits,909
+2005-10-20,"Foreign Deposits, Military Sales",Deposits,61
+2005-10-20,FTD's Received (Table IV),Deposits,1751
+2005-10-20,Deposits by States,Deposits,57
+2005-10-20,Customs and Certain Excise Taxes,Deposits,125
+2005-10-20,Commodity Credit Corporation programs,Deposits,40
+2005-10-20,GSA programs,Withdrawals,72
+2005-10-20,NASA programs,Withdrawals,117
+2005-10-20,Education Department programs,Deposits,77
+2005-10-20,Postal Service,Deposits,348
+2005-10-20,Energy Department programs,Deposits,68
+2005-10-20,Housing and Urban Development programs,Withdrawals,82
+2005-10-20,Food and Nutrition Service (misc),Withdrawals,110
+2005-10-20,Medicare,Withdrawals,1083
+2005-10-20,Other Deposits,Deposits,171
+2005-10-20,Food Stamps,Withdrawals,50
+2005-10-20,Energy Department programs,Withdrawals,158
+2005-10-20,Education Department programs,Withdrawals,414
+2005-10-20,Commodity Credit Corporation programs,Withdrawals,489
+2005-10-20,Change in Balance of Uncollected Funds (closing balance $ 76),Deposits,81
+2005-10-20,Health and Human Services Grants (misc),Withdrawals,245
+2005-10-20,Fed. Highway Administration programs,Withdrawals,126
+2005-10-20,Federal Reserve Earnings,Deposits,0
+2005-10-20,Defense Vendor Payments (EFT),Withdrawals,1221
+2005-10-20,Unemployment Insurance Benefits,Withdrawals,86
+2005-10-20,Federal Employees Insurance Payments,Withdrawals,187
+2005-10-20,Social Security Benefits (EFT),Withdrawals,0
+2005-10-20,Interest on Treasury Securities,Withdrawals,1
+2005-10-20,Other Withdrawals,Withdrawals,787
+2005-10-20,Temporary Assistance for Needy Families (HHS),Withdrawals,19
+2005-10-20,Postal Service Money Orders and Other,Withdrawals,159
+2005-10-20,Veterans Affairs programs,Withdrawals,48
+2005-10-20,Labor Dept. prgms (excl. unemployment),Withdrawals,62
+2005-10-20,Justice Department programs,Withdrawals,17
+2005-10-20,Agriculture Loan Repayments (misc),Deposits,11
+2005-10-20,Medicaid,Withdrawals,929
+2005-10-20,Justice Department programs,Deposits,4
+2005-10-21,Federal Reserve Earnings,Deposits,0
+2005-10-21,Deposits by States,Deposits,52
+2005-10-21,Education Department programs,Deposits,117
+2005-10-21,Energy Department programs,Deposits,25
+2005-10-21,Health and Human Services Grants (misc),Withdrawals,303
+2005-10-21,"Foreign Deposits, Military Sales",Deposits,9
+2005-10-21,FTD's Received (Table IV),Deposits,5094
+2005-10-21,"Individual Income and Employment Taxes, Not Withheld",Deposits,1123
+2005-10-21,Interest recd from T&L Depositaries,Deposits,0
+2005-10-21,Justice Department programs,Deposits,4
+2005-10-21,Food Stamps,Withdrawals,51
+2005-10-21,Social Security Benefits (EFT),Withdrawals,0
+2005-10-21,Commodity Credit Corporation programs,Deposits,29
+2005-10-21,Housing and Urban Development programs,Deposits,24
+2005-10-21,Medicare,Withdrawals,1143
+2005-10-21,Labor Dept. prgms (excl. unemployment),Withdrawals,60
+2005-10-21,Other Deposits,Deposits,53
+2005-10-21,Education Department programs,Withdrawals,224
+2005-10-21,Estate and Gift Taxes,Deposits,104
+2005-10-21,Change in Balance of Uncollected Funds (closing balance $ 112),Deposits,-36
+2005-10-21,Commodity Credit Corporation programs,Withdrawals,563
+2005-10-21,Defense Vendor Payments (EFT),Withdrawals,1374
+2005-10-21,Energy Department programs,Withdrawals,110
+2005-10-21,Postal Service,Deposits,352
+2005-10-21,Fed. Highway Administration programs,Withdrawals,115
+2005-10-21,Federal Salaries (EFT),Withdrawals,2440
+2005-10-21,Food and Nutrition Service (misc),Withdrawals,111
+2005-10-21,Federal Employees Insurance Payments,Withdrawals,99
+2005-10-21,GSA programs,Withdrawals,40
+2005-10-21,Agriculture Loan Repayments (misc),Deposits,13
+2005-10-21,Medicaid,Withdrawals,304
+2005-10-21,Interest on Treasury Securities,Withdrawals,2
+2005-10-21,NASA programs,Withdrawals,26
+2005-10-21,Temporary Assistance for Needy Families (HHS),Withdrawals,34
+2005-10-21,Unemployment Insurance Benefits,Withdrawals,76
+2005-10-21,Justice Department programs,Withdrawals,35
+2005-10-21,Other Withdrawals,Withdrawals,1132
+2005-10-21,Housing and Urban Development programs,Withdrawals,120
+2005-10-21,Postal Service Money Orders and Other,Withdrawals,156
+2005-10-21,Customs and Certain Excise Taxes,Deposits,101
+2005-10-21,Veterans Affairs programs,Withdrawals,95
+2005-10-24,GSA programs,Withdrawals,47
+2005-10-24,Housing and Urban Development programs,Withdrawals,108
+2005-10-24,"Foreign Deposits, Military Sales",Deposits,23
+2005-10-24,Federal Reserve Earnings,Deposits,0
+2005-10-24,Health and Human Services Grants (misc),Withdrawals,265
+2005-10-24,Energy Department programs,Deposits,51
+2005-10-24,Customs and Certain Excise Taxes,Deposits,121
+2005-10-24,Deposits by States,Deposits,65
+2005-10-24,Commodity Credit Corporation programs,Deposits,32
+2005-10-24,Agriculture Loan Repayments (misc),Deposits,16
+2005-10-24,FTD's Received (Table IV),Deposits,8033
+2005-10-24,Housing and Urban Development programs,Deposits,24
+2005-10-24,Education Department programs,Deposits,57
+2005-10-24,Temporary Assistance for Needy Families (HHS),Withdrawals,34
+2005-10-24,Other Withdrawals,Withdrawals,1545
+2005-10-24,Postal Service,Deposits,383
+2005-10-24,Justice Department programs,Deposits,5
+2005-10-24,Food and Nutrition Service (misc),Withdrawals,134
+2005-10-24,Federal Salaries (EFT),Withdrawals,1098
+2005-10-24,Fed. Highway Administration programs,Withdrawals,149
+2005-10-24,Federal Employees Insurance Payments,Withdrawals,168
+2005-10-24,Social Security Benefits (EFT),Withdrawals,0
+2005-10-24,Education Department programs,Withdrawals,599
+2005-10-24,Commodity Credit Corporation programs,Withdrawals,633
+2005-10-24,Change in Balance of Uncollected Funds (closing balance $ 56),Deposits,56
+2005-10-24,Food Stamps,Withdrawals,116
+2005-10-24,Energy Department programs,Withdrawals,91
+2005-10-24,Defense Vendor Payments (EFT),Withdrawals,1239
+2005-10-24,"Individual Income and Employment Taxes, Not Withheld",Deposits,1152
+2005-10-24,Estate and Gift Taxes,Deposits,77
+2005-10-24,Unemployment Insurance Benefits,Withdrawals,116
+2005-10-24,Interest on Treasury Securities,Withdrawals,2
+2005-10-24,Interest recd from T&L Depositaries,Deposits,2
+2005-10-24,Postal Service Money Orders and Other,Withdrawals,318
+2005-10-24,Veterans Affairs programs,Withdrawals,100
+2005-10-24,Medicare,Withdrawals,1084
+2005-10-24,Medicaid,Withdrawals,764
+2005-10-24,Labor Dept. prgms (excl. unemployment),Withdrawals,38
+2005-10-24,Justice Department programs,Withdrawals,178
+2005-10-24,NASA programs,Withdrawals,32
+2005-10-25,"Individual Income and Employment Taxes, Not Withheld",Deposits,1289
+2005-10-25,Housing and Urban Development programs,Deposits,21
+2005-10-25,Postal Service,Deposits,415
+2005-10-25,Federal Reserve Earnings,Deposits,0
+2005-10-25,Estate and Gift Taxes,Deposits,74
+2005-10-25,Interest recd from T&L Depositaries,Deposits,2
+2005-10-25,Labor Dept. prgms (excl. unemployment),Withdrawals,45
+2005-10-25,Justice Department programs,Deposits,10
+2005-10-25,FTD's Received (Table IV),Deposits,1553
+2005-10-25,"Foreign Deposits, Military Sales",Deposits,1
+2005-10-25,Energy Department programs,Deposits,55
+2005-10-25,Change in Balance of Uncollected Funds (closing balance $ 163),Deposits,-107
+2005-10-25,Education Department programs,Deposits,89
+2005-10-25,Customs and Certain Excise Taxes,Deposits,408
+2005-10-25,Federal Salaries (EFT),Withdrawals,593
+2005-10-25,Federal Employees Insurance Payments,Withdrawals,304
+2005-10-25,Energy Department programs,Withdrawals,76
+2005-10-25,Education Department programs,Withdrawals,340
+2005-10-25,Food Stamps,Withdrawals,63
+2005-10-25,Agriculture Loan Repayments (misc),Deposits,22
+2005-10-25,GSA programs,Withdrawals,57
+2005-10-25,Fed. Highway Administration programs,Withdrawals,120
+2005-10-25,Defense Vendor Payments (EFT),Withdrawals,1319
+2005-10-25,Housing and Urban Development programs,Withdrawals,87
+2005-10-25,Commodity Credit Corporation programs,Withdrawals,410
+2005-10-25,Other Deposits,Deposits,88
+2005-10-25,Medicaid,Withdrawals,905
+2005-10-25,Medicare,Withdrawals,1444
+2005-10-25,NASA programs,Withdrawals,26
+2005-10-25,Deposits by States,Deposits,92
+2005-10-25,Justice Department programs,Withdrawals,56
+2005-10-25,Interest on Treasury Securities,Withdrawals,3
+2005-10-25,Social Security Benefits (EFT),Withdrawals,0
+2005-10-25,Commodity Credit Corporation programs,Deposits,28
+2005-10-25,Other Withdrawals,Withdrawals,1049
+2005-10-25,Temporary Assistance for Needy Families (HHS),Withdrawals,35
+2005-10-25,Unemployment Insurance Benefits,Withdrawals,156
+2005-10-25,Veterans Affairs programs,Withdrawals,84
+2005-10-25,Food and Nutrition Service (misc),Withdrawals,93
+2005-10-25,Postal Service Money Orders and Other,Withdrawals,202
+2005-10-25,Health and Human Services Grants (misc),Withdrawals,227
+2005-10-26,Education Department programs,Withdrawals,489
+2005-10-26,"Foreign Deposits, Military Sales",Deposits,25
+2005-10-26,Justice Department programs,Deposits,9
+2005-10-26,Change in Balance of Uncollected Funds (closing balance $ 165),Deposits,-3
+2005-10-26,Other Deposits,Deposits,1
+2005-10-26,Postal Service,Deposits,378
+2005-10-26,Food Stamps,Withdrawals,37
+2005-10-26,Food and Nutrition Service (misc),Withdrawals,115
+2005-10-26,Energy Department programs,Withdrawals,132
+2005-10-26,Federal Employees Insurance Payments,Withdrawals,131
+2005-10-26,Federal Salaries (EFT),Withdrawals,151
+2005-10-26,FTD's Received (Table IV),Deposits,6415
+2005-10-26,GSA programs,Withdrawals,54
+2005-10-26,Labor Dept. prgms (excl. unemployment),Withdrawals,111
+2005-10-26,Interest recd from T&L Depositaries,Deposits,13
+2005-10-26,Commodity Credit Corporation programs,Withdrawals,526
+2005-10-26,Housing and Urban Development programs,Deposits,18
+2005-10-26,NASA programs,Withdrawals,29
+2005-10-26,Veterans Affairs programs,Withdrawals,43
+2005-10-26,Unemployment Insurance Benefits,Withdrawals,89
+2005-10-26,Social Security Benefits (EFT),Withdrawals,4371
+2005-10-26,Other Withdrawals,Withdrawals,1334
+2005-10-26,Postal Service Money Orders and Other,Withdrawals,173
+2005-10-26,Interest on Treasury Securities,Withdrawals,3
+2005-10-26,"Individual Income and Employment Taxes, Not Withheld",Deposits,557
+2005-10-26,Fed. Highway Administration programs,Withdrawals,106
+2005-10-26,Defense Vendor Payments (EFT),Withdrawals,1366
+2005-10-26,Education Department programs,Deposits,43
+2005-10-26,Medicare,Withdrawals,1438
+2005-10-26,Health and Human Services Grants (misc),Withdrawals,266
+2005-10-26,Commodity Credit Corporation programs,Deposits,29
+2005-10-26,Customs and Certain Excise Taxes,Deposits,167
+2005-10-26,Deposits by States,Deposits,120
+2005-10-26,Medicaid,Withdrawals,455
+2005-10-26,Housing and Urban Development programs,Withdrawals,82
+2005-10-26,Justice Department programs,Withdrawals,51
+2005-10-26,Energy Department programs,Deposits,35
+2005-10-26,Estate and Gift Taxes,Deposits,150
+2005-10-26,Federal Reserve Earnings,Deposits,376
+2005-10-26,Agriculture Loan Repayments (misc),Deposits,13
+2005-10-26,Temporary Assistance for Needy Families (HHS),Withdrawals,54
+2005-10-27,Agriculture Loan Repayments (misc),Deposits,42
+2005-10-27,Commodity Credit Corporation programs,Deposits,51
+2005-10-27,Customs and Certain Excise Taxes,Deposits,96
+2005-10-27,Deposits by States,Deposits,122
+2005-10-27,FTD's Received (Table IV),Deposits,1850
+2005-10-27,Energy Department programs,Deposits,30
+2005-10-27,"Foreign Deposits, Military Sales",Deposits,6
+2005-10-27,Housing and Urban Development programs,Deposits,22
+2005-10-27,Federal Reserve Earnings,Deposits,0
+2005-10-27,Education Department programs,Deposits,174
+2005-10-27,Interest on Treasury Securities,Withdrawals,3
+2005-10-27,Estate and Gift Taxes,Deposits,143
+2005-10-27,Interest recd from T&L Depositaries,Deposits,3
+2005-10-27,Other Deposits,Deposits,164
+2005-10-27,Postal Service,Deposits,342
+2005-10-27,Justice Department programs,Deposits,29
+2005-10-27,Change in Balance of Uncollected Funds (closing balance $ 120),Deposits,45
+2005-10-27,Education Department programs,Withdrawals,278
+2005-10-27,Energy Department programs,Withdrawals,254
+2005-10-27,Fed. Highway Administration programs,Withdrawals,68
+2005-10-27,Health and Human Services Grants (misc),Withdrawals,242
+2005-10-27,Commodity Credit Corporation programs,Withdrawals,191
+2005-10-27,Defense Vendor Payments (EFT),Withdrawals,1138
+2005-10-27,Federal Employees Insurance Payments,Withdrawals,461
+2005-10-27,Federal Salaries (EFT),Withdrawals,611
+2005-10-27,Food and Nutrition Service (misc),Withdrawals,69
+2005-10-27,Food Stamps,Withdrawals,38
+2005-10-27,GSA programs,Withdrawals,119
+2005-10-27,Housing and Urban Development programs,Withdrawals,98
+2005-10-27,Unemployment Insurance Benefits,Withdrawals,94
+2005-10-27,"Individual Income and Employment Taxes, Not Withheld",Deposits,225
+2005-10-27,Labor Dept. prgms (excl. unemployment),Withdrawals,39
+2005-10-27,Medicaid,Withdrawals,860
+2005-10-27,Medicare,Withdrawals,900
+2005-10-27,NASA programs,Withdrawals,32
+2005-10-27,Postal Service Money Orders and Other,Withdrawals,137
+2005-10-27,Social Security Benefits (EFT),Withdrawals,0
+2005-10-27,Veterans Affairs programs,Withdrawals,67
+2005-10-27,Other Withdrawals,Withdrawals,1222
+2005-10-27,Temporary Assistance for Needy Families (HHS),Withdrawals,16
+2005-10-27,Justice Department programs,Withdrawals,18
+2005-10-28,Energy Department programs,Withdrawals,134
+2005-10-28,Other Withdrawals,Withdrawals,1912
+2005-10-28,Social Security Benefits (EFT),Withdrawals,0
+2005-10-28,Defense Vendor Payments (EFT),Withdrawals,1364
+2005-10-28,FTD's Received (Table IV),Deposits,6602
+2005-10-28,Commodity Credit Corporation programs,Withdrawals,426
+2005-10-28,Unemployment Insurance Benefits,Withdrawals,66
+2005-10-28,Energy Department programs,Deposits,47
+2005-10-28,Justice Department programs,Withdrawals,66
+2005-10-28,Fed. Highway Administration programs,Withdrawals,302
+2005-10-28,Education Department programs,Deposits,172
+2005-10-28,Education Department programs,Withdrawals,330
+2005-10-28,Federal Salaries (EFT),Withdrawals,144
+2005-10-28,Commodity Credit Corporation programs,Deposits,26
+2005-10-28,Housing and Urban Development programs,Withdrawals,113
+2005-10-28,Medicare,Withdrawals,1052
+2005-10-28,Federal Employees Insurance Payments,Withdrawals,89
+2005-10-28,Federal Reserve Earnings,Deposits,0
+2005-10-28,Food Stamps,Withdrawals,34
+2005-10-28,Estate and Gift Taxes,Deposits,223
+2005-10-28,Temporary Assistance for Needy Families (HHS),Withdrawals,46
+2005-10-28,Labor Dept. prgms (excl. unemployment),Withdrawals,133
+2005-10-28,Food and Nutrition Service (misc),Withdrawals,55
+2005-10-28,Health and Human Services Grants (misc),Withdrawals,496
+2005-10-28,Change in Balance of Uncollected Funds (closing balance $ 183),Deposits,-63
+2005-10-28,Customs and Certain Excise Taxes,Deposits,166
+2005-10-28,Postal Service Money Orders and Other,Withdrawals,335
+2005-10-28,Agriculture Loan Repayments (misc),Deposits,23
+2005-10-28,NASA programs,Withdrawals,57
+2005-10-28,Deposits by States,Deposits,161
+2005-10-28,Medicaid,Withdrawals,437
+2005-10-28,Veterans Affairs programs,Withdrawals,68
+2005-10-28,Postal Service,Deposits,375
+2005-10-28,"Foreign Deposits, Military Sales",Deposits,10
+2005-10-28,Justice Department programs,Deposits,40
+2005-10-28,Interest on Treasury Securities,Withdrawals,0
+2005-10-28,Interest recd from T&L Depositaries,Deposits,0
+2005-10-28,"Individual Income and Employment Taxes, Not Withheld",Deposits,256
+2005-10-28,Housing and Urban Development programs,Deposits,23
+2005-10-28,GSA programs,Withdrawals,21
+2005-10-28,Other Deposits,Deposits,97
+2005-10-31,Labor Dept. prgms (excl. unemployment),Withdrawals,51
+2005-10-31,Housing and Urban Development programs,Deposits,31
+2005-10-31,"Individual Income and Employment Taxes, Not Withheld",Deposits,185
+2005-10-31,Interest recd from T&L Depositaries,Deposits,0
+2005-10-31,Justice Department programs,Deposits,4
+2005-10-31,Postal Service,Deposits,378
+2005-10-31,Other Deposits,Deposits,747
+2005-10-31,Change in Balance of Uncollected Funds (closing balance $ 45),Deposits,138
+2005-10-31,Commodity Credit Corporation programs,Withdrawals,761
+2005-10-31,Commodity Credit Corporation programs,Deposits,36
+2005-10-31,FTD's Received (Table IV),Deposits,11096
+2005-10-31,Other Withdrawals,Withdrawals,1108
+2005-10-31,Federal Reserve Earnings,Deposits,0
+2005-10-31,Federal Employees Insurance Payments,Withdrawals,185
+2005-10-31,Fed. Highway Administration programs,Withdrawals,134
+2005-10-31,Federal Salaries (EFT),Withdrawals,124
+2005-10-31,Food and Nutrition Service (misc),Withdrawals,158
+2005-10-31,Food Stamps,Withdrawals,86
+2005-10-31,GSA programs,Withdrawals,41
+2005-10-31,Health and Human Services Grants (misc),Withdrawals,465
+2005-10-31,Energy Department programs,Withdrawals,253
+2005-10-31,Agriculture Loan Repayments (misc),Deposits,83
+2005-10-31,Defense Vendor Payments (EFT),Withdrawals,996
+2005-10-31,Veterans Affairs programs,Withdrawals,102
+2005-10-31,Temporary Assistance for Needy Families (HHS),Withdrawals,49
+2005-10-31,Social Security Benefits (EFT),Withdrawals,0
+2005-10-31,Postal Service Money Orders and Other,Withdrawals,245
+2005-10-31,NASA programs,Withdrawals,14
+2005-10-31,Medicare,Withdrawals,912
+2005-10-31,Medicaid,Withdrawals,629
+2005-10-31,Education Department programs,Withdrawals,302
+2005-10-31,Interest on Treasury Securities,Withdrawals,1602
+2005-10-31,"Foreign Deposits, Military Sales",Deposits,2
+2005-10-31,Estate and Gift Taxes,Deposits,71
+2005-10-31,Energy Department programs,Deposits,154
+2005-10-31,Education Department programs,Deposits,189
+2005-10-31,Deposits by States,Deposits,689
+2005-10-31,Customs and Certain Excise Taxes,Deposits,149
+2005-10-31,Housing and Urban Development programs,Withdrawals,82
+2005-10-31,Justice Department programs,Withdrawals,18
+2005-10-31,Unemployment Insurance Benefits,Withdrawals,126
+2005-11-01,"Individual Income and Employment Taxes, Not Withheld",Deposits,276
+2005-11-01,Fed. Highway Administration programs,Withdrawals,84
+2005-11-01,Interest recd from T&L Depositaries,Deposits,12
+2005-11-01,FTD's Received (Table IV),Deposits,10237
+2005-11-01,Interest on Treasury Securities,Withdrawals,396
+2005-11-01,"Foreign Deposits, Military Sales",Deposits,495
+2005-11-01,Other Withdrawals,Withdrawals,15171
+2005-11-01,Veterans Affairs programs,Withdrawals,110
+2005-11-01,Deposits by States,Deposits,512
+2005-11-01,Energy Department programs,Deposits,56
+2005-11-01,Education Department programs,Deposits,126
+2005-11-01,Federal Salaries (EFT),Withdrawals,394
+2005-11-01,Unemployment Insurance Benefits,Withdrawals,159
+2005-11-01,Labor Dept. prgms (excl. unemployment),Withdrawals,41
+2005-11-01,Commodity Credit Corporation programs,Deposits,36
+2005-11-01,Customs and Certain Excise Taxes,Deposits,156
+2005-11-01,Education Department programs,Withdrawals,263
+2005-11-01,Federal Employees Insurance Payments,Withdrawals,200
+2005-11-01,NASA programs,Withdrawals,25
+2005-11-01,Housing and Urban Development programs,Deposits,26
+2005-11-01,Federal Reserve Earnings,Deposits,0
+2005-11-01,GSA programs,Withdrawals,326
+2005-11-01,Food and Nutrition Service (misc),Withdrawals,78
+2005-11-01,Housing and Urban Development programs,Withdrawals,1906
+2005-11-01,Agriculture Loan Repayments (misc),Deposits,37
+2005-11-01,Estate and Gift Taxes,Deposits,123
+2005-11-01,Food Stamps,Withdrawals,63
+2005-11-01,Postal Service Money Orders and Other,Withdrawals,161
+2005-11-01,Justice Department programs,Deposits,11
+2005-11-01,Postal Service,Deposits,469
+2005-11-01,Temporary Assistance for Needy Families (HHS),Withdrawals,66
+2005-11-01,Health and Human Services Grants (misc),Withdrawals,304
+2005-11-01,Other Deposits,Deposits,65
+2005-11-01,Medicaid,Withdrawals,690
+2005-11-01,Justice Department programs,Withdrawals,10
+2005-11-01,Energy Department programs,Withdrawals,142
+2005-11-01,Medicare,Withdrawals,5493
+2005-11-01,Change in Balance of Uncollected Funds (closing balance $ 99),Deposits,-54
+2005-11-01,Social Security Benefits (EFT),Withdrawals,159
+2005-11-01,Defense Vendor Payments (EFT),Withdrawals,552
+2005-11-01,Commodity Credit Corporation programs,Withdrawals,296
+2005-11-02,Food Stamps,Withdrawals,49
+2005-11-02,Federal Reserve Earnings,Deposits,525
+2005-11-02,Unemployment Insurance Benefits,Withdrawals,93
+2005-11-02,Veterans Affairs programs,Withdrawals,85
+2005-11-02,Other Withdrawals,Withdrawals,1158
+2005-11-02,Medicare,Withdrawals,1429
+2005-11-02,Deposits by States,Deposits,696
+2005-11-02,Estate and Gift Taxes,Deposits,46
+2005-11-02,FTD's Received (Table IV),Deposits,7626
+2005-11-02,Energy Department programs,Deposits,174
+2005-11-02,Social Security Benefits (EFT),Withdrawals,0
+2005-11-02,Energy Department programs,Withdrawals,77
+2005-11-02,Education Department programs,Withdrawals,278
+2005-11-02,Defense Vendor Payments (EFT),Withdrawals,1148
+2005-11-02,Commodity Credit Corporation programs,Withdrawals,421
+2005-11-02,Change in Balance of Uncollected Funds (closing balance $ 85),Deposits,14
+2005-11-02,Other Deposits,Deposits,3
+2005-11-02,Postal Service,Deposits,403
+2005-11-02,Justice Department programs,Deposits,10
+2005-11-02,Interest recd from T&L Depositaries,Deposits,0
+2005-11-02,"Individual Income and Employment Taxes, Not Withheld",Deposits,213
+2005-11-02,"Foreign Deposits, Military Sales",Deposits,8
+2005-11-02,Food and Nutrition Service (misc),Withdrawals,76
+2005-11-02,Federal Salaries (EFT),Withdrawals,192
+2005-11-02,Health and Human Services Grants (misc),Withdrawals,287
+2005-11-02,GSA programs,Withdrawals,44
+2005-11-02,Agriculture Loan Repayments (misc),Deposits,19
+2005-11-02,Interest on Treasury Securities,Withdrawals,3
+2005-11-02,Housing and Urban Development programs,Withdrawals,198
+2005-11-02,Education Department programs,Deposits,71
+2005-11-02,Federal Employees Insurance Payments,Withdrawals,252
+2005-11-02,Justice Department programs,Withdrawals,103
+2005-11-02,Postal Service Money Orders and Other,Withdrawals,144
+2005-11-02,NASA programs,Withdrawals,107
+2005-11-02,Temporary Assistance for Needy Families (HHS),Withdrawals,38
+2005-11-02,Labor Dept. prgms (excl. unemployment),Withdrawals,56
+2005-11-02,Fed. Highway Administration programs,Withdrawals,225
+2005-11-02,Customs and Certain Excise Taxes,Deposits,106
+2005-11-02,Commodity Credit Corporation programs,Deposits,52
+2005-11-02,Medicaid,Withdrawals,761
+2005-11-02,Housing and Urban Development programs,Deposits,20
+2005-11-03,FTD's Received (Table IV),Deposits,2126
+2005-11-03,Interest on Treasury Securities,Withdrawals,1
+2005-11-03,Justice Department programs,Deposits,9
+2005-11-03,Estate and Gift Taxes,Deposits,40
+2005-11-03,Federal Reserve Earnings,Deposits,0
+2005-11-03,"Foreign Deposits, Military Sales",Deposits,9
+2005-11-03,Housing and Urban Development programs,Deposits,29
+2005-11-03,Labor Dept. prgms (excl. unemployment),Withdrawals,41
+2005-11-03,Interest recd from T&L Depositaries,Deposits,10
+2005-11-03,Postal Service,Deposits,410
+2005-11-03,"Individual Income and Employment Taxes, Not Withheld",Deposits,174
+2005-11-03,Housing and Urban Development programs,Withdrawals,145
+2005-11-03,Federal Salaries (EFT),Withdrawals,97
+2005-11-03,Commodity Credit Corporation programs,Withdrawals,435
+2005-11-03,Defense Vendor Payments (EFT),Withdrawals,1019
+2005-11-03,Education Department programs,Withdrawals,197
+2005-11-03,Energy Department programs,Withdrawals,104
+2005-11-03,Federal Employees Insurance Payments,Withdrawals,141
+2005-11-03,Fed. Highway Administration programs,Withdrawals,123
+2005-11-03,Food and Nutrition Service (misc),Withdrawals,116
+2005-11-03,GSA programs,Withdrawals,76
+2005-11-03,Other Deposits,Deposits,15
+2005-11-03,Other Withdrawals,Withdrawals,3127
+2005-11-03,Veterans Affairs programs,Withdrawals,55
+2005-11-03,Unemployment Insurance Benefits,Withdrawals,93
+2005-11-03,Medicare,Withdrawals,964
+2005-11-03,Social Security Benefits (EFT),Withdrawals,21035
+2005-11-03,Education Department programs,Deposits,60
+2005-11-03,Change in Balance of Uncollected Funds (closing balance $ 248),Deposits,-162
+2005-11-03,Temporary Assistance for Needy Families (HHS),Withdrawals,82
+2005-11-03,Energy Department programs,Deposits,16
+2005-11-03,Agriculture Loan Repayments (misc),Deposits,16
+2005-11-03,Deposits by States,Deposits,575
+2005-11-03,Health and Human Services Grants (misc),Withdrawals,280
+2005-11-03,Commodity Credit Corporation programs,Deposits,70
+2005-11-03,Food Stamps,Withdrawals,78
+2005-11-03,Justice Department programs,Withdrawals,49
+2005-11-03,Medicaid,Withdrawals,923
+2005-11-03,NASA programs,Withdrawals,61
+2005-11-03,Postal Service Money Orders and Other,Withdrawals,144
+2005-11-03,Customs and Certain Excise Taxes,Deposits,112
+2005-11-04,FTD's Received (Table IV),Deposits,6868
+2005-11-04,Estate and Gift Taxes,Deposits,170
+2005-11-04,Energy Department programs,Deposits,10
+2005-11-04,Education Department programs,Deposits,192
+2005-11-04,Deposits by States,Deposits,414
+2005-11-04,Customs and Certain Excise Taxes,Deposits,118
+2005-11-04,Commodity Credit Corporation programs,Deposits,46
+2005-11-04,Fed. Highway Administration programs,Withdrawals,155
+2005-11-04,Federal Reserve Earnings,Deposits,0
+2005-11-04,NASA programs,Withdrawals,66
+2005-11-04,Postal Service Money Orders and Other,Withdrawals,176
+2005-11-04,Energy Department programs,Withdrawals,124
+2005-11-04,Education Department programs,Withdrawals,211
+2005-11-04,Defense Vendor Payments (EFT),Withdrawals,1405
+2005-11-04,Commodity Credit Corporation programs,Withdrawals,348
+2005-11-04,Change in Balance of Uncollected Funds (closing balance $ 95),Deposits,152
+2005-11-04,Other Deposits,Deposits,1
+2005-11-04,Postal Service,Deposits,392
+2005-11-04,Justice Department programs,Deposits,11
+2005-11-04,Interest recd from T&L Depositaries,Deposits,1
+2005-11-04,"Individual Income and Employment Taxes, Not Withheld",Deposits,134
+2005-11-04,Housing and Urban Development programs,Deposits,20
+2005-11-04,Agriculture Loan Repayments (misc),Deposits,17
+2005-11-04,Federal Employees Insurance Payments,Withdrawals,93
+2005-11-04,Medicaid,Withdrawals,784
+2005-11-04,Interest on Treasury Securities,Withdrawals,1
+2005-11-04,Housing and Urban Development programs,Withdrawals,2
+2005-11-04,Health and Human Services Grants (misc),Withdrawals,213
+2005-11-04,GSA programs,Withdrawals,32
+2005-11-04,Food Stamps,Withdrawals,69
+2005-11-04,Food and Nutrition Service (misc),Withdrawals,94
+2005-11-04,Federal Salaries (EFT),Withdrawals,2425
+2005-11-04,Justice Department programs,Withdrawals,93
+2005-11-04,Labor Dept. prgms (excl. unemployment),Withdrawals,71
+2005-11-04,"Foreign Deposits, Military Sales",Deposits,41
+2005-11-04,Social Security Benefits (EFT),Withdrawals,0
+2005-11-04,Temporary Assistance for Needy Families (HHS),Withdrawals,92
+2005-11-04,Other Withdrawals,Withdrawals,3215
+2005-11-04,Veterans Affairs programs,Withdrawals,192
+2005-11-04,Unemployment Insurance Benefits,Withdrawals,75
+2005-11-04,Medicare,Withdrawals,912
+2005-11-07,Federal Employees Insurance Payments,Withdrawals,98
+2005-11-07,Commodity Credit Corporation programs,Deposits,53
+2005-11-07,Commodity Credit Corporation programs,Withdrawals,421
+2005-11-07,Justice Department programs,Deposits,8
+2005-11-07,Agriculture Loan Repayments (misc),Deposits,19
+2005-11-07,"Individual Income and Employment Taxes, Not Withheld",Deposits,166
+2005-11-07,Interest recd from T&L Depositaries,Deposits,0
+2005-11-07,"Foreign Deposits, Military Sales",Deposits,4
+2005-11-07,Energy Department programs,Deposits,12
+2005-11-07,Estate and Gift Taxes,Deposits,78
+2005-11-07,Defense Vendor Payments (EFT),Withdrawals,1074
+2005-11-07,Deposits by States,Deposits,422
+2005-11-07,Customs and Certain Excise Taxes,Deposits,126
+2005-11-07,Education Department programs,Withdrawals,355
+2005-11-07,Energy Department programs,Withdrawals,69
+2005-11-07,Education Department programs,Deposits,112
+2005-11-07,Housing and Urban Development programs,Deposits,41
+2005-11-07,Change in Balance of Uncollected Funds (closing balance $ 153),Deposits,-58
+2005-11-07,FTD's Received (Table IV),Deposits,8281
+2005-11-07,Fed. Highway Administration programs,Withdrawals,98
+2005-11-07,Federal Salaries (EFT),Withdrawals,1077
+2005-11-07,Food and Nutrition Service (misc),Withdrawals,246
+2005-11-07,Food Stamps,Withdrawals,221
+2005-11-07,Health and Human Services Grants (misc),Withdrawals,269
+2005-11-07,Housing and Urban Development programs,Withdrawals,215
+2005-11-07,Postal Service,Deposits,471
+2005-11-07,Federal Reserve Earnings,Deposits,0
+2005-11-07,Labor Dept. prgms (excl. unemployment),Withdrawals,52
+2005-11-07,Interest on Treasury Securities,Withdrawals,2
+2005-11-07,GSA programs,Withdrawals,13
+2005-11-07,Other Withdrawals,Withdrawals,3356
+2005-11-07,Justice Department programs,Withdrawals,68
+2005-11-07,Veterans Affairs programs,Withdrawals,136
+2005-11-07,Unemployment Insurance Benefits,Withdrawals,111
+2005-11-07,Social Security Benefits (EFT),Withdrawals,0
+2005-11-07,Temporary Assistance for Needy Families (HHS),Withdrawals,81
+2005-11-07,Medicare,Withdrawals,825
+2005-11-07,Postal Service Money Orders and Other,Withdrawals,351
+2005-11-07,NASA programs,Withdrawals,38
+2005-11-07,Medicaid,Withdrawals,642
+2005-11-08,Veterans Affairs programs,Withdrawals,90
+2005-11-08,FTD's Received (Table IV),Deposits,1547
+2005-11-08,Agriculture Loan Repayments (misc),Deposits,50
+2005-11-08,Other Withdrawals,Withdrawals,1806
+2005-11-08,Postal Service Money Orders and Other,Withdrawals,261
+2005-11-08,Social Security Benefits (EFT),Withdrawals,0
+2005-11-08,Temporary Assistance for Needy Families (HHS),Withdrawals,57
+2005-11-08,Unemployment Insurance Benefits,Withdrawals,160
+2005-11-08,Justice Department programs,Withdrawals,35
+2005-11-08,Labor Dept. prgms (excl. unemployment),Withdrawals,36
+2005-11-08,Federal Employees Insurance Payments,Withdrawals,150
+2005-11-08,Food and Nutrition Service (misc),Withdrawals,123
+2005-11-08,Federal Salaries (EFT),Withdrawals,530
+2005-11-08,Fed. Highway Administration programs,Withdrawals,244
+2005-11-08,Energy Department programs,Withdrawals,129
+2005-11-08,Education Department programs,Withdrawals,263
+2005-11-08,Defense Vendor Payments (EFT),Withdrawals,1106
+2005-11-08,Commodity Credit Corporation programs,Withdrawals,277
+2005-11-08,Change in Balance of Uncollected Funds (closing balance $ 92),Deposits,61
+2005-11-08,Other Deposits,Deposits,136
+2005-11-08,Postal Service,Deposits,564
+2005-11-08,Interest recd from T&L Depositaries,Deposits,6
+2005-11-08,Housing and Urban Development programs,Deposits,1
+2005-11-08,Justice Department programs,Deposits,11
+2005-11-08,Federal Reserve Earnings,Deposits,0
+2005-11-08,"Individual Income and Employment Taxes, Not Withheld",Deposits,245
+2005-11-08,GSA programs,Withdrawals,54
+2005-11-08,Interest on Treasury Securities,Withdrawals,4
+2005-11-08,Housing and Urban Development programs,Withdrawals,87
+2005-11-08,Health and Human Services Grants (misc),Withdrawals,230
+2005-11-08,"Foreign Deposits, Military Sales",Deposits,2
+2005-11-08,Food Stamps,Withdrawals,120
+2005-11-08,Customs and Certain Excise Taxes,Deposits,128
+2005-11-08,Medicare,Withdrawals,1216
+2005-11-08,Commodity Credit Corporation programs,Deposits,43
+2005-11-08,Estate and Gift Taxes,Deposits,189
+2005-11-08,Energy Department programs,Deposits,10
+2005-11-08,Education Department programs,Deposits,182
+2005-11-08,Deposits by States,Deposits,395
+2005-11-08,Medicaid,Withdrawals,867
+2005-11-08,NASA programs,Withdrawals,44
+2005-11-09,FTD's Received (Table IV),Deposits,5645
+2005-11-09,Postal Service,Deposits,405
+2005-11-09,Justice Department programs,Deposits,9
+2005-11-09,Housing and Urban Development programs,Deposits,40
+2005-11-09,"Individual Income and Employment Taxes, Not Withheld",Deposits,201
+2005-11-09,Interest recd from T&L Depositaries,Deposits,1
+2005-11-09,Medicare,Withdrawals,1040
+2005-11-09,Change in Balance of Uncollected Funds (closing balance $ 79),Deposits,13
+2005-11-09,Commodity Credit Corporation programs,Withdrawals,376
+2005-11-09,Fed. Highway Administration programs,Withdrawals,111
+2005-11-09,Food and Nutrition Service (misc),Withdrawals,136
+2005-11-09,Defense Vendor Payments (EFT),Withdrawals,937
+2005-11-09,Education Department programs,Withdrawals,262
+2005-11-09,Energy Department programs,Withdrawals,78
+2005-11-09,Federal Employees Insurance Payments,Withdrawals,127
+2005-11-09,Federal Salaries (EFT),Withdrawals,162
+2005-11-09,Food Stamps,Withdrawals,103
+2005-11-09,Postal Service Money Orders and Other,Withdrawals,212
+2005-11-09,Other Withdrawals,Withdrawals,1726
+2005-11-09,Veterans Affairs programs,Withdrawals,50
+2005-11-09,Unemployment Insurance Benefits,Withdrawals,95
+2005-11-09,Justice Department programs,Withdrawals,38
+2005-11-09,Social Security Benefits (EFT),Withdrawals,4356
+2005-11-09,NASA programs,Withdrawals,28
+2005-11-09,Temporary Assistance for Needy Families (HHS),Withdrawals,27
+2005-11-09,Agriculture Loan Repayments (misc),Deposits,22
+2005-11-09,Labor Dept. prgms (excl. unemployment),Withdrawals,52
+2005-11-09,Federal Reserve Earnings,Deposits,401
+2005-11-09,Interest on Treasury Securities,Withdrawals,2
+2005-11-09,Medicaid,Withdrawals,534
+2005-11-09,GSA programs,Withdrawals,47
+2005-11-09,"Foreign Deposits, Military Sales",Deposits,18
+2005-11-09,Health and Human Services Grants (misc),Withdrawals,220
+2005-11-09,Estate and Gift Taxes,Deposits,109
+2005-11-09,Energy Department programs,Deposits,4
+2005-11-09,Housing and Urban Development programs,Withdrawals,100
+2005-11-09,Deposits by States,Deposits,207
+2005-11-09,Customs and Certain Excise Taxes,Deposits,100
+2005-11-09,Commodity Credit Corporation programs,Deposits,24
+2005-11-09,Education Department programs,Deposits,107
+2005-11-10,FTD's Received (Table IV),Deposits,3307
+2005-11-10,Federal Salaries (EFT),Withdrawals,583
+2005-11-10,Food and Nutrition Service (misc),Withdrawals,110
+2005-11-10,Food Stamps,Withdrawals,91
+2005-11-10,GSA programs,Withdrawals,91
+2005-11-10,NASA programs,Withdrawals,61
+2005-11-10,Commodity Credit Corporation programs,Deposits,36
+2005-11-10,Veterans Affairs programs,Withdrawals,87
+2005-11-10,Interest on Treasury Securities,Withdrawals,2
+2005-11-10,Justice Department programs,Withdrawals,49
+2005-11-10,Medicaid,Withdrawals,1197
+2005-11-10,Labor Dept. prgms (excl. unemployment),Withdrawals,61
+2005-11-10,Agriculture Loan Repayments (misc),Deposits,11
+2005-11-10,Unemployment Insurance Benefits,Withdrawals,101
+2005-11-10,Temporary Assistance for Needy Families (HHS),Withdrawals,44
+2005-11-10,Postal Service Money Orders and Other,Withdrawals,156
+2005-11-10,Social Security Benefits (EFT),Withdrawals,0
+2005-11-10,Medicare,Withdrawals,1017
+2005-11-10,Customs and Certain Excise Taxes,Deposits,89
+2005-11-10,Deposits by States,Deposits,101
+2005-11-10,Education Department programs,Deposits,249
+2005-11-10,Energy Department programs,Deposits,6
+2005-11-10,Estate and Gift Taxes,Deposits,66
+2005-11-10,Federal Reserve Earnings,Deposits,0
+2005-11-10,"Foreign Deposits, Military Sales",Deposits,2
+2005-11-10,Housing and Urban Development programs,Deposits,16
+2005-11-10,"Individual Income and Employment Taxes, Not Withheld",Deposits,135
+2005-11-10,Interest recd from T&L Depositaries,Deposits,1
+2005-11-10,Justice Department programs,Deposits,5
+2005-11-10,Postal Service,Deposits,373
+2005-11-10,Other Deposits,Deposits,54
+2005-11-10,Change in Balance of Uncollected Funds (closing balance $ 90),Deposits,-10
+2005-11-10,Commodity Credit Corporation programs,Withdrawals,374
+2005-11-10,Housing and Urban Development programs,Withdrawals,128
+2005-11-10,Health and Human Services Grants (misc),Withdrawals,286
+2005-11-10,Other Withdrawals,Withdrawals,1559
+2005-11-10,Fed. Highway Administration programs,Withdrawals,171
+2005-11-10,Federal Employees Insurance Payments,Withdrawals,480
+2005-11-10,Energy Department programs,Withdrawals,139
+2005-11-10,Education Department programs,Withdrawals,549
+2005-11-10,Defense Vendor Payments (EFT),Withdrawals,1349
+2005-11-14,Medicare,Withdrawals,1021
+2005-11-14,Medicaid,Withdrawals,874
+2005-11-14,Justice Department programs,Deposits,3
+2005-11-14,Interest recd from T&L Depositaries,Deposits,0
+2005-11-14,Agriculture Loan Repayments (misc),Deposits,18
+2005-11-14,Housing and Urban Development programs,Deposits,42
+2005-11-14,"Individual Income and Employment Taxes, Not Withheld",Deposits,159
+2005-11-14,Federal Reserve Earnings,Deposits,0
+2005-11-14,Education Department programs,Deposits,203
+2005-11-14,Energy Department programs,Deposits,13
+2005-11-14,Fed. Highway Administration programs,Withdrawals,116
+2005-11-14,Other Deposits,Deposits,1
+2005-11-14,Customs and Certain Excise Taxes,Deposits,157
+2005-11-14,GSA programs,Withdrawals,17
+2005-11-14,Health and Human Services Grants (misc),Withdrawals,325
+2005-11-14,FTD's Received (Table IV),Deposits,13404
+2005-11-14,Deposits by States,Deposits,64
+2005-11-14,"Foreign Deposits, Military Sales",Deposits,8
+2005-11-14,Federal Employees Insurance Payments,Withdrawals,116
+2005-11-14,Commodity Credit Corporation programs,Deposits,51
+2005-11-14,Justice Department programs,Withdrawals,107
+2005-11-14,Education Department programs,Withdrawals,274
+2005-11-14,Change in Balance of Uncollected Funds (closing balance $ 70),Deposits,19
+2005-11-14,NASA programs,Withdrawals,57
+2005-11-14,Energy Department programs,Withdrawals,126
+2005-11-14,Defense Vendor Payments (EFT),Withdrawals,1555
+2005-11-14,Veterans Affairs programs,Withdrawals,151
+2005-11-14,Estate and Gift Taxes,Deposits,74
+2005-11-14,Temporary Assistance for Needy Families (HHS),Withdrawals,150
+2005-11-14,Social Security Benefits (EFT),Withdrawals,0
+2005-11-14,Unemployment Insurance Benefits,Withdrawals,128
+2005-11-14,Food Stamps,Withdrawals,296
+2005-11-14,Food and Nutrition Service (misc),Withdrawals,260
+2005-11-14,Federal Salaries (EFT),Withdrawals,114
+2005-11-14,Commodity Credit Corporation programs,Withdrawals,400
+2005-11-14,Postal Service Money Orders and Other,Withdrawals,309
+2005-11-14,Labor Dept. prgms (excl. unemployment),Withdrawals,58
+2005-11-14,Interest on Treasury Securities,Withdrawals,2
+2005-11-14,Housing and Urban Development programs,Withdrawals,79
+2005-11-14,Postal Service,Deposits,401
+2005-11-14,Other Withdrawals,Withdrawals,1908
+2005-11-15,FTD's Received (Table IV),Deposits,7775
+2005-11-15,Energy Department programs,Deposits,6
+2005-11-15,Social Security Benefits (EFT),Withdrawals,0
+2005-11-15,Education Department programs,Withdrawals,318
+2005-11-15,Defense Vendor Payments (EFT),Withdrawals,1455
+2005-11-15,Commodity Credit Corporation programs,Withdrawals,242
+2005-11-15,Other Deposits,Deposits,76
+2005-11-15,Postal Service Money Orders and Other,Withdrawals,166
+2005-11-15,Veterans Affairs programs,Withdrawals,80
+2005-11-15,Other Withdrawals,Withdrawals,4457
+2005-11-15,Commodity Credit Corporation programs,Deposits,35
+2005-11-15,Customs and Certain Excise Taxes,Deposits,133
+2005-11-15,Agriculture Loan Repayments (misc),Deposits,24
+2005-11-15,Energy Department programs,Withdrawals,76
+2005-11-15,Food and Nutrition Service (misc),Withdrawals,92
+2005-11-15,Federal Employees Insurance Payments,Withdrawals,180
+2005-11-15,Federal Salaries (EFT),Withdrawals,216
+2005-11-15,Food Stamps,Withdrawals,155
+2005-11-15,GSA programs,Withdrawals,72
+2005-11-15,Health and Human Services Grants (misc),Withdrawals,399
+2005-11-15,Housing and Urban Development programs,Withdrawals,98
+2005-11-15,Justice Department programs,Deposits,10
+2005-11-15,Change in Balance of Uncollected Funds (closing balance $ 94),Deposits,-24
+2005-11-15,Fed. Highway Administration programs,Withdrawals,133
+2005-11-15,Medicaid,Withdrawals,959
+2005-11-15,Unemployment Insurance Benefits,Withdrawals,163
+2005-11-15,Temporary Assistance for Needy Families (HHS),Withdrawals,95
+2005-11-15,Postal Service,Deposits,584
+2005-11-15,NASA programs,Withdrawals,46
+2005-11-15,Deposits by States,Deposits,38
+2005-11-15,"Individual Income and Employment Taxes, Not Withheld",Deposits,203
+2005-11-15,"Foreign Deposits, Military Sales",Deposits,1
+2005-11-15,Housing and Urban Development programs,Deposits,36
+2005-11-15,Estate and Gift Taxes,Deposits,96
+2005-11-15,Education Department programs,Deposits,289
+2005-11-15,Interest recd from T&L Depositaries,Deposits,6
+2005-11-15,Interest on Treasury Securities,Withdrawals,22458
+2005-11-15,Justice Department programs,Withdrawals,21
+2005-11-15,Labor Dept. prgms (excl. unemployment),Withdrawals,28
+2005-11-15,Federal Reserve Earnings,Deposits,0
+2005-11-15,Medicare,Withdrawals,1418
+2005-11-16,Postal Service Money Orders and Other,Withdrawals,155
+2005-11-16,FTD's Received (Table IV),Deposits,12001
+2005-11-16,Medicaid,Withdrawals,798
+2005-11-16,Commodity Credit Corporation programs,Deposits,43
+2005-11-16,Agriculture Loan Repayments (misc),Deposits,13
+2005-11-16,Change in Balance of Uncollected Funds (closing balance $ 122),Deposits,-27
+2005-11-16,Medicare,Withdrawals,1614
+2005-11-16,Other Deposits,Deposits,56
+2005-11-16,Postal Service,Deposits,423
+2005-11-16,Justice Department programs,Deposits,18
+2005-11-16,Interest recd from T&L Depositaries,Deposits,0
+2005-11-16,"Individual Income and Employment Taxes, Not Withheld",Deposits,254
+2005-11-16,Housing and Urban Development programs,Deposits,20
+2005-11-16,"Foreign Deposits, Military Sales",Deposits,5
+2005-11-16,Federal Reserve Earnings,Deposits,278
+2005-11-16,Estate and Gift Taxes,Deposits,188
+2005-11-16,Food and Nutrition Service (misc),Withdrawals,148
+2005-11-16,Fed. Highway Administration programs,Withdrawals,181
+2005-11-16,Energy Department programs,Withdrawals,68
+2005-11-16,Education Department programs,Withdrawals,364
+2005-11-16,GSA programs,Withdrawals,102
+2005-11-16,Federal Employees Insurance Payments,Withdrawals,256
+2005-11-16,Defense Vendor Payments (EFT),Withdrawals,917
+2005-11-16,Social Security Benefits (EFT),Withdrawals,4316
+2005-11-16,NASA programs,Withdrawals,138
+2005-11-16,Veterans Affairs programs,Withdrawals,49
+2005-11-16,Commodity Credit Corporation programs,Withdrawals,421
+2005-11-16,Labor Dept. prgms (excl. unemployment),Withdrawals,61
+2005-11-16,Justice Department programs,Withdrawals,92
+2005-11-16,Deposits by States,Deposits,69
+2005-11-16,Unemployment Insurance Benefits,Withdrawals,109
+2005-11-16,Health and Human Services Grants (misc),Withdrawals,295
+2005-11-16,Interest on Treasury Securities,Withdrawals,3
+2005-11-16,Housing and Urban Development programs,Withdrawals,129
+2005-11-16,Customs and Certain Excise Taxes,Deposits,137
+2005-11-16,Energy Department programs,Deposits,13
+2005-11-16,Education Department programs,Deposits,38
+2005-11-16,Federal Salaries (EFT),Withdrawals,167
+2005-11-16,Temporary Assistance for Needy Families (HHS),Withdrawals,88
+2005-11-16,Other Withdrawals,Withdrawals,1740
+2005-11-16,Food Stamps,Withdrawals,80
+2005-11-17,FTD's Received (Table IV),Deposits,2151
+2005-11-17,Health and Human Services Grants (misc),Withdrawals,290
+2005-11-17,Interest on Treasury Securities,Withdrawals,2
+2005-11-17,Housing and Urban Development programs,Withdrawals,97
+2005-11-17,GSA programs,Withdrawals,76
+2005-11-17,Temporary Assistance for Needy Families (HHS),Withdrawals,21
+2005-11-17,Food Stamps,Withdrawals,70
+2005-11-17,Medicare,Withdrawals,1206
+2005-11-17,NASA programs,Withdrawals,86
+2005-11-17,Medicaid,Withdrawals,839
+2005-11-17,Labor Dept. prgms (excl. unemployment),Withdrawals,50
+2005-11-17,Deposits by States,Deposits,32
+2005-11-17,Social Security Benefits (EFT),Withdrawals,0
+2005-11-17,Unemployment Insurance Benefits,Withdrawals,98
+2005-11-17,Other Withdrawals,Withdrawals,1372
+2005-11-17,Veterans Affairs programs,Withdrawals,70
+2005-11-17,"Foreign Deposits, Military Sales",Deposits,17
+2005-11-17,Postal Service Money Orders and Other,Withdrawals,119
+2005-11-17,Agriculture Loan Repayments (misc),Deposits,12
+2005-11-17,Commodity Credit Corporation programs,Deposits,37
+2005-11-17,Customs and Certain Excise Taxes,Deposits,93
+2005-11-17,Education Department programs,Deposits,194
+2005-11-17,Energy Department programs,Deposits,12
+2005-11-17,Estate and Gift Taxes,Deposits,95
+2005-11-17,Federal Reserve Earnings,Deposits,0
+2005-11-17,Housing and Urban Development programs,Deposits,16
+2005-11-17,"Individual Income and Employment Taxes, Not Withheld",Deposits,151
+2005-11-17,Interest recd from T&L Depositaries,Deposits,2
+2005-11-17,Justice Department programs,Deposits,8
+2005-11-17,Postal Service,Deposits,369
+2005-11-17,Other Deposits,Deposits,214
+2005-11-17,Change in Balance of Uncollected Funds (closing balance $ 97),Deposits,25
+2005-11-17,Commodity Credit Corporation programs,Withdrawals,349
+2005-11-17,Defense Vendor Payments (EFT),Withdrawals,1083
+2005-11-17,Education Department programs,Withdrawals,291
+2005-11-17,Energy Department programs,Withdrawals,107
+2005-11-17,Justice Department programs,Withdrawals,60
+2005-11-17,Federal Employees Insurance Payments,Withdrawals,218
+2005-11-17,Fed. Highway Administration programs,Withdrawals,165
+2005-11-17,Federal Salaries (EFT),Withdrawals,156
+2005-11-17,Food and Nutrition Service (misc),Withdrawals,112
+2005-11-18,Food Stamps,Withdrawals,60
+2005-11-18,Agriculture Loan Repayments (misc),Deposits,17
+2005-11-18,Commodity Credit Corporation programs,Deposits,32
+2005-11-18,Customs and Certain Excise Taxes,Deposits,116
+2005-11-18,Deposits by States,Deposits,55
+2005-11-18,Temporary Assistance for Needy Families (HHS),Withdrawals,26
+2005-11-18,Education Department programs,Deposits,73
+2005-11-18,Estate and Gift Taxes,Deposits,145
+2005-11-18,Federal Reserve Earnings,Deposits,0
+2005-11-18,Housing and Urban Development programs,Deposits,19
+2005-11-18,Justice Department programs,Deposits,7
+2005-11-18,"Individual Income and Employment Taxes, Not Withheld",Deposits,198
+2005-11-18,Interest recd from T&L Depositaries,Deposits,0
+2005-11-18,Interest on Treasury Securities,Withdrawals,2
+2005-11-18,Postal Service,Deposits,361
+2005-11-18,Veterans Affairs programs,Withdrawals,110
+2005-11-18,Social Security Benefits (EFT),Withdrawals,0
+2005-11-18,Other Withdrawals,Withdrawals,1343
+2005-11-18,"Foreign Deposits, Military Sales",Deposits,7
+2005-11-18,Justice Department programs,Withdrawals,60
+2005-11-18,Health and Human Services Grants (misc),Withdrawals,249
+2005-11-18,Housing and Urban Development programs,Withdrawals,103
+2005-11-18,Fed. Highway Administration programs,Withdrawals,93
+2005-11-18,Federal Employees Insurance Payments,Withdrawals,104
+2005-11-18,Energy Department programs,Withdrawals,108
+2005-11-18,Education Department programs,Withdrawals,1006
+2005-11-18,GSA programs,Withdrawals,19
+2005-11-18,Unemployment Insurance Benefits,Withdrawals,84
+2005-11-18,FTD's Received (Table IV),Deposits,6883
+2005-11-18,Federal Salaries (EFT),Withdrawals,2432
+2005-11-18,Labor Dept. prgms (excl. unemployment),Withdrawals,58
+2005-11-18,Medicare,Withdrawals,1187
+2005-11-18,NASA programs,Withdrawals,58
+2005-11-18,Postal Service Money Orders and Other,Withdrawals,155
+2005-11-18,Defense Vendor Payments (EFT),Withdrawals,1341
+2005-11-18,Commodity Credit Corporation programs,Withdrawals,283
+2005-11-18,Change in Balance of Uncollected Funds (closing balance $ 94),Deposits,3
+2005-11-18,Energy Department programs,Deposits,314
+2005-11-18,Medicaid,Withdrawals,489
+2005-11-18,Food and Nutrition Service (misc),Withdrawals,86
+2005-11-21,Health and Human Services Grants (misc),Withdrawals,291
+2005-11-21,FTD's Received (Table IV),Deposits,8595
+2005-11-21,Justice Department programs,Deposits,12
+2005-11-21,Estate and Gift Taxes,Deposits,119
+2005-11-21,Food Stamps,Withdrawals,146
+2005-11-21,Federal Salaries (EFT),Withdrawals,1131
+2005-11-21,Defense Vendor Payments (EFT),Withdrawals,1260
+2005-11-21,Commodity Credit Corporation programs,Withdrawals,392
+2005-11-21,Change in Balance of Uncollected Funds (closing balance $ 50),Deposits,44
+2005-11-21,Other Deposits,Deposits,128
+2005-11-21,Commodity Credit Corporation programs,Deposits,36
+2005-11-21,Customs and Certain Excise Taxes,Deposits,111
+2005-11-21,Deposits by States,Deposits,58
+2005-11-21,Education Department programs,Deposits,196
+2005-11-21,Energy Department programs,Deposits,55
+2005-11-21,Postal Service,Deposits,406
+2005-11-21,Temporary Assistance for Needy Families (HHS),Withdrawals,38
+2005-11-21,Postal Service Money Orders and Other,Withdrawals,344
+2005-11-21,Veterans Affairs programs,Withdrawals,110
+2005-11-21,Other Withdrawals,Withdrawals,1448
+2005-11-21,Medicare,Withdrawals,1017
+2005-11-21,Education Department programs,Withdrawals,971
+2005-11-21,Fed. Highway Administration programs,Withdrawals,79
+2005-11-21,Agriculture Loan Repayments (misc),Deposits,16
+2005-11-21,Federal Employees Insurance Payments,Withdrawals,93
+2005-11-21,Food and Nutrition Service (misc),Withdrawals,194
+2005-11-21,GSA programs,Withdrawals,49
+2005-11-21,Housing and Urban Development programs,Withdrawals,109
+2005-11-21,Housing and Urban Development programs,Deposits,33
+2005-11-21,Interest on Treasury Securities,Withdrawals,3
+2005-11-21,Justice Department programs,Withdrawals,51
+2005-11-21,Energy Department programs,Withdrawals,79
+2005-11-21,Labor Dept. prgms (excl. unemployment),Withdrawals,66
+2005-11-21,NASA programs,Withdrawals,37
+2005-11-21,Social Security Benefits (EFT),Withdrawals,0
+2005-11-21,"Individual Income and Employment Taxes, Not Withheld",Deposits,198
+2005-11-21,"Foreign Deposits, Military Sales",Deposits,7
+2005-11-21,Unemployment Insurance Benefits,Withdrawals,136
+2005-11-21,Federal Reserve Earnings,Deposits,0
+2005-11-21,Interest recd from T&L Depositaries,Deposits,0
+2005-11-21,Medicaid,Withdrawals,587
+2005-11-22,Justice Department programs,Deposits,7
+2005-11-22,FTD's Received (Table IV),Deposits,1562
+2005-11-22,Education Department programs,Deposits,123
+2005-11-22,Housing and Urban Development programs,Deposits,32
+2005-11-22,Estate and Gift Taxes,Deposits,115
+2005-11-22,Agriculture Loan Repayments (misc),Deposits,25
+2005-11-22,Customs and Certain Excise Taxes,Deposits,121
+2005-11-22,Commodity Credit Corporation programs,Deposits,28
+2005-11-22,Other Deposits,Deposits,76
+2005-11-22,Federal Salaries (EFT),Withdrawals,608
+2005-11-22,Other Withdrawals,Withdrawals,1610
+2005-11-22,Veterans Affairs programs,Withdrawals,77
+2005-11-22,Justice Department programs,Withdrawals,97
+2005-11-22,Temporary Assistance for Needy Families (HHS),Withdrawals,193
+2005-11-22,Change in Balance of Uncollected Funds (closing balance $ 124),Deposits,-75
+2005-11-22,Deposits by States,Deposits,27
+2005-11-22,Postal Service,Deposits,490
+2005-11-22,Federal Employees Insurance Payments,Withdrawals,172
+2005-11-22,Interest recd from T&L Depositaries,Deposits,2
+2005-11-22,"Individual Income and Employment Taxes, Not Withheld",Deposits,268
+2005-11-22,Food Stamps,Withdrawals,83
+2005-11-22,Interest on Treasury Securities,Withdrawals,3
+2005-11-22,GSA programs,Withdrawals,36
+2005-11-22,Unemployment Insurance Benefits,Withdrawals,158
+2005-11-22,"Foreign Deposits, Military Sales",Deposits,7
+2005-11-22,Health and Human Services Grants (misc),Withdrawals,293
+2005-11-22,Energy Department programs,Withdrawals,223
+2005-11-22,Food and Nutrition Service (misc),Withdrawals,103
+2005-11-22,Fed. Highway Administration programs,Withdrawals,133
+2005-11-22,Federal Reserve Earnings,Deposits,0
+2005-11-22,Housing and Urban Development programs,Withdrawals,92
+2005-11-22,Commodity Credit Corporation programs,Withdrawals,242
+2005-11-22,Energy Department programs,Deposits,37
+2005-11-22,Social Security Benefits (EFT),Withdrawals,0
+2005-11-22,Postal Service Money Orders and Other,Withdrawals,214
+2005-11-22,NASA programs,Withdrawals,68
+2005-11-22,Medicare,Withdrawals,1546
+2005-11-22,Medicaid,Withdrawals,756
+2005-11-22,Labor Dept. prgms (excl. unemployment),Withdrawals,30
+2005-11-22,Defense Vendor Payments (EFT),Withdrawals,1481
+2005-11-22,Education Department programs,Withdrawals,304
+2005-11-23,FTD's Received (Table IV),Deposits,6937
+2005-11-23,Medicaid,Withdrawals,700
+2005-11-23,Unemployment Insurance Benefits,Withdrawals,105
+2005-11-23,Defense Vendor Payments (EFT),Withdrawals,1111
+2005-11-23,Social Security Benefits (EFT),Withdrawals,4407
+2005-11-23,Change in Balance of Uncollected Funds (closing balance $ 206),Deposits,-81
+2005-11-23,Other Deposits,Deposits,2
+2005-11-23,Postal Service,Deposits,373
+2005-11-23,Interest recd from T&L Depositaries,Deposits,2
+2005-11-23,Customs and Certain Excise Taxes,Deposits,414
+2005-11-23,"Individual Income and Employment Taxes, Not Withheld",Deposits,229
+2005-11-23,Commodity Credit Corporation programs,Withdrawals,327
+2005-11-23,Temporary Assistance for Needy Families (HHS),Withdrawals,30
+2005-11-23,"Foreign Deposits, Military Sales",Deposits,3
+2005-11-23,Energy Department programs,Deposits,58
+2005-11-23,Education Department programs,Deposits,83
+2005-11-23,Deposits by States,Deposits,32
+2005-11-23,Food Stamps,Withdrawals,64
+2005-11-23,Federal Salaries (EFT),Withdrawals,720
+2005-11-23,Fed. Highway Administration programs,Withdrawals,152
+2005-11-23,Federal Employees Insurance Payments,Withdrawals,428
+2005-11-23,Estate and Gift Taxes,Deposits,102
+2005-11-23,Energy Department programs,Withdrawals,241
+2005-11-23,Housing and Urban Development programs,Deposits,23
+2005-11-23,Other Withdrawals,Withdrawals,5033
+2005-11-23,Postal Service Money Orders and Other,Withdrawals,182
+2005-11-23,NASA programs,Withdrawals,138
+2005-11-23,Medicare,Withdrawals,1705
+2005-11-23,Labor Dept. prgms (excl. unemployment),Withdrawals,117
+2005-11-23,Agriculture Loan Repayments (misc),Deposits,14
+2005-11-23,Justice Department programs,Withdrawals,46
+2005-11-23,Veterans Affairs programs,Withdrawals,76
+2005-11-23,Education Department programs,Withdrawals,358
+2005-11-23,Housing and Urban Development programs,Withdrawals,90
+2005-11-23,Health and Human Services Grants (misc),Withdrawals,339
+2005-11-23,GSA programs,Withdrawals,55
+2005-11-23,Federal Reserve Earnings,Deposits,382
+2005-11-23,Commodity Credit Corporation programs,Deposits,36
+2005-11-23,Food and Nutrition Service (misc),Withdrawals,146
+2005-11-23,Justice Department programs,Deposits,6
+2005-11-23,Interest on Treasury Securities,Withdrawals,3
+2005-11-25,FTD's Received (Table IV),Deposits,7290
+2005-11-25,Other Deposits,Deposits,71
+2005-11-25,Commodity Credit Corporation programs,Withdrawals,273
+2005-11-25,NASA programs,Withdrawals,30
+2005-11-25,Education Department programs,Withdrawals,107
+2005-11-25,Energy Department programs,Withdrawals,59
+2005-11-25,Federal Employees Insurance Payments,Withdrawals,168
+2005-11-25,Fed. Highway Administration programs,Withdrawals,100
+2005-11-25,Federal Salaries (EFT),Withdrawals,146
+2005-11-25,Food and Nutrition Service (misc),Withdrawals,122
+2005-11-25,Food Stamps,Withdrawals,96
+2005-11-25,GSA programs,Withdrawals,97
+2005-11-25,Health and Human Services Grants (misc),Withdrawals,295
+2005-11-25,Housing and Urban Development programs,Withdrawals,109
+2005-11-25,Interest on Treasury Securities,Withdrawals,2
+2005-11-25,Justice Department programs,Withdrawals,66
+2005-11-25,Labor Dept. prgms (excl. unemployment),Withdrawals,144
+2005-11-25,Postal Service,Deposits,375
+2005-11-25,Interest recd from T&L Depositaries,Deposits,4
+2005-11-25,Unemployment Insurance Benefits,Withdrawals,68
+2005-11-25,"Foreign Deposits, Military Sales",Deposits,11
+2005-11-25,Postal Service Money Orders and Other,Withdrawals,321
+2005-11-25,Other Withdrawals,Withdrawals,1767
+2005-11-25,Change in Balance of Uncollected Funds (closing balance $ 89),Deposits,116
+2005-11-25,Temporary Assistance for Needy Families (HHS),Withdrawals,75
+2005-11-25,Agriculture Loan Repayments (misc),Deposits,20
+2005-11-25,Commodity Credit Corporation programs,Deposits,43
+2005-11-25,Customs and Certain Excise Taxes,Deposits,93
+2005-11-25,Deposits by States,Deposits,9
+2005-11-25,Education Department programs,Deposits,140
+2005-11-25,Energy Department programs,Deposits,38
+2005-11-25,Federal Reserve Earnings,Deposits,0
+2005-11-25,Estate and Gift Taxes,Deposits,155
+2005-11-25,Social Security Benefits (EFT),Withdrawals,0
+2005-11-25,Housing and Urban Development programs,Deposits,16
+2005-11-25,"Individual Income and Employment Taxes, Not Withheld",Deposits,164
+2005-11-25,Veterans Affairs programs,Withdrawals,61
+2005-11-25,Medicare,Withdrawals,983
+2005-11-25,Medicaid,Withdrawals,740
+2005-11-25,Defense Vendor Payments (EFT),Withdrawals,1673
+2005-11-25,Justice Department programs,Deposits,6
+2005-11-28,Education Department programs,Withdrawals,248
+2005-11-28,"Individual Income and Employment Taxes, Not Withheld",Deposits,142
+2005-11-28,Unemployment Insurance Benefits,Withdrawals,136
+2005-11-28,Fed. Highway Administration programs,Withdrawals,118
+2005-11-28,Federal Salaries (EFT),Withdrawals,70
+2005-11-28,Food and Nutrition Service (misc),Withdrawals,93
+2005-11-28,Food Stamps,Withdrawals,81
+2005-11-28,GSA programs,Withdrawals,10
+2005-11-28,Health and Human Services Grants (misc),Withdrawals,59
+2005-11-28,Housing and Urban Development programs,Withdrawals,166
+2005-11-28,Federal Employees Insurance Payments,Withdrawals,86
+2005-11-28,Interest on Treasury Securities,Withdrawals,4
+2005-11-28,Labor Dept. prgms (excl. unemployment),Withdrawals,25
+2005-11-28,Medicaid,Withdrawals,722
+2005-11-28,Medicare,Withdrawals,1032
+2005-11-28,NASA programs,Withdrawals,5
+2005-11-28,Postal Service Money Orders and Other,Withdrawals,182
+2005-11-28,Change in Balance of Uncollected Funds (closing balance $ 25),Deposits,65
+2005-11-28,Other Withdrawals,Withdrawals,997
+2005-11-28,Social Security Benefits (EFT),Withdrawals,0
+2005-11-28,Veterans Affairs programs,Withdrawals,125
+2005-11-28,Justice Department programs,Withdrawals,81
+2005-11-28,Agriculture Loan Repayments (misc),Deposits,19
+2005-11-28,Commodity Credit Corporation programs,Withdrawals,209
+2005-11-28,FTD's Received (Table IV),Deposits,6206
+2005-11-28,Commodity Credit Corporation programs,Deposits,44
+2005-11-28,Customs and Certain Excise Taxes,Deposits,142
+2005-11-28,Deposits by States,Deposits,37
+2005-11-28,Education Department programs,Deposits,199
+2005-11-28,Federal Reserve Earnings,Deposits,0
+2005-11-28,Energy Department programs,Deposits,45
+2005-11-28,Other Deposits,Deposits,1
+2005-11-28,Temporary Assistance for Needy Families (HHS),Withdrawals,14
+2005-11-28,Housing and Urban Development programs,Deposits,13
+2005-11-28,Interest recd from T&L Depositaries,Deposits,0
+2005-11-28,Justice Department programs,Deposits,13
+2005-11-28,"Foreign Deposits, Military Sales",Deposits,1
+2005-11-28,Postal Service,Deposits,339
+2005-11-28,Energy Department programs,Withdrawals,51
+2005-11-28,Defense Vendor Payments (EFT),Withdrawals,695
+2005-11-28,Estate and Gift Taxes,Deposits,82
+2005-11-29,FTD's Received (Table IV),Deposits,3467
+2005-11-29,Housing and Urban Development programs,Deposits,22
+2005-11-29,Medicare,Withdrawals,1590
+2005-11-29,Postal Service Money Orders and Other,Withdrawals,166
+2005-11-29,NASA programs,Withdrawals,50
+2005-11-29,Other Withdrawals,Withdrawals,2078
+2005-11-29,Unemployment Insurance Benefits,Withdrawals,150
+2005-11-29,Energy Department programs,Withdrawals,95
+2005-11-29,Federal Employees Insurance Payments,Withdrawals,271
+2005-11-29,Fed. Highway Administration programs,Withdrawals,99
+2005-11-29,Social Security Benefits (EFT),Withdrawals,0
+2005-11-29,Federal Salaries (EFT),Withdrawals,103
+2005-11-29,Other Deposits,Deposits,62
+2005-11-29,Food Stamps,Withdrawals,51
+2005-11-29,Health and Human Services Grants (misc),Withdrawals,499
+2005-11-29,Housing and Urban Development programs,Withdrawals,70
+2005-11-29,Interest on Treasury Securities,Withdrawals,3
+2005-11-29,Justice Department programs,Withdrawals,24
+2005-11-29,Labor Dept. prgms (excl. unemployment),Withdrawals,36
+2005-11-29,Food and Nutrition Service (misc),Withdrawals,92
+2005-11-29,Energy Department programs,Deposits,22
+2005-11-29,Postal Service,Deposits,404
+2005-11-29,Justice Department programs,Deposits,12
+2005-11-29,Veterans Affairs programs,Withdrawals,47
+2005-11-29,Change in Balance of Uncollected Funds (closing balance $ 78),Deposits,-53
+2005-11-29,Defense Vendor Payments (EFT),Withdrawals,1975
+2005-11-29,Temporary Assistance for Needy Families (HHS),Withdrawals,96
+2005-11-29,Commodity Credit Corporation programs,Withdrawals,179
+2005-11-29,Agriculture Loan Repayments (misc),Deposits,29
+2005-11-29,Commodity Credit Corporation programs,Deposits,17
+2005-11-29,Medicaid,Withdrawals,670
+2005-11-29,Customs and Certain Excise Taxes,Deposits,148
+2005-11-29,Education Department programs,Withdrawals,334
+2005-11-29,Education Department programs,Deposits,99
+2005-11-29,Estate and Gift Taxes,Deposits,75
+2005-11-29,"Foreign Deposits, Military Sales",Deposits,3
+2005-11-29,Federal Reserve Earnings,Deposits,0
+2005-11-29,"Individual Income and Employment Taxes, Not Withheld",Deposits,234
+2005-11-29,Interest recd from T&L Depositaries,Deposits,0
+2005-11-29,Deposits by States,Deposits,34
+2005-11-29,GSA programs,Withdrawals,81
+2005-11-30,FTD's Received (Table IV),Deposits,6694
+2005-11-30,Other Withdrawals,Withdrawals,1779
+2005-11-30,Federal Employees Insurance Payments,Withdrawals,320
+2005-11-30,Change in Balance of Uncollected Funds (closing balance $ 78),Deposits,0
+2005-11-30,Other Deposits,Deposits,1463
+2005-11-30,Postal Service,Deposits,366
+2005-11-30,Justice Department programs,Deposits,5
+2005-11-30,Interest recd from T&L Depositaries,Deposits,0
+2005-11-30,"Individual Income and Employment Taxes, Not Withheld",Deposits,198
+2005-11-30,"Foreign Deposits, Military Sales",Deposits,31
+2005-11-30,Defense Vendor Payments (EFT),Withdrawals,780
+2005-11-30,Agriculture Loan Repayments (misc),Deposits,86
+2005-11-30,Estate and Gift Taxes,Deposits,173
+2005-11-30,Energy Department programs,Deposits,59
+2005-11-30,Education Department programs,Deposits,205
+2005-11-30,Deposits by States,Deposits,404
+2005-11-30,Customs and Certain Excise Taxes,Deposits,150
+2005-11-30,Commodity Credit Corporation programs,Deposits,109
+2005-11-30,Fed. Highway Administration programs,Withdrawals,141
+2005-11-30,Federal Reserve Earnings,Deposits,707
+2005-11-30,Housing and Urban Development programs,Deposits,29
+2005-11-30,Commodity Credit Corporation programs,Withdrawals,325
+2005-11-30,Veterans Affairs programs,Withdrawals,44
+2005-11-30,Unemployment Insurance Benefits,Withdrawals,116
+2005-11-30,Temporary Assistance for Needy Families (HHS),Withdrawals,82
+2005-11-30,Social Security Benefits (EFT),Withdrawals,0
+2005-11-30,Postal Service Money Orders and Other,Withdrawals,155
+2005-11-30,NASA programs,Withdrawals,32
+2005-11-30,Medicare,Withdrawals,1756
+2005-11-30,Medicaid,Withdrawals,1148
+2005-11-30,Labor Dept. prgms (excl. unemployment),Withdrawals,68
+2005-11-30,Justice Department programs,Withdrawals,10
+2005-11-30,Interest on Treasury Securities,Withdrawals,1637
+2005-11-30,Housing and Urban Development programs,Withdrawals,107
+2005-11-30,Health and Human Services Grants (misc),Withdrawals,574
+2005-11-30,GSA programs,Withdrawals,38
+2005-11-30,Food Stamps,Withdrawals,38
+2005-11-30,Food and Nutrition Service (misc),Withdrawals,145
+2005-11-30,Federal Salaries (EFT),Withdrawals,145
+2005-11-30,Education Department programs,Withdrawals,314
+2005-11-30,Energy Department programs,Withdrawals,232
+2005-12-01,FTD's Received (Table IV),Deposits,11001
+2005-12-01,Justice Department programs,Deposits,2
+2005-12-01,Food and Nutrition Service (misc),Withdrawals,79
+2005-12-01,Housing and Urban Development programs,Withdrawals,1972
+2005-12-01,Interest on Treasury Securities,Withdrawals,595
+2005-12-01,Justice Department programs,Withdrawals,9
+2005-12-01,Labor Dept. prgms (excl. unemployment),Withdrawals,55
+2005-12-01,Federal Employees Insurance Payments,Withdrawals,108
+2005-12-01,Food Stamps,Withdrawals,47
+2005-12-01,Medicare,Withdrawals,5597
+2005-12-01,Health and Human Services Grants (misc),Withdrawals,278
+2005-12-01,Postal Service Money Orders and Other,Withdrawals,131
+2005-12-01,Temporary Assistance for Needy Families (HHS),Withdrawals,54
+2005-12-01,Unemployment Insurance Benefits,Withdrawals,115
+2005-12-01,Veterans Affairs programs,Withdrawals,103
+2005-12-01,Other Withdrawals,Withdrawals,15513
+2005-12-01,Fed. Highway Administration programs,Withdrawals,67
+2005-12-01,NASA programs,Withdrawals,64
+2005-12-01,Agriculture Loan Repayments (misc),Deposits,29
+2005-12-01,Social Security Benefits (EFT),Withdrawals,160
+2005-12-01,GSA programs,Withdrawals,361
+2005-12-01,Medicaid,Withdrawals,901
+2005-12-01,Customs and Certain Excise Taxes,Deposits,97
+2005-12-01,Education Department programs,Deposits,59
+2005-12-01,Energy Department programs,Deposits,51
+2005-12-01,Estate and Gift Taxes,Deposits,98
+2005-12-01,Federal Reserve Earnings,Deposits,0
+2005-12-01,"Foreign Deposits, Military Sales",Deposits,476
+2005-12-01,Housing and Urban Development programs,Deposits,22
+2005-12-01,Energy Department programs,Withdrawals,196
+2005-12-01,Deposits by States,Deposits,78
+2005-12-01,Interest recd from T&L Depositaries,Deposits,4
+2005-12-01,Other Deposits,Deposits,168
+2005-12-01,Change in Balance of Uncollected Funds (closing balance $ 172),Deposits,-94
+2005-12-01,Commodity Credit Corporation programs,Withdrawals,211
+2005-12-01,Defense Vendor Payments (EFT),Withdrawals,567
+2005-12-01,Education Department programs,Withdrawals,187
+2005-12-01,"Individual Income and Employment Taxes, Not Withheld",Deposits,219
+2005-12-01,Commodity Credit Corporation programs,Deposits,35
+2005-12-01,Postal Service,Deposits,372
+2005-12-01,Federal Salaries (EFT),Withdrawals,371
+2005-12-02,FTD's Received (Table IV),Deposits,7147
+2005-12-02,Agriculture Loan Repayments (misc),Deposits,17
+2005-12-02,Fed. Highway Administration programs,Withdrawals,86
+2005-12-02,Energy Department programs,Withdrawals,66
+2005-12-02,Education Department programs,Withdrawals,169
+2005-12-02,"Foreign Deposits, Military Sales",Deposits,6
+2005-12-02,Commodity Credit Corporation programs,Withdrawals,249
+2005-12-02,Change in Balance of Uncollected Funds (closing balance $ 74),Deposits,98
+2005-12-02,Other Deposits,Deposits,1
+2005-12-02,Postal Service,Deposits,386
+2005-12-02,Federal Employees Insurance Payments,Withdrawals,117
+2005-12-02,Justice Department programs,Deposits,14
+2005-12-02,"Individual Income and Employment Taxes, Not Withheld",Deposits,164
+2005-12-02,Defense Vendor Payments (EFT),Withdrawals,577
+2005-12-02,Housing and Urban Development programs,Deposits,20
+2005-12-02,Veterans Affairs programs,Withdrawals,204
+2005-12-02,Estate and Gift Taxes,Deposits,33
+2005-12-02,Energy Department programs,Deposits,8
+2005-12-02,Education Department programs,Deposits,96
+2005-12-02,Deposits by States,Deposits,21
+2005-12-02,Interest recd from T&L Depositaries,Deposits,0
+2005-12-02,Customs and Certain Excise Taxes,Deposits,89
+2005-12-02,Commodity Credit Corporation programs,Deposits,34
+2005-12-02,Federal Reserve Earnings,Deposits,0
+2005-12-02,Other Withdrawals,Withdrawals,2361
+2005-12-02,Unemployment Insurance Benefits,Withdrawals,102
+2005-12-02,Medicaid,Withdrawals,497
+2005-12-02,Justice Department programs,Withdrawals,322
+2005-12-02,Postal Service Money Orders and Other,Withdrawals,181
+2005-12-02,NASA programs,Withdrawals,53
+2005-12-02,Federal Salaries (EFT),Withdrawals,2453
+2005-12-02,Social Security Benefits (EFT),Withdrawals,21184
+2005-12-02,Labor Dept. prgms (excl. unemployment),Withdrawals,51
+2005-12-02,Health and Human Services Grants (misc),Withdrawals,245
+2005-12-02,Medicare,Withdrawals,1097
+2005-12-02,Housing and Urban Development programs,Withdrawals,138
+2005-12-02,Temporary Assistance for Needy Families (HHS),Withdrawals,68
+2005-12-02,GSA programs,Withdrawals,14
+2005-12-02,Food Stamps,Withdrawals,51
+2005-12-02,Food and Nutrition Service (misc),Withdrawals,96
+2005-12-02,Interest on Treasury Securities,Withdrawals,2
+2005-12-05,Federal Salaries (EFT),Withdrawals,1127
+2005-12-05,Food and Nutrition Service (misc),Withdrawals,200
+2005-12-05,Commodity Credit Corporation programs,Deposits,26
+2005-12-05,Agriculture Loan Repayments (misc),Deposits,18
+2005-12-05,FTD's Received (Table IV),Deposits,8404
+2005-12-05,Food Stamps,Withdrawals,193
+2005-12-05,GSA programs,Withdrawals,40
+2005-12-05,Other Withdrawals,Withdrawals,3471
+2005-12-05,Housing and Urban Development programs,Withdrawals,141
+2005-12-05,Interest on Treasury Securities,Withdrawals,2
+2005-12-05,Justice Department programs,Withdrawals,105
+2005-12-05,Labor Dept. prgms (excl. unemployment),Withdrawals,41
+2005-12-05,Medicaid,Withdrawals,488
+2005-12-05,Medicare,Withdrawals,915
+2005-12-05,NASA programs,Withdrawals,18
+2005-12-05,Postal Service Money Orders and Other,Withdrawals,318
+2005-12-05,Social Security Benefits (EFT),Withdrawals,0
+2005-12-05,Temporary Assistance for Needy Families (HHS),Withdrawals,106
+2005-12-05,Unemployment Insurance Benefits,Withdrawals,139
+2005-12-05,Veterans Affairs programs,Withdrawals,101
+2005-12-05,Fed. Highway Administration programs,Withdrawals,108
+2005-12-05,Change in Balance of Uncollected Funds (closing balance $ 44),Deposits,29
+2005-12-05,Health and Human Services Grants (misc),Withdrawals,317
+2005-12-05,Federal Employees Insurance Payments,Withdrawals,102
+2005-12-05,Customs and Certain Excise Taxes,Deposits,101
+2005-12-05,Deposits by States,Deposits,16
+2005-12-05,Education Department programs,Deposits,154
+2005-12-05,Energy Department programs,Deposits,7
+2005-12-05,Estate and Gift Taxes,Deposits,25
+2005-12-05,Federal Reserve Earnings,Deposits,0
+2005-12-05,"Foreign Deposits, Military Sales",Deposits,10
+2005-12-05,Energy Department programs,Withdrawals,70
+2005-12-05,Housing and Urban Development programs,Deposits,27
+2005-12-05,Interest recd from T&L Depositaries,Deposits,0
+2005-12-05,Justice Department programs,Deposits,6
+2005-12-05,Postal Service,Deposits,459
+2005-12-05,Education Department programs,Withdrawals,201
+2005-12-05,Commodity Credit Corporation programs,Withdrawals,325
+2005-12-05,Defense Vendor Payments (EFT),Withdrawals,2144
+2005-12-05,"Individual Income and Employment Taxes, Not Withheld",Deposits,188
+2005-12-06,Fed. Highway Administration programs,Withdrawals,91
+2005-12-06,FTD's Received (Table IV),Deposits,1848
+2005-12-06,Postal Service,Deposits,618
+2005-12-06,Agriculture Loan Repayments (misc),Deposits,29
+2005-12-06,Deposits by States,Deposits,18
+2005-12-06,Education Department programs,Deposits,84
+2005-12-06,Education Department programs,Withdrawals,184
+2005-12-06,Energy Department programs,Withdrawals,73
+2005-12-06,Postal Service Money Orders and Other,Withdrawals,272
+2005-12-06,Temporary Assistance for Needy Families (HHS),Withdrawals,50
+2005-12-06,Commodity Credit Corporation programs,Deposits,33
+2005-12-06,Estate and Gift Taxes,Deposits,203
+2005-12-06,Commodity Credit Corporation programs,Withdrawals,218
+2005-12-06,Justice Department programs,Deposits,24
+2005-12-06,"Individual Income and Employment Taxes, Not Withheld",Deposits,260
+2005-12-06,Housing and Urban Development programs,Deposits,0
+2005-12-06,"Foreign Deposits, Military Sales",Deposits,32
+2005-12-06,Federal Reserve Earnings,Deposits,0
+2005-12-06,Energy Department programs,Deposits,13
+2005-12-06,Unemployment Insurance Benefits,Withdrawals,147
+2005-12-06,Interest recd from T&L Depositaries,Deposits,0
+2005-12-06,Other Deposits,Deposits,203
+2005-12-06,Change in Balance of Uncollected Funds (closing balance $ 112),Deposits,-67
+2005-12-06,GSA programs,Withdrawals,27
+2005-12-06,Federal Employees Insurance Payments,Withdrawals,114
+2005-12-06,Other Withdrawals,Withdrawals,3167
+2005-12-06,Customs and Certain Excise Taxes,Deposits,113
+2005-12-06,Food Stamps,Withdrawals,107
+2005-12-06,Federal Salaries (EFT),Withdrawals,502
+2005-12-06,Veterans Affairs programs,Withdrawals,189
+2005-12-06,Housing and Urban Development programs,Withdrawals,102
+2005-12-06,Food and Nutrition Service (misc),Withdrawals,138
+2005-12-06,NASA programs,Withdrawals,51
+2005-12-06,Medicaid,Withdrawals,778
+2005-12-06,Labor Dept. prgms (excl. unemployment),Withdrawals,22
+2005-12-06,Justice Department programs,Withdrawals,58
+2005-12-06,Interest on Treasury Securities,Withdrawals,3
+2005-12-06,Health and Human Services Grants (misc),Withdrawals,344
+2005-12-06,Social Security Benefits (EFT),Withdrawals,0
+2005-12-06,Medicare,Withdrawals,1264
+2005-12-06,Defense Vendor Payments (EFT),Withdrawals,967
+2005-12-07,FTD's Received (Table IV),Deposits,7482
+2005-12-07,Fed. Highway Administration programs,Withdrawals,194
+2005-12-07,Unemployment Insurance Benefits,Withdrawals,108
+2005-12-07,Federal Salaries (EFT),Withdrawals,181
+2005-12-07,Federal Employees Insurance Payments,Withdrawals,107
+2005-12-07,Food and Nutrition Service (misc),Withdrawals,116
+2005-12-07,Food Stamps,Withdrawals,90
+2005-12-07,GSA programs,Withdrawals,38
+2005-12-07,Health and Human Services Grants (misc),Withdrawals,301
+2005-12-07,Housing and Urban Development programs,Withdrawals,118
+2005-12-07,Energy Department programs,Withdrawals,92
+2005-12-07,Veterans Affairs programs,Withdrawals,84
+2005-12-07,Labor Dept. prgms (excl. unemployment),Withdrawals,32
+2005-12-07,Medicaid,Withdrawals,723
+2005-12-07,Medicare,Withdrawals,1090
+2005-12-07,NASA programs,Withdrawals,34
+2005-12-07,Postal Service Money Orders and Other,Withdrawals,229
+2005-12-07,Social Security Benefits (EFT),Withdrawals,0
+2005-12-07,Temporary Assistance for Needy Families (HHS),Withdrawals,20
+2005-12-07,Interest on Treasury Securities,Withdrawals,3
+2005-12-07,Justice Department programs,Withdrawals,64
+2005-12-07,Housing and Urban Development programs,Deposits,0
+2005-12-07,Change in Balance of Uncollected Funds (closing balance $ 110),Deposits,1
+2005-12-07,Commodity Credit Corporation programs,Deposits,30
+2005-12-07,Education Department programs,Withdrawals,307
+2005-12-07,Commodity Credit Corporation programs,Withdrawals,235
+2005-12-07,Agriculture Loan Repayments (misc),Deposits,11
+2005-12-07,Customs and Certain Excise Taxes,Deposits,114
+2005-12-07,Deposits by States,Deposits,17
+2005-12-07,Education Department programs,Deposits,177
+2005-12-07,Energy Department programs,Deposits,5
+2005-12-07,Defense Vendor Payments (EFT),Withdrawals,1055
+2005-12-07,Estate and Gift Taxes,Deposits,34
+2005-12-07,Federal Reserve Earnings,Deposits,380
+2005-12-07,"Foreign Deposits, Military Sales",Deposits,30
+2005-12-07,"Individual Income and Employment Taxes, Not Withheld",Deposits,319
+2005-12-07,Interest recd from T&L Depositaries,Deposits,0
+2005-12-07,Justice Department programs,Deposits,10
+2005-12-07,Postal Service,Deposits,448
+2005-12-07,Other Deposits,Deposits,64
+2005-12-07,Other Withdrawals,Withdrawals,1860
+2005-12-08,Commodity Credit Corporation programs,Deposits,24
+2005-12-08,Deposits by States,Deposits,18
+2005-12-08,Education Department programs,Deposits,102
+2005-12-08,Customs and Certain Excise Taxes,Deposits,101
+2005-12-08,FTD's Received (Table IV),Deposits,2103
+2005-12-08,Agriculture Loan Repayments (misc),Deposits,12
+2005-12-08,Federal Salaries (EFT),Withdrawals,614
+2005-12-08,Food and Nutrition Service (misc),Withdrawals,111
+2005-12-08,Fed. Highway Administration programs,Withdrawals,185
+2005-12-08,GSA programs,Withdrawals,64
+2005-12-08,Health and Human Services Grants (misc),Withdrawals,238
+2005-12-08,Housing and Urban Development programs,Withdrawals,92
+2005-12-08,Interest on Treasury Securities,Withdrawals,3
+2005-12-08,Justice Department programs,Withdrawals,421
+2005-12-08,Labor Dept. prgms (excl. unemployment),Withdrawals,44
+2005-12-08,Medicaid,Withdrawals,871
+2005-12-08,Medicare,Withdrawals,905
+2005-12-08,NASA programs,Withdrawals,59
+2005-12-08,Postal Service Money Orders and Other,Withdrawals,182
+2005-12-08,Social Security Benefits (EFT),Withdrawals,0
+2005-12-08,Temporary Assistance for Needy Families (HHS),Withdrawals,26
+2005-12-08,Unemployment Insurance Benefits,Withdrawals,106
+2005-12-08,Federal Employees Insurance Payments,Withdrawals,283
+2005-12-08,Food Stamps,Withdrawals,95
+2005-12-08,Education Department programs,Withdrawals,143
+2005-12-08,Energy Department programs,Deposits,4
+2005-12-08,Estate and Gift Taxes,Deposits,109
+2005-12-08,Federal Reserve Earnings,Deposits,0
+2005-12-08,"Foreign Deposits, Military Sales",Deposits,10
+2005-12-08,Housing and Urban Development programs,Deposits,49
+2005-12-08,"Individual Income and Employment Taxes, Not Withheld",Deposits,173
+2005-12-08,Interest recd from T&L Depositaries,Deposits,4
+2005-12-08,Justice Department programs,Deposits,11
+2005-12-08,Postal Service,Deposits,396
+2005-12-08,Other Deposits,Deposits,54
+2005-12-08,Change in Balance of Uncollected Funds (closing balance $ 88),Deposits,22
+2005-12-08,Commodity Credit Corporation programs,Withdrawals,174
+2005-12-08,Defense Vendor Payments (EFT),Withdrawals,1120
+2005-12-08,Energy Department programs,Withdrawals,133
+2005-12-08,Other Withdrawals,Withdrawals,1463
+2005-12-08,Veterans Affairs programs,Withdrawals,84
+2005-12-09,Housing and Urban Development programs,Withdrawals,86
+2005-12-09,Commodity Credit Corporation programs,Withdrawals,197
+2005-12-09,Housing and Urban Development programs,Deposits,49
+2005-12-09,Agriculture Loan Repayments (misc),Deposits,11
+2005-12-09,Commodity Credit Corporation programs,Deposits,43
+2005-12-09,Fed. Highway Administration programs,Withdrawals,76
+2005-12-09,Federal Salaries (EFT),Withdrawals,97
+2005-12-09,Justice Department programs,Withdrawals,77
+2005-12-09,Food Stamps,Withdrawals,105
+2005-12-09,Federal Reserve Earnings,Deposits,0
+2005-12-09,Postal Service Money Orders and Other,Withdrawals,155
+2005-12-09,Temporary Assistance for Needy Families (HHS),Withdrawals,109
+2005-12-09,Education Department programs,Withdrawals,208
+2005-12-09,Veterans Affairs programs,Withdrawals,73
+2005-12-09,Change in Balance of Uncollected Funds (closing balance $ 151),Deposits,-63
+2005-12-09,Postal Service,Deposits,371
+2005-12-09,Justice Department programs,Deposits,13
+2005-12-09,Interest recd from T&L Depositaries,Deposits,0
+2005-12-09,"Individual Income and Employment Taxes, Not Withheld",Deposits,215
+2005-12-09,Defense Vendor Payments (EFT),Withdrawals,1515
+2005-12-09,Federal Employees Insurance Payments,Withdrawals,97
+2005-12-09,Interest on Treasury Securities,Withdrawals,1
+2005-12-09,Energy Department programs,Withdrawals,120
+2005-12-09,Unemployment Insurance Benefits,Withdrawals,87
+2005-12-09,Customs and Certain Excise Taxes,Deposits,106
+2005-12-09,"Foreign Deposits, Military Sales",Deposits,14
+2005-12-09,Other Withdrawals,Withdrawals,1559
+2005-12-09,Health and Human Services Grants (misc),Withdrawals,340
+2005-12-09,Energy Department programs,Deposits,7
+2005-12-09,Education Department programs,Deposits,117
+2005-12-09,Deposits by States,Deposits,8
+2005-12-09,FTD's Received (Table IV),Deposits,5272
+2005-12-09,Estate and Gift Taxes,Deposits,64
+2005-12-09,Social Security Benefits (EFT),Withdrawals,0
+2005-12-09,NASA programs,Withdrawals,49
+2005-12-09,Medicare,Withdrawals,605
+2005-12-09,Medicaid,Withdrawals,727
+2005-12-09,Labor Dept. prgms (excl. unemployment),Withdrawals,43
+2005-12-09,GSA programs,Withdrawals,14
+2005-12-09,Food and Nutrition Service (misc),Withdrawals,115
+2005-12-12,FTD's Received (Table IV),Deposits,10145
+2005-12-12,Estate and Gift Taxes,Deposits,57
+2005-12-12,Federal Reserve Earnings,Deposits,0
+2005-12-12,Federal Salaries (EFT),Withdrawals,89
+2005-12-12,Food and Nutrition Service (misc),Withdrawals,221
+2005-12-12,Fed. Highway Administration programs,Withdrawals,92
+2005-12-12,Housing and Urban Development programs,Withdrawals,108
+2005-12-12,Temporary Assistance for Needy Families (HHS),Withdrawals,43
+2005-12-12,Veterans Affairs programs,Withdrawals,103
+2005-12-12,Commodity Credit Corporation programs,Withdrawals,619
+2005-12-12,Education Department programs,Deposits,83
+2005-12-12,"Foreign Deposits, Military Sales",Deposits,6
+2005-12-12,Other Deposits,Deposits,66
+2005-12-12,Postal Service,Deposits,402
+2005-12-12,Justice Department programs,Deposits,9
+2005-12-12,Interest recd from T&L Depositaries,Deposits,0
+2005-12-12,"Individual Income and Employment Taxes, Not Withheld",Deposits,244
+2005-12-12,Housing and Urban Development programs,Deposits,0
+2005-12-12,Food Stamps,Withdrawals,247
+2005-12-12,Change in Balance of Uncollected Funds (closing balance $ 34),Deposits,118
+2005-12-12,Other Withdrawals,Withdrawals,1076
+2005-12-12,Federal Employees Insurance Payments,Withdrawals,285
+2005-12-12,Unemployment Insurance Benefits,Withdrawals,139
+2005-12-12,Defense Vendor Payments (EFT),Withdrawals,861
+2005-12-12,Agriculture Loan Repayments (misc),Deposits,14
+2005-12-12,Deposits by States,Deposits,7
+2005-12-12,Customs and Certain Excise Taxes,Deposits,122
+2005-12-12,Commodity Credit Corporation programs,Deposits,40
+2005-12-12,Energy Department programs,Withdrawals,123
+2005-12-12,Education Department programs,Withdrawals,200
+2005-12-12,Energy Department programs,Deposits,13
+2005-12-12,Interest on Treasury Securities,Withdrawals,3
+2005-12-12,Postal Service Money Orders and Other,Withdrawals,220
+2005-12-12,NASA programs,Withdrawals,63
+2005-12-12,Medicare,Withdrawals,572
+2005-12-12,Medicaid,Withdrawals,553
+2005-12-12,Labor Dept. prgms (excl. unemployment),Withdrawals,27
+2005-12-12,Justice Department programs,Withdrawals,99
+2005-12-12,Health and Human Services Grants (misc),Withdrawals,234
+2005-12-12,Social Security Benefits (EFT),Withdrawals,0
+2005-12-12,GSA programs,Withdrawals,52
+2005-12-13,Energy Department programs,Deposits,10
+2005-12-13,FTD's Received (Table IV),Deposits,2431
+2005-12-13,Other Withdrawals,Withdrawals,5192
+2005-12-13,Federal Reserve Earnings,Deposits,0
+2005-12-13,Agriculture Loan Repayments (misc),Deposits,27
+2005-12-13,Commodity Credit Corporation programs,Deposits,37
+2005-12-13,Customs and Certain Excise Taxes,Deposits,120
+2005-12-13,Deposits by States,Deposits,10
+2005-12-13,Education Department programs,Deposits,101
+2005-12-13,Estate and Gift Taxes,Deposits,127
+2005-12-13,Commodity Credit Corporation programs,Withdrawals,137
+2005-12-13,Justice Department programs,Deposits,7
+2005-12-13,Social Security Benefits (EFT),Withdrawals,0
+2005-12-13,GSA programs,Withdrawals,158
+2005-12-13,Health and Human Services Grants (misc),Withdrawals,275
+2005-12-13,Veterans Affairs programs,Withdrawals,95
+2005-12-13,Temporary Assistance for Needy Families (HHS),Withdrawals,49
+2005-12-13,Interest on Treasury Securities,Withdrawals,2
+2005-12-13,Postal Service Money Orders and Other,Withdrawals,166
+2005-12-13,NASA programs,Withdrawals,22
+2005-12-13,Medicaid,Withdrawals,741
+2005-12-13,Labor Dept. prgms (excl. unemployment),Withdrawals,46
+2005-12-13,Justice Department programs,Withdrawals,15
+2005-12-13,Food and Nutrition Service (misc),Withdrawals,144
+2005-12-13,Medicare,Withdrawals,1175
+2005-12-13,Unemployment Insurance Benefits,Withdrawals,152
+2005-12-13,Food Stamps,Withdrawals,120
+2005-12-13,Education Department programs,Withdrawals,229
+2005-12-13,"Individual Income and Employment Taxes, Not Withheld",Deposits,360
+2005-12-13,Housing and Urban Development programs,Deposits,33
+2005-12-13,"Foreign Deposits, Military Sales",Deposits,101
+2005-12-13,Defense Vendor Payments (EFT),Withdrawals,1667
+2005-12-13,Energy Department programs,Withdrawals,90
+2005-12-13,Interest recd from T&L Depositaries,Deposits,0
+2005-12-13,Fed. Highway Administration programs,Withdrawals,110
+2005-12-13,Federal Salaries (EFT),Withdrawals,268
+2005-12-13,Housing and Urban Development programs,Withdrawals,55
+2005-12-13,Postal Service,Deposits,497
+2005-12-13,Change in Balance of Uncollected Funds (closing balance $ 94),Deposits,-61
+2005-12-13,Federal Employees Insurance Payments,Withdrawals,161
+2005-12-14,Veterans Affairs programs,Withdrawals,66
+2005-12-14,Postal Service,Deposits,391
+2005-12-14,Justice Department programs,Deposits,7
+2005-12-14,Interest recd from T&L Depositaries,Deposits,0
+2005-12-14,Housing and Urban Development programs,Deposits,0
+2005-12-14,"Foreign Deposits, Military Sales",Deposits,40
+2005-12-14,Unemployment Insurance Benefits,Withdrawals,127
+2005-12-14,Education Department programs,Deposits,67
+2005-12-14,Federal Reserve Earnings,Deposits,334
+2005-12-14,Customs and Certain Excise Taxes,Deposits,160
+2005-12-14,Deposits by States,Deposits,13
+2005-12-14,"Individual Income and Employment Taxes, Not Withheld",Deposits,375
+2005-12-14,Commodity Credit Corporation programs,Deposits,57
+2005-12-14,Agriculture Loan Repayments (misc),Deposits,24
+2005-12-14,Change in Balance of Uncollected Funds (closing balance $ 63),Deposits,31
+2005-12-14,Medicaid,Withdrawals,774
+2005-12-14,Other Withdrawals,Withdrawals,1247
+2005-12-14,Energy Department programs,Deposits,7
+2005-12-14,FTD's Received (Table IV),Deposits,12314
+2005-12-14,Other Deposits,Deposits,82
+2005-12-14,Estate and Gift Taxes,Deposits,98
+2005-12-14,Temporary Assistance for Needy Families (HHS),Withdrawals,102
+2005-12-14,Labor Dept. prgms (excl. unemployment),Withdrawals,49
+2005-12-14,GSA programs,Withdrawals,69
+2005-12-14,Social Security Benefits (EFT),Withdrawals,4484
+2005-12-14,Postal Service Money Orders and Other,Withdrawals,160
+2005-12-14,NASA programs,Withdrawals,104
+2005-12-14,Medicare,Withdrawals,1283
+2005-12-14,Justice Department programs,Withdrawals,24
+2005-12-14,Interest on Treasury Securities,Withdrawals,2
+2005-12-14,Food and Nutrition Service (misc),Withdrawals,136
+2005-12-14,Health and Human Services Grants (misc),Withdrawals,290
+2005-12-14,Federal Salaries (EFT),Withdrawals,191
+2005-12-14,Fed. Highway Administration programs,Withdrawals,108
+2005-12-14,Energy Department programs,Withdrawals,98
+2005-12-14,Education Department programs,Withdrawals,315
+2005-12-14,Defense Vendor Payments (EFT),Withdrawals,975
+2005-12-14,Commodity Credit Corporation programs,Withdrawals,202
+2005-12-14,Housing and Urban Development programs,Withdrawals,44
+2005-12-14,Federal Employees Insurance Payments,Withdrawals,289
+2005-12-14,Food Stamps,Withdrawals,92
+2005-12-15,Food and Nutrition Service (misc),Withdrawals,121
+2005-12-15,Deposits by States,Deposits,7
+2005-12-15,Education Department programs,Deposits,169
+2005-12-15,Food Stamps,Withdrawals,113
+2005-12-15,Federal Salaries (EFT),Withdrawals,245
+2005-12-15,Commodity Credit Corporation programs,Deposits,209
+2005-12-15,Agriculture Loan Repayments (misc),Deposits,12
+2005-12-15,Estate and Gift Taxes,Deposits,221
+2005-12-15,Energy Department programs,Deposits,9
+2005-12-15,Customs and Certain Excise Taxes,Deposits,98
+2005-12-15,Federal Reserve Earnings,Deposits,0
+2005-12-15,"Foreign Deposits, Military Sales",Deposits,77
+2005-12-15,Medicaid,Withdrawals,1243
+2005-12-15,Labor Dept. prgms (excl. unemployment),Withdrawals,65
+2005-12-15,Justice Department programs,Withdrawals,75
+2005-12-15,Postal Service Money Orders and Other,Withdrawals,144
+2005-12-15,Housing and Urban Development programs,Withdrawals,183
+2005-12-15,Health and Human Services Grants (misc),Withdrawals,316
+2005-12-15,Other Deposits,Deposits,53
+2005-12-15,Education Department programs,Withdrawals,228
+2005-12-15,FTD's Received (Table IV),Deposits,69464
+2005-12-15,Social Security Benefits (EFT),Withdrawals,0
+2005-12-15,Temporary Assistance for Needy Families (HHS),Withdrawals,55
+2005-12-15,Unemployment Insurance Benefits,Withdrawals,110
+2005-12-15,Veterans Affairs programs,Withdrawals,84
+2005-12-15,Other Withdrawals,Withdrawals,4460
+2005-12-15,Housing and Urban Development programs,Deposits,38
+2005-12-15,"Individual Income and Employment Taxes, Not Withheld",Deposits,226
+2005-12-15,Interest recd from T&L Depositaries,Deposits,4
+2005-12-15,Justice Department programs,Deposits,5
+2005-12-15,Medicare,Withdrawals,1069
+2005-12-15,Fed. Highway Administration programs,Withdrawals,211
+2005-12-15,Federal Employees Insurance Payments,Withdrawals,142
+2005-12-15,Energy Department programs,Withdrawals,118
+2005-12-15,Postal Service,Deposits,377
+2005-12-15,Defense Vendor Payments (EFT),Withdrawals,1491
+2005-12-15,Commodity Credit Corporation programs,Withdrawals,160
+2005-12-15,Change in Balance of Uncollected Funds (closing balance $ 142),Deposits,-79
+2005-12-15,GSA programs,Withdrawals,83
+2005-12-15,NASA programs,Withdrawals,65
+2005-12-15,Interest on Treasury Securities,Withdrawals,1352
+2005-12-16,Other Withdrawals,Withdrawals,1223
+2005-12-16,Veterans Affairs programs,Withdrawals,106
+2005-12-16,FTD's Received (Table IV),Deposits,15117
+2005-12-16,Commodity Credit Corporation programs,Withdrawals,154
+2005-12-16,Change in Balance of Uncollected Funds (closing balance $ 107),Deposits,36
+2005-12-16,Other Deposits,Deposits,105
+2005-12-16,Justice Department programs,Deposits,319
+2005-12-16,Interest recd from T&L Depositaries,Deposits,0
+2005-12-16,"Individual Income and Employment Taxes, Not Withheld",Deposits,240
+2005-12-16,Defense Vendor Payments (EFT),Withdrawals,1153
+2005-12-16,Housing and Urban Development programs,Deposits,25
+2005-12-16,Federal Reserve Earnings,Deposits,0
+2005-12-16,Estate and Gift Taxes,Deposits,78
+2005-12-16,Energy Department programs,Deposits,16
+2005-12-16,Education Department programs,Deposits,193
+2005-12-16,Deposits by States,Deposits,10
+2005-12-16,Customs and Certain Excise Taxes,Deposits,102
+2005-12-16,Fed. Highway Administration programs,Withdrawals,139
+2005-12-16,Commodity Credit Corporation programs,Deposits,215
+2005-12-16,Postal Service,Deposits,386
+2005-12-16,Education Department programs,Withdrawals,276
+2005-12-16,Agriculture Loan Repayments (misc),Deposits,18
+2005-12-16,"Foreign Deposits, Military Sales",Deposits,26
+2005-12-16,Unemployment Insurance Benefits,Withdrawals,91
+2005-12-16,Temporary Assistance for Needy Families (HHS),Withdrawals,103
+2005-12-16,Social Security Benefits (EFT),Withdrawals,0
+2005-12-16,Postal Service Money Orders and Other,Withdrawals,199
+2005-12-16,NASA programs,Withdrawals,62
+2005-12-16,Medicare,Withdrawals,1038
+2005-12-16,Medicaid,Withdrawals,649
+2005-12-16,Energy Department programs,Withdrawals,118
+2005-12-16,Labor Dept. prgms (excl. unemployment),Withdrawals,69
+2005-12-16,Interest on Treasury Securities,Withdrawals,-2
+2005-12-16,Housing and Urban Development programs,Withdrawals,88
+2005-12-16,Health and Human Services Grants (misc),Withdrawals,367
+2005-12-16,GSA programs,Withdrawals,16
+2005-12-16,Food Stamps,Withdrawals,82
+2005-12-16,Food and Nutrition Service (misc),Withdrawals,142
+2005-12-16,Federal Salaries (EFT),Withdrawals,2479
+2005-12-16,Federal Employees Insurance Payments,Withdrawals,155
+2005-12-16,Justice Department programs,Withdrawals,56
+2005-12-19,FTD's Received (Table IV),Deposits,11190
+2005-12-19,Unemployment Insurance Benefits,Withdrawals,153
+2005-12-19,Customs and Certain Excise Taxes,Deposits,129
+2005-12-19,Other Withdrawals,Withdrawals,1586
+2005-12-19,Postal Service Money Orders and Other,Withdrawals,339
+2005-12-19,Fed. Highway Administration programs,Withdrawals,88
+2005-12-19,Federal Salaries (EFT),Withdrawals,1125
+2005-12-19,Food and Nutrition Service (misc),Withdrawals,174
+2005-12-19,GSA programs,Withdrawals,49
+2005-12-19,Housing and Urban Development programs,Withdrawals,78
+2005-12-19,Education Department programs,Deposits,109
+2005-12-19,Interest on Treasury Securities,Withdrawals,3
+2005-12-19,Labor Dept. prgms (excl. unemployment),Withdrawals,64
+2005-12-19,Medicaid,Withdrawals,872
+2005-12-19,NASA programs,Withdrawals,38
+2005-12-19,Social Security Benefits (EFT),Withdrawals,0
+2005-12-19,Temporary Assistance for Needy Families (HHS),Withdrawals,18
+2005-12-19,Veterans Affairs programs,Withdrawals,92
+2005-12-19,Justice Department programs,Withdrawals,38
+2005-12-19,Housing and Urban Development programs,Deposits,30
+2005-12-19,Federal Employees Insurance Payments,Withdrawals,147
+2005-12-19,Food Stamps,Withdrawals,167
+2005-12-19,"Individual Income and Employment Taxes, Not Withheld",Deposits,301
+2005-12-19,Commodity Credit Corporation programs,Withdrawals,185
+2005-12-19,"Foreign Deposits, Military Sales",Deposits,9
+2005-12-19,Education Department programs,Withdrawals,570
+2005-12-19,Agriculture Loan Repayments (misc),Deposits,16
+2005-12-19,Commodity Credit Corporation programs,Deposits,38
+2005-12-19,Energy Department programs,Withdrawals,89
+2005-12-19,Deposits by States,Deposits,8
+2005-12-19,Energy Department programs,Deposits,7
+2005-12-19,Medicare,Withdrawals,924
+2005-12-19,Health and Human Services Grants (misc),Withdrawals,373
+2005-12-19,Federal Reserve Earnings,Deposits,0
+2005-12-19,Interest recd from T&L Depositaries,Deposits,0
+2005-12-19,Justice Department programs,Deposits,27
+2005-12-19,Postal Service,Deposits,441
+2005-12-19,Change in Balance of Uncollected Funds (closing balance $ 35),Deposits,72
+2005-12-19,Defense Vendor Payments (EFT),Withdrawals,909
+2005-12-19,Estate and Gift Taxes,Deposits,88
+2005-12-20,Customs and Certain Excise Taxes,Deposits,119
+2005-12-20,Interest recd from T&L Depositaries,Deposits,0
+2005-12-20,"Individual Income and Employment Taxes, Not Withheld",Deposits,463
+2005-12-20,Housing and Urban Development programs,Deposits,30
+2005-12-20,Federal Reserve Earnings,Deposits,0
+2005-12-20,Estate and Gift Taxes,Deposits,52
+2005-12-20,"Foreign Deposits, Military Sales",Deposits,8
+2005-12-20,Agriculture Loan Repayments (misc),Deposits,21
+2005-12-20,Deposits by States,Deposits,13
+2005-12-20,Commodity Credit Corporation programs,Deposits,36
+2005-12-20,Energy Department programs,Deposits,313
+2005-12-20,Justice Department programs,Deposits,8
+2005-12-20,Postal Service,Deposits,525
+2005-12-20,FTD's Received (Table IV),Deposits,2935
+2005-12-20,Education Department programs,Deposits,107
+2005-12-20,Justice Department programs,Withdrawals,139
+2005-12-20,Other Withdrawals,Withdrawals,1097
+2005-12-20,Labor Dept. prgms (excl. unemployment),Withdrawals,45
+2005-12-20,Housing and Urban Development programs,Withdrawals,99
+2005-12-20,Veterans Affairs programs,Withdrawals,68
+2005-12-20,Unemployment Insurance Benefits,Withdrawals,156
+2005-12-20,Temporary Assistance for Needy Families (HHS),Withdrawals,22
+2005-12-20,Social Security Benefits (EFT),Withdrawals,0
+2005-12-20,Postal Service Money Orders and Other,Withdrawals,196
+2005-12-20,NASA programs,Withdrawals,57
+2005-12-20,Medicare,Withdrawals,1391
+2005-12-20,Medicaid,Withdrawals,736
+2005-12-20,Interest on Treasury Securities,Withdrawals,2
+2005-12-20,Health and Human Services Grants (misc),Withdrawals,228
+2005-12-20,Food Stamps,Withdrawals,81
+2005-12-20,Fed. Highway Administration programs,Withdrawals,72
+2005-12-20,Federal Employees Insurance Payments,Withdrawals,182
+2005-12-20,Energy Department programs,Withdrawals,82
+2005-12-20,Education Department programs,Withdrawals,185
+2005-12-20,Defense Vendor Payments (EFT),Withdrawals,959
+2005-12-20,Commodity Credit Corporation programs,Withdrawals,173
+2005-12-20,Change in Balance of Uncollected Funds (closing balance $ 301),Deposits,-266
+2005-12-20,Other Deposits,Deposits,204
+2005-12-20,GSA programs,Withdrawals,53
+2005-12-20,Federal Salaries (EFT),Withdrawals,550
+2005-12-20,Food and Nutrition Service (misc),Withdrawals,109
+2005-12-21,Change in Balance of Uncollected Funds (closing balance $ 88),Deposits,213
+2005-12-21,Deposits by States,Deposits,11
+2005-12-21,Health and Human Services Grants (misc),Withdrawals,261
+2005-12-21,Food Stamps,Withdrawals,58
+2005-12-21,Agriculture Loan Repayments (misc),Deposits,19
+2005-12-21,Commodity Credit Corporation programs,Deposits,35
+2005-12-21,Education Department programs,Deposits,120
+2005-12-21,Postal Service Money Orders and Other,Withdrawals,178
+2005-12-21,Customs and Certain Excise Taxes,Deposits,88
+2005-12-21,GSA programs,Withdrawals,50
+2005-12-21,Medicare,Withdrawals,1429
+2005-12-21,Medicaid,Withdrawals,534
+2005-12-21,Labor Dept. prgms (excl. unemployment),Withdrawals,41
+2005-12-21,Social Security Benefits (EFT),Withdrawals,4440
+2005-12-21,Interest on Treasury Securities,Withdrawals,5
+2005-12-21,Housing and Urban Development programs,Withdrawals,115
+2005-12-21,Estate and Gift Taxes,Deposits,144
+2005-12-21,Energy Department programs,Withdrawals,144
+2005-12-21,FTD's Received (Table IV),Deposits,9737
+2005-12-21,Temporary Assistance for Needy Families (HHS),Withdrawals,25
+2005-12-21,Unemployment Insurance Benefits,Withdrawals,124
+2005-12-21,Veterans Affairs programs,Withdrawals,98
+2005-12-21,Other Withdrawals,Withdrawals,1227
+2005-12-21,Postal Service,Deposits,401
+2005-12-21,Federal Salaries (EFT),Withdrawals,176
+2005-12-21,"Foreign Deposits, Military Sales",Deposits,21
+2005-12-21,Housing and Urban Development programs,Deposits,41
+2005-12-21,"Individual Income and Employment Taxes, Not Withheld",Deposits,593
+2005-12-21,Interest recd from T&L Depositaries,Deposits,0
+2005-12-21,NASA programs,Withdrawals,65
+2005-12-21,Food and Nutrition Service (misc),Withdrawals,165
+2005-12-21,Fed. Highway Administration programs,Withdrawals,210
+2005-12-21,Federal Employees Insurance Payments,Withdrawals,141
+2005-12-21,Justice Department programs,Deposits,26
+2005-12-21,Education Department programs,Withdrawals,457
+2005-12-21,Defense Vendor Payments (EFT),Withdrawals,1481
+2005-12-21,Commodity Credit Corporation programs,Withdrawals,194
+2005-12-21,Federal Reserve Earnings,Deposits,955
+2005-12-21,Energy Department programs,Deposits,30
+2005-12-21,Justice Department programs,Withdrawals,79
+2005-12-22,FTD's Received (Table IV),Deposits,3779
+2005-12-22,Change in Balance of Uncollected Funds (closing balance $ 94),Deposits,-7
+2005-12-22,Justice Department programs,Withdrawals,52
+2005-12-22,Federal Salaries (EFT),Withdrawals,615
+2005-12-22,Food and Nutrition Service (misc),Withdrawals,141
+2005-12-22,Food Stamps,Withdrawals,57
+2005-12-22,Health and Human Services Grants (misc),Withdrawals,391
+2005-12-22,Unemployment Insurance Benefits,Withdrawals,118
+2005-12-22,Housing and Urban Development programs,Withdrawals,120
+2005-12-22,Interest on Treasury Securities,Withdrawals,3
+2005-12-22,Fed. Highway Administration programs,Withdrawals,146
+2005-12-22,Social Security Benefits (EFT),Withdrawals,0
+2005-12-22,Medicaid,Withdrawals,1000
+2005-12-22,GSA programs,Withdrawals,77
+2005-12-22,Other Deposits,Deposits,1
+2005-12-22,Temporary Assistance for Needy Families (HHS),Withdrawals,29
+2005-12-22,Veterans Affairs programs,Withdrawals,53
+2005-12-22,Commodity Credit Corporation programs,Withdrawals,130
+2005-12-22,Deposits by States,Deposits,8
+2005-12-22,Labor Dept. prgms (excl. unemployment),Withdrawals,84
+2005-12-22,Medicare,Withdrawals,1277
+2005-12-22,Federal Employees Insurance Payments,Withdrawals,458
+2005-12-22,Postal Service Money Orders and Other,Withdrawals,174
+2005-12-22,Defense Vendor Payments (EFT),Withdrawals,1307
+2005-12-22,Education Department programs,Deposits,58
+2005-12-22,Interest recd from T&L Depositaries,Deposits,17
+2005-12-22,"Individual Income and Employment Taxes, Not Withheld",Deposits,288
+2005-12-22,Housing and Urban Development programs,Deposits,40
+2005-12-22,"Foreign Deposits, Military Sales",Deposits,29
+2005-12-22,Federal Reserve Earnings,Deposits,0
+2005-12-22,Postal Service,Deposits,369
+2005-12-22,Estate and Gift Taxes,Deposits,82
+2005-12-22,Other Withdrawals,Withdrawals,1029
+2005-12-22,Energy Department programs,Withdrawals,229
+2005-12-22,Customs and Certain Excise Taxes,Deposits,354
+2005-12-22,Commodity Credit Corporation programs,Deposits,50
+2005-12-22,Agriculture Loan Repayments (misc),Deposits,23
+2005-12-22,Education Department programs,Withdrawals,258
+2005-12-22,Justice Department programs,Deposits,8
+2005-12-22,Energy Department programs,Deposits,43
+2005-12-22,NASA programs,Withdrawals,81
+2005-12-23,Postal Service,Deposits,368
+2005-12-23,FTD's Received (Table IV),Deposits,8562
+2005-12-23,Agriculture Loan Repayments (misc),Deposits,13
+2005-12-23,Commodity Credit Corporation programs,Deposits,105
+2005-12-23,Customs and Certain Excise Taxes,Deposits,90
+2005-12-23,Deposits by States,Deposits,8
+2005-12-23,Education Department programs,Deposits,72
+2005-12-23,Estate and Gift Taxes,Deposits,163
+2005-12-23,Justice Department programs,Deposits,7
+2005-12-23,NASA programs,Withdrawals,163
+2005-12-23,"Foreign Deposits, Military Sales",Deposits,21
+2005-12-23,Housing and Urban Development programs,Deposits,23
+2005-12-23,"Individual Income and Employment Taxes, Not Withheld",Deposits,324
+2005-12-23,Interest recd from T&L Depositaries,Deposits,0
+2005-12-23,Other Deposits,Deposits,1
+2005-12-23,Other Withdrawals,Withdrawals,-3164
+2005-12-23,Federal Reserve Earnings,Deposits,0
+2005-12-23,Change in Balance of Uncollected Funds (closing balance $ 89),Deposits,5
+2005-12-23,Energy Department programs,Deposits,20
+2005-12-23,Postal Service Money Orders and Other,Withdrawals,308
+2005-12-23,Housing and Urban Development programs,Withdrawals,84
+2005-12-23,Veterans Affairs programs,Withdrawals,78
+2005-12-23,Unemployment Insurance Benefits,Withdrawals,71
+2005-12-23,Temporary Assistance for Needy Families (HHS),Withdrawals,42
+2005-12-23,Social Security Benefits (EFT),Withdrawals,0
+2005-12-23,Medicare,Withdrawals,1047
+2005-12-23,Medicaid,Withdrawals,475
+2005-12-23,Labor Dept. prgms (excl. unemployment),Withdrawals,140
+2005-12-23,Commodity Credit Corporation programs,Withdrawals,172
+2005-12-23,Justice Department programs,Withdrawals,71
+2005-12-23,Interest on Treasury Securities,Withdrawals,3
+2005-12-23,Defense Vendor Payments (EFT),Withdrawals,1030
+2005-12-23,Education Department programs,Withdrawals,180
+2005-12-23,Health and Human Services Grants (misc),Withdrawals,404
+2005-12-23,Energy Department programs,Withdrawals,131
+2005-12-23,Federal Salaries (EFT),Withdrawals,122
+2005-12-23,Food and Nutrition Service (misc),Withdrawals,106
+2005-12-23,Food Stamps,Withdrawals,52
+2005-12-23,Fed. Highway Administration programs,Withdrawals,103
+2005-12-23,Federal Employees Insurance Payments,Withdrawals,103
+2005-12-23,GSA programs,Withdrawals,11
+2005-12-27,Federal Salaries (EFT),Withdrawals,138
+2005-12-27,Federal Employees Insurance Payments,Withdrawals,170
+2005-12-27,Other Deposits,Deposits,93
+2005-12-27,Food Stamps,Withdrawals,136
+2005-12-27,Food and Nutrition Service (misc),Withdrawals,220
+2005-12-27,Fed. Highway Administration programs,Withdrawals,114
+2005-12-27,Interest on Treasury Securities,Withdrawals,4
+2005-12-27,Energy Department programs,Withdrawals,63
+2005-12-27,Defense Vendor Payments (EFT),Withdrawals,1536
+2005-12-27,Justice Department programs,Deposits,8
+2005-12-27,Education Department programs,Withdrawals,416
+2005-12-27,Commodity Credit Corporation programs,Withdrawals,122
+2005-12-27,Labor Dept. prgms (excl. unemployment),Withdrawals,38
+2005-12-27,Agriculture Loan Repayments (misc),Deposits,20
+2005-12-27,Housing and Urban Development programs,Deposits,19
+2005-12-27,Interest recd from T&L Depositaries,Deposits,0
+2005-12-27,GSA programs,Withdrawals,63
+2005-12-27,Commodity Credit Corporation programs,Deposits,32
+2005-12-27,Customs and Certain Excise Taxes,Deposits,111
+2005-12-27,Deposits by States,Deposits,9
+2005-12-27,Postal Service Money Orders and Other,Withdrawals,189
+2005-12-27,Energy Department programs,Deposits,87
+2005-12-27,Federal Reserve Earnings,Deposits,0
+2005-12-27,"Foreign Deposits, Military Sales",Deposits,34
+2005-12-27,Change in Balance of Uncollected Funds (closing balance $ 43),Deposits,47
+2005-12-27,"Individual Income and Employment Taxes, Not Withheld",Deposits,363
+2005-12-27,Estate and Gift Taxes,Deposits,50
+2005-12-27,Education Department programs,Deposits,179
+2005-12-27,Medicare,Withdrawals,881
+2005-12-27,Postal Service,Deposits,353
+2005-12-27,Justice Department programs,Withdrawals,72
+2005-12-27,Social Security Benefits (EFT),Withdrawals,0
+2005-12-27,NASA programs,Withdrawals,43
+2005-12-27,Other Withdrawals,Withdrawals,1308
+2005-12-27,Veterans Affairs programs,Withdrawals,132
+2005-12-27,Medicaid,Withdrawals,615
+2005-12-27,FTD's Received (Table IV),Deposits,10861
+2005-12-27,Temporary Assistance for Needy Families (HHS),Withdrawals,14
+2005-12-27,Health and Human Services Grants (misc),Withdrawals,177
+2005-12-27,Housing and Urban Development programs,Withdrawals,100
+2005-12-27,Unemployment Insurance Benefits,Withdrawals,191
+2005-12-28,"Individual Income and Employment Taxes, Not Withheld",Deposits,398
+2005-12-28,Education Department programs,Deposits,107
+2005-12-28,Other Deposits,Deposits,71
+2005-12-28,Postal Service,Deposits,375
+2005-12-28,Justice Department programs,Deposits,22
+2005-12-28,Interest recd from T&L Depositaries,Deposits,0
+2005-12-28,Housing and Urban Development programs,Deposits,20
+2005-12-28,Federal Reserve Earnings,Deposits,319
+2005-12-28,Energy Department programs,Deposits,20
+2005-12-28,Deposits by States,Deposits,13
+2005-12-28,Commodity Credit Corporation programs,Deposits,37
+2005-12-28,"Foreign Deposits, Military Sales",Deposits,4
+2005-12-28,Customs and Certain Excise Taxes,Deposits,107
+2005-12-28,Change in Balance of Uncollected Funds (closing balance $ 75),Deposits,-32
+2005-12-28,Defense Vendor Payments (EFT),Withdrawals,2208
+2005-12-28,Estate and Gift Taxes,Deposits,94
+2005-12-28,Agriculture Loan Repayments (misc),Deposits,77
+2005-12-28,Commodity Credit Corporation programs,Withdrawals,163
+2005-12-28,Education Department programs,Withdrawals,478
+2005-12-28,FTD's Received (Table IV),Deposits,4166
+2005-12-28,Veterans Affairs programs,Withdrawals,52
+2005-12-28,Other Withdrawals,Withdrawals,681
+2005-12-28,Social Security Benefits (EFT),Withdrawals,4545
+2005-12-28,Postal Service Money Orders and Other,Withdrawals,174
+2005-12-28,NASA programs,Withdrawals,27
+2005-12-28,Medicare,Withdrawals,2210
+2005-12-28,Medicaid,Withdrawals,451
+2005-12-28,Labor Dept. prgms (excl. unemployment),Withdrawals,53
+2005-12-28,Justice Department programs,Withdrawals,32
+2005-12-28,Interest on Treasury Securities,Withdrawals,3
+2005-12-28,Housing and Urban Development programs,Withdrawals,73
+2005-12-28,Health and Human Services Grants (misc),Withdrawals,308
+2005-12-28,GSA programs,Withdrawals,54
+2005-12-28,Food Stamps,Withdrawals,58
+2005-12-28,Food and Nutrition Service (misc),Withdrawals,51
+2005-12-28,Federal Salaries (EFT),Withdrawals,125
+2005-12-28,Fed. Highway Administration programs,Withdrawals,162
+2005-12-28,Federal Employees Insurance Payments,Withdrawals,299
+2005-12-28,Energy Department programs,Withdrawals,103
+2005-12-28,Unemployment Insurance Benefits,Withdrawals,173
+2005-12-28,Temporary Assistance for Needy Families (HHS),Withdrawals,299
+2005-12-29,FTD's Received (Table IV),Deposits,9743
+2005-12-29,"Foreign Deposits, Military Sales",Deposits,102
+2005-12-29,Education Department programs,Withdrawals,403
+2005-12-29,Unemployment Insurance Benefits,Withdrawals,132
+2005-12-29,Fed. Highway Administration programs,Withdrawals,159
+2005-12-29,Federal Salaries (EFT),Withdrawals,154
+2005-12-29,Food and Nutrition Service (misc),Withdrawals,58
+2005-12-29,Food Stamps,Withdrawals,48
+2005-12-29,GSA programs,Withdrawals,125
+2005-12-29,Health and Human Services Grants (misc),Withdrawals,331
+2005-12-29,Energy Department programs,Withdrawals,112
+2005-12-29,Housing and Urban Development programs,Withdrawals,117
+2005-12-29,Interest on Treasury Securities,Withdrawals,3
+2005-12-29,Labor Dept. prgms (excl. unemployment),Withdrawals,58
+2005-12-29,Medicaid,Withdrawals,1203
+2005-12-29,Medicare,Withdrawals,1345
+2005-12-29,NASA programs,Withdrawals,35
+2005-12-29,Postal Service Money Orders and Other,Withdrawals,142
+2005-12-29,Social Security Benefits (EFT),Withdrawals,0
+2005-12-29,Federal Employees Insurance Payments,Withdrawals,164
+2005-12-29,Temporary Assistance for Needy Families (HHS),Withdrawals,28
+2005-12-29,Commodity Credit Corporation programs,Withdrawals,118
+2005-12-29,Other Deposits,Deposits,462
+2005-12-29,Veterans Affairs programs,Withdrawals,50
+2005-12-29,Other Withdrawals,Withdrawals,1200
+2005-12-29,Agriculture Loan Repayments (misc),Deposits,29
+2005-12-29,Commodity Credit Corporation programs,Deposits,77
+2005-12-29,Customs and Certain Excise Taxes,Deposits,144
+2005-12-29,Deposits by States,Deposits,401
+2005-12-29,Education Department programs,Deposits,89
+2005-12-29,Change in Balance of Uncollected Funds (closing balance $ 88),Deposits,-14
+2005-12-29,Energy Department programs,Deposits,111
+2005-12-29,Defense Vendor Payments (EFT),Withdrawals,1287
+2005-12-29,Federal Reserve Earnings,Deposits,0
+2005-12-29,Housing and Urban Development programs,Deposits,84
+2005-12-29,"Individual Income and Employment Taxes, Not Withheld",Deposits,884
+2005-12-29,Interest recd from T&L Depositaries,Deposits,21
+2005-12-29,Justice Department programs,Deposits,15
+2005-12-29,Postal Service,Deposits,350
+2005-12-29,Estate and Gift Taxes,Deposits,88
+2005-12-29,Justice Department programs,Withdrawals,84
+2005-12-30,Energy Department programs,Withdrawals,223
+2005-12-30,Veterans Affairs programs,Withdrawals,138
+2005-12-30,Fed. Highway Administration programs,Withdrawals,66
+2005-12-30,Federal Salaries (EFT),Withdrawals,2432
+2005-12-30,Food and Nutrition Service (misc),Withdrawals,106
+2005-12-30,Food Stamps,Withdrawals,42
+2005-12-30,GSA programs,Withdrawals,31
+2005-12-30,Health and Human Services Grants (misc),Withdrawals,399
+2005-12-30,Housing and Urban Development programs,Withdrawals,98
+2005-12-30,Federal Employees Insurance Payments,Withdrawals,255
+2005-12-30,Interest on Treasury Securities,Withdrawals,8
+2005-12-30,Labor Dept. prgms (excl. unemployment),Withdrawals,81
+2005-12-30,Medicaid,Withdrawals,381
+2005-12-30,Medicare,Withdrawals,1272
+2005-12-30,NASA programs,Withdrawals,35
+2005-12-30,Postal Service Money Orders and Other,Withdrawals,180
+2005-12-30,Social Security Benefits (EFT),Withdrawals,0
+2005-12-30,Agriculture Loan Repayments (misc),Deposits,62
+2005-12-30,Justice Department programs,Withdrawals,18
+2005-12-30,Unemployment Insurance Benefits,Withdrawals,90
+2005-12-30,"Individual Income and Employment Taxes, Not Withheld",Deposits,378
+2005-12-30,Federal Reserve Earnings,Deposits,0
+2005-12-30,Education Department programs,Withdrawals,425
+2005-12-30,Change in Balance of Uncollected Funds (closing balance $ 97),Deposits,-9
+2005-12-30,Other Deposits,Deposits,665
+2005-12-30,Postal Service,Deposits,353
+2005-12-30,Justice Department programs,Deposits,38
+2005-12-30,Interest recd from T&L Depositaries,Deposits,0
+2005-12-30,Housing and Urban Development programs,Deposits,64
+2005-12-30,Defense Vendor Payments (EFT),Withdrawals,1084
+2005-12-30,Commodity Credit Corporation programs,Withdrawals,145
+2005-12-30,"Foreign Deposits, Military Sales",Deposits,8
+2005-12-30,Estate and Gift Taxes,Deposits,132
+2005-12-30,Energy Department programs,Deposits,19
+2005-12-30,Education Department programs,Deposits,96
+2005-12-30,Deposits by States,Deposits,47
+2005-12-30,Customs and Certain Excise Taxes,Deposits,89
+2005-12-30,Commodity Credit Corporation programs,Deposits,214
+2005-12-30,Other Withdrawals,Withdrawals,8708
+2005-12-30,Temporary Assistance for Needy Families (HHS),Withdrawals,235
+2005-12-30,FTD's Received (Table IV),Deposits,12460

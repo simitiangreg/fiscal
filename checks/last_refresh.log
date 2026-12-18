@@ -1,0 +1,227 @@
+refresh 2026-12-17 13:42  |  data currently ends 2026-12-16  |  offline: no pull
+
+==============================================================================
+dts_data_prep.py — build raw JS
+==============================================================================
+Loading category CSVs...
+Filtered: 429,990 -> 429,990 records
+Writing dts_data.js...
+Done! 7.7 MB
+  153 withdrawal categories
+  410 deposit categories
+  2005-10-03 to 2026-12-16
+
+==============================================================================
+dts_data_prep_grouped.py — build grouped JS
+==============================================================================
+Loading category CSVs...
+Filtered: 429,990 -> 429,990 records
+
+Applying category groupings...
+  Consolidated 4,157 'Change in Balance' rows -> 1 category
+  Education Department programs  ->  Dept of Education (ED)  (7,090 rows)
+  Energy Department programs  ->  Dept of Energy (DOE)  (7,090 rows)
+  NASA programs  ->  NASA  (3,586 rows)
+  GSA programs  ->  General Services Administration (GSA)  (3,545 rows)
+  Veterans Affairs programs  ->  Dept of Veterans Affairs (VA)  (3,586 rows)
+  Food Stamps  ->  USDA - Supp Nutrition Assist Prog (SNAP)  (1,127 rows)
+  Supple. Nutrition Assist. Program (SNAP)  ->  USDA - Supp Nutrition Assist Prog (SNAP)  (2,673 rows)
+  Social Security Benefits (EFT)  ->  SSA - Benefits Payments  (3,968 rows)
+  Unemployment Insurance Benefits  ->  DOL - Unemployment Benefits  (3,762 rows)
+  Medicaid  ->  HHS - Grants to States for Medicaid  (3,624 rows)
+  Health and Human Services Grants (misc)  ->  Dept of Health & Human Serv (HHS) - misc  (3,624 rows)
+  Temporary Assistance for Needy Families (HHS)  ->  HHS - Temp Assistance for Needy Families  (3,624 rows)
+  HHS - Payments to States  ->  HHS - Payments to Children and Families  (1,399 rows)
+  Housing and Urban Development programs  ->  Dept of Housing & Urban Dev (HUD) - misc  (8,354 rows)
+  Justice Department programs  ->  Dept of Justice (DOJ)  (8,354 rows)
+  Fed. Highway Administration programs  ->  DOT - Federal Highway Administration  (3,713 rows)
+  DOT - Office of the Secretary  ->  Dept of Transportation (DOT) - misc  (308 rows)
+  Transportation Security Admin. (DHS)  ->  DHS - Transportation Security Admn (TSA)  (2,916 rows)
+  Air Transport Security Fees  ->  DHS - Transportation Security Admn (TSA)  (2,916 rows)
+  Customs and Certain Excise Taxes  ->  DHS - Customs Duties, Taxes, and Fees  (3,669 rows)
+  DHS - Customs and Certain Excise Taxes  ->  DHS - Customs Duties, Taxes, and Fees  (1,381 rows)
+  IRS Tax Refunds Business (EFT)  ->  Taxes - Business Tax Refunds (EFT)  (2,604 rows)
+  IRS Tax Refunds Individual (EFT)  ->  Taxes - Individual Tax Refunds (EFT)  (2,604 rows)
+  Defense Vendor Payments (EFT)  ->  Dept of Defense (DoD) - misc  (4,522 rows)
+  Dept of Defense (DoD)  ->  Dept of Defense (DoD) - misc  (251 rows)
+  Military Active Duty Pay (EFT)  ->  DoD - Military Active Duty Pay  (1 rows)
+  Commodity Credit Corporation programs  ->  USDA - Commodity Credit Corporation  (7,600 rows)
+  Federal Employees Insurance Payments  ->  OPM - Federal Employee Insurance Payment  (4,177 rows)
+  Postal Service Money Orders and Other  ->  United States Postal Service (USPS)  (4,522 rows)
+  Postal Service  ->  United States Postal Service (USPS)  (4,522 rows)
+  USDA - Loan Payments  ->  USDA - Rural Services  (1,223 rows)
+  USDA - Loan Repayments  ->  USDA - Rural Services  (1,223 rows)
+  USDA - Other Farm Service  ->  Dept of Agriculture (USDA) - misc  (1,747 rows)
+  Agriculture Loan Repayments (misc)  ->  USDA - Rural Services  (3,800 rows)
+  Food and Nutrition Service (misc)  ->  USDA - Child Nutrition  (3,800 rows)
+  Agriculture  ->  Dept of Agriculture (USDA) - misc  (1 rows)
+  Marketplace Payments  ->  HHS - Marketplace Payments  (1,363 rows)
+  Foreign Deposits, Military Sales  ->  IAP - Foreign Military Sales  (2,765 rows)
+  Foreign Military Sales Program  ->  IAP - Foreign Military Sales  (1,757 rows)
+  Labor Dept. prgms (excl. unemployment)  ->  Dept of Labor (DOL) - misc  (3,762 rows)
+  Deposits by States  ->  State Unemployment Insurance Deposits  (3,968 rows)
+  Interest recd from T&L Depositaries  ->  Interest recd from cash investments  (1,759 rows)
+  FTD's Received (Table IV)  ->  Taxes - Total Receipts  (1,759 rows)
+  Cash FTD's Received (Table IV)  ->  Taxes - Total Receipts  (2,604 rows)
+  Taxes - Withheld Individual/FICA  ->  Taxes - Total Receipts  (963 rows)
+  Taxes - Corporate Income  ->  Taxes - Total Receipts  (963 rows)
+  Taxes - Federal Unemployment (FUTA)  ->  Taxes - Total Receipts  (963 rows)
+  Taxes - Miscellaneous Excise  ->  Taxes - Total Receipts  (963 rows)
+  Taxes - Railroad Retirement  ->  Taxes - Total Receipts  (963 rows)
+  Taxes - IRS Collected Estate, Gift, misc  ->  Taxes - Total Receipts  (963 rows)
+  Taxes - Non Withheld Ind/SECA Electronic  ->  Taxes - Total Receipts  (963 rows)
+  Taxes - Non Withheld Ind/SECA Other  ->  Taxes - Total Receipts  (963 rows)
+  Taxes - Estate and Gift  ->  Taxes - Total Receipts  (963 rows)
+  Individual Income and Employment Taxes, Not Withheld  ->  Taxes - Total Receipts  (4,363 rows)
+  Estate and Gift Taxes  ->  Taxes - Total Receipts  (4,363 rows)
+  Medicare Advantage - Part C&D Payments  ->  Medicare  (1,363 rows)
+  Medicare and Other CMS Payments  ->  Medicare  (1,363 rows)
+  HHS - Federal Hospital Insr Trust Fund  ->  Medicare  (1,702 rows)
+  HHS - Federal Supple Med Insr Trust Fund  ->  Medicare  (1,702 rows)
+  HHS - Medicare Prescription Drugs  ->  Medicare  (1,702 rows)
+  Other Withdrawals  ->  Unclassified  (4,521 rows)
+  Other Deposits  ->  Unclassified - Deposits  (3,965 rows)
+  State Department  ->  Dept of State (DOS)  (1 rows)
+  Interntl Security Assistance (DSCA)  ->  Int'l Assistance Programs (IAP) - misc  (1 rows)
+  Federal Crop Ins. Corp.  ->  USDA - Federal Crop Insurance Corp Fund  (1 rows)
+  U.S. District Courts (net)  ->  Judicial Branch - Courts  (1 rows)
+  IAP - Agency for Int'l Development (AID)  ->  IAP - USAID  (1,500 rows)
+
+Total rows remapped: 177,858
+
+Writing /Users/simitiangreg/Dropbox/Fiscal/data/derived/dts_data_grouped.js...
+Done! 7.2 MB
+  112 withdrawal categories
+  77 deposit categories
+  2005-10-03 to 2026-12-16
+
+==============================================================================
+validate_dts.py — check totals vs Treasury
+==============================================================================
+Loading category_data/ ...
+  5,326 days, 2005-10-03 to 2026-12-16
+Fetching official totals (null lines) ...
+  official totals: 2,338 rows
+Fetching public debt cash rows ...
+  Public Debt Cash Issues (Table III-B): 4,258 rows
+  Public Debt Cash Redemp. (Table III-B): 4,258 rows
+  Public Debt Cash Issues (Table IIIB): 1,068 rows
+  Public Debt Cash Redemp. (Table IIIB): 1,068 rows
+
+======================================================================
+CHECK 1 — official total vs csv_sum + debt   (from 2022-04-18)
+======================================================================
+Days checked: 1,169  (2022-04-18 to 2026-12-16)
+Max |diff|: 9M   mean: 2.0M   tolerance: 15M
+PASS — every day reconciles to the official Treasury total.
+Completeness: no missing days.
+
+======================================================================
+CHECK 2 — raw vs grouped JS daily totals (mapping must preserve sums)
+======================================================================
+  withdrawals: identical (5,326 days)
+  deposits: identical (5,326 days)
+PASS — grouping preserves totals.
+
+==============================================================================
+validate_seams.py — check renamed-line stitches
+==============================================================================
+Loading category_data/ ...
+Indexing all categories for sibling detection ...
+  219 announcement lines loaded
+Building reconciliation plot ...
+  saved RECONCILIATION__daily_totals.png
+
+====================================================================================
+SEAM VALIDATION — 60 seams across 51 group/side charts
+====================================================================================
+  PASS      41
+  SPARSE     7
+  DROP       5
+  JUMP       3
+  SUSPECT    4
+
+By change type:
+  ONE-TO-ONE      43
+  ADDITION         9
+  REMOVAL          5
+  MANY-TO-MANY     2
+  ONE-TO-MANY      1
+
+Wrote 52 charts + seam_summary.csv + README.md to checks/
+
+==============================================================================
+build_analysis_table.py — build analysis table + dashboard data
+==============================================================================
+weekly: 1107 rows, 2005-10-07 -> 2026-12-18, partial periods: 1 -> analysis_weekly.csv
+monthly: 255 rows, 2005-10-31 -> 2026-12-31, partial periods: 1 -> analysis_monthly.csv
+bill-discount estimate: pulled 311 months (2001-01-31 -> 2026-11-30), cached
+interest_expense: pulled 5,931 rows (2010-05-31 -> 2026-11-30), cached
+breaks: 13 rows -> analysis_breaks.csv
+analysis_data.js: 271 KB
+
+Last 6 months ($B):
+            receipts_total  outlays_total  net_impulse  tax_receipts  tariffs  health  interest  interest_bills_est  interest_total_est
+period_end                                                                                                                             
+2026-07-31           426.8          797.2        370.4         334.2     26.1   248.8      43.2                21.9                65.1
+2026-08-31           420.9          622.9        202.1         328.0     25.0    97.9     110.6                22.9               133.5
+2026-09-30           649.4          674.2         24.9         550.4     26.6   177.9      31.0                23.0                53.9
+2026-10-31           448.2          759.7        311.4         357.1     27.1   249.3      11.6                24.7                36.2
+2026-11-30           426.6          653.2        226.7         337.4     27.1   102.3     147.7                26.0               173.7
+2026-12-31           334.1          437.1        103.0         298.0      4.3   123.5       7.0                 NaN                 NaN
+
+Interest stack — calendar-year totals ($B):
+            interest  interest_bills_est  interest_bills_actual  interest_total_est  interest_intragov  interest_expense_total  interest_gross_est
+period_end                                                                                                                                        
+2022           303.3                58.9                   52.7               362.2              245.5                   774.7               607.7
+2023           406.9               239.0                  227.3               645.9              223.3                   960.6               869.2
+2024           534.8               311.5                  307.0               846.3              232.0                  1153.4              1078.3
+2025           636.9               266.0                  263.2               902.9              266.3                  1266.7              1169.2
+2026           705.0               243.1                  236.5               941.1              240.8                  1250.6              1181.9
+
+CY2025 check:  bill discount est $266B vs actual $263B  |  gross: accrual-total $1,267B vs cash-hybrid $1,169B
+
+==============================================================================
+dts_daily_impulse.py — build daily impulse CSVs
+==============================================================================
+5,326 days, 2005-10-03 -> 2026-12-16
+impulse = withdrawals - deposits; annual net ($B):
+date
+2005      92
+2006     120
+2007     130
+2008     853
+2009    1596
+2010    1397
+2011    1264
+2012    1096
+2013     660
+2014     556
+2015     513
+2016     641
+2017     651
+2018     837
+2019     987
+2020    3061
+2021    2734
+2022    1058
+2023    1746
+2024    1591
+2025    1490
+2026    1839
+
+==============================================================================
+summary
+==============================================================================
+  skipped         0.0s  category_pull.py           pull new days
+  skipped         0.0s  dts_add_ftd_data.py        add lump tax line
+  ok              1.2s  dts_data_prep.py           build raw JS
+  ok              1.9s  dts_data_prep_grouped.py   build grouped JS
+  ok              4.6s  validate_dts.py            check totals vs Treasury
+  ok             15.2s  validate_seams.py          check renamed-line stitches
+  ok              2.8s  build_analysis_table.py    build analysis table + dashboard data
+  ok              0.5s  dts_daily_impulse.py       build daily impulse CSVs
+
+data: 2026-12-16 -> 2026-12-16
+
+All steps passed. Dashboard: python3 -m http.server 8765, then http://localhost:8765/

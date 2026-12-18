@@ -1,0 +1,57 @@
+{
+  "_doc": [
+    "Series to pull from the FRED API (fred_pull.py). Edit freely — add/remove ids.",
+    "Each entry: id (FRED series id), optional note, optional units.",
+    "units: FRED transform applied at pull time. Default 'lin' (levels).",
+    "  lin=levels, pc1=% change from year ago (YoY), pch=% change (period),",
+    "  pca=compounded annual rate, chg=change, ch1=change from year ago.",
+    "Find ids at https://fred.stlouisfed.org — the id is in the series page URL."
+  ],
+  "groups": {
+    "activity_gdp": [
+      {"id": "GDPC1", "note": "Real GDP, SAAR, bil chained $ (quarterly)"},
+      {"id": "A191RL1Q225SBEA", "note": "Real GDP, % change SAAR — the headline growth print"},
+      {"id": "GDP", "note": "Nominal GDP, SAAR, bil $ (quarterly)"},
+      {"id": "GDPPOT", "note": "Real potential GDP (CBO)"}
+    ],
+    "industrial_production": [
+      {"id": "INDPRO", "note": "Industrial Production, total index (monthly, SA)"},
+      {"id": "IPMAN", "note": "IP: Manufacturing"},
+      {"id": "TCU", "note": "Capacity Utilization: Total Industry (%)"}
+    ],
+    "inflation": [
+      {"id": "CPIAUCSL", "note": "CPI, all items (SA, index)"},
+      {"id": "CPILFESL", "note": "Core CPI, ex food & energy (SA, index)"},
+      {"id": "PCEPI", "note": "PCE price index (SA, index)"},
+      {"id": "PCEPILFE", "note": "Core PCE price index (SA, index)"},
+      {"id": "PPIFIS", "note": "PPI: Final Demand (SA, index)"},
+      {"id": "CORESTICKM159SFRBATL", "note": "Sticky-price CPI, 12-month (Atlanta Fed, YoY %)"},
+      {"id": "PCETRIM12M159SFRBDAL", "note": "Trimmed-mean PCE, 12-month (Dallas Fed, YoY %)"},
+      {"id": "T5YIE", "note": "5-year breakeven inflation (market, daily, %)"},
+      {"id": "T5YIFR", "note": "5y5y forward inflation expectation (daily, %)"}
+    ],
+    "credit": [
+      {"id": "TOTBKCR", "note": "H.8 Bank credit = securities + loans, all commercial banks (bil $, weekly)"},
+      {"id": "TOTLL", "note": "H.8 Loans & leases in bank credit (bil $, weekly) — lending only, excl. securities; credit-impulse proxy"},
+      {"id": "USGSEC", "note": "H.8 Treasury & agency securities held by banks (bil $, weekly) — govt/Fed-QE entangled; EXCLUDED from private bank-money measure"},
+      {"id": "OTHSEC", "note": "H.8 Other (non-govt/private) securities held by banks (bil $, weekly) — private securitized products, corporates, munis; kept in private bank-money measure"},
+      {"id": "BOGZ1FL674090005Q", "note": "Z.1 Issuers of ABS: total financial assets (MILLIONS $, Q) — private-label securitization pool (auto/card/student ABS, private MBS, CDOs); originate-to-distribute credit sold to private sector; /1000 for bil$"},
+      {"id": "AGSEBMPTCMAHDFS", "note": "Z.1 Agency & GSE-backed mortgage pools: total mortgages (MILLIONS $, Q) — govt-sponsored securitization; EXCLUDED from private measure (context only); /1000 for bil$"},
+      {"id": "H8B1020NCBCMG", "note": "H.8 Loans & leases, Fed break-adjusted % chg ann rate (M) — FAS 166/167 & M&A removed; basis for core bank-credit impulse"},
+      {"id": "BUSLOANS", "note": "C&I loans, all commercial banks (bil $, weekly)"},
+      {"id": "REALLN", "note": "Real estate loans, all commercial banks (bil $)"},
+      {"id": "TOTALSL", "note": "Total consumer credit outstanding (bil $, monthly)"},
+      {"id": "DRTSCILM", "note": "Net % banks tightening C&I to large/mid firms (SLOOS, quarterly)"},
+      {"id": "BAMLH0A0HYM2", "note": "ICE BofA US High Yield OAS (daily, %) — FRED free API serves only ~last 3yr"},
+      {"id": "BAMLC0A0CM", "note": "ICE BofA US IG Corporate OAS (daily, %) — FRED free API serves only ~last 3yr"},
+      {"id": "BAA10Y", "note": "Moody's Baa corporate minus 10yr Treasury (daily, %) — long-history spread, 1986+"},
+      {"id": "NFCI", "note": "Chicago Fed National Financial Conditions Index (weekly)"},
+      {"id": "DRCCLACBS", "note": "Delinquency rate on credit card loans (%, quarterly)"},
+      {"id": "DRSFRMACBS", "note": "Delinquency rate on single-family mortgages (%, quarterly)"},
+      {"id": "CRDQUSAPABIS", "note": "BIS total credit to private non-financial sector, nominal bil $ (Q) — credit-impulse numerator"},
+      {"id": "QUSPAM770A", "note": "BIS total credit to private non-financial sector, % of GDP (Q)"},
+      {"id": "QUSHAMUSDA", "note": "BIS credit to households, nominal bil $ (Q) — for impulse split"},
+      {"id": "QUSNAMUSDA", "note": "BIS credit to non-financial corporations, nominal bil $ (Q) — for impulse split"}
+    ]
+  }
+}

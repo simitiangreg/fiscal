@@ -1,0 +1,1578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DTS Category Explorer (Grouped)</title>
+<script src="https://cdn.plot.ly/plotly-2.35.0.min.js"></script>
+<script src="dts_data_grouped.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f5f5f0;
+    --card: #ffffff;
+    --border: #d4d4c8;
+    --text: #1a1a1a;
+    --text-muted: #6b6b60;
+    --accent: #2d5a27;
+    --accent-light: #e8efe7;
+    --input-bg: #fafaf8;
+    --red: #c53030;
+    --blue: #2563eb;
+    --radius: 6px;
+    --shadow: 0 1px 3px rgba(0,0,0,0.08);
+    --font: 'DM Sans', -apple-system, sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--font);
+    background: var(--bg);
+    color: var(--text);
+    padding: 20px 28px;
+    line-height: 1.5;
+  }
+  header {
+    display: flex; justify-content: space-between; align-items: baseline;
+    margin-bottom: 18px; padding-bottom: 10px;
+    border-bottom: 2px solid var(--text);
+  }
+  header h1 { font-size: 20px; font-weight: 700; letter-spacing: -0.3px; }
+  header span { font-size: 12px; color: var(--text-muted); font-family: var(--mono); }
+
+  .controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 14px 16px;
+    box-shadow: var(--shadow);
+  }
+  .card-label {
+    font-size: 10px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 1.2px; color: var(--text-muted); margin-bottom: 10px;
+  }
+  .card-row {
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 8px; flex-wrap: wrap;
+  }
+  .card-row:last-child { margin-bottom: 0; }
+  .card-row label {
+    font-size: 12px; font-weight: 500; min-width: 68px;
+    color: var(--text-muted);
+  }
+
+  select, input[type="number"], input[type="text"] {
+    font-family: var(--font); font-size: 13px;
+    border: 1px solid var(--border); border-radius: 4px;
+    padding: 5px 8px; background: var(--input-bg); color: var(--text);
+    outline: none; transition: border-color 0.15s;
+  }
+  select:focus, input:focus { border-color: var(--accent); }
+  select { min-width: 130px; cursor: pointer; }
+  input[type="number"] { width: 52px; text-align: center; }
+  input[type="number"].yr { width: 72px; }
+
+  .checkbox-row { display: flex; align-items: center; gap: 5px; }
+  .checkbox-row input[type="checkbox"] { accent-color: var(--accent); cursor: pointer; }
+  .checkbox-row span { font-size: 12px; color: var(--text-muted); }
+
+  .full-width { grid-column: 1 / -1; }
+  .settings-grid {
+    display: flex; gap: 16px; align-items: center; flex-wrap: wrap;
+  }
+
+  .tag-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .tag {
+    display: inline-flex; align-items: center; gap: 5px;
+    background: var(--accent-light); border: 1px solid #bdd4b9;
+    border-radius: 3px; padding: 3px 8px;
+    font-size: 11px; font-family: var(--mono);
+  }
+  .tag button {
+    background: none; border: none; cursor: pointer;
+    color: var(--red); font-size: 13px; font-weight: 700;
+    line-height: 1; padding: 0 2px;
+  }
+
+  .btn {
+    font-family: var(--font); font-size: 12px; font-weight: 600;
+    padding: 6px 14px; border-radius: 4px; cursor: pointer;
+    border: 1px solid var(--border); background: var(--card);
+    color: var(--text); transition: all 0.15s;
+  }
+  .btn:hover { background: var(--accent-light); border-color: var(--accent); }
+  .btn-accent {
+    background: var(--accent); color: #fff; border-color: var(--accent);
+  }
+  .btn-accent:hover { background: #1e4a1a; }
+
+  .tab-btn { padding: 6px 18px; }
+  .tab-btn.active {
+    background: var(--accent); color: #fff; border-color: var(--accent);
+  }
+
+  .charts-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 4px;
+  }
+  .charts-explore {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 14px;
+    margin-top: 4px;
+  }
+  .chart-wrapper {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: var(--radius); box-shadow: var(--shadow);
+    padding: 6px;
+    min-height: 420px;
+  }
+  .chart-wrapper .js-plotly-plot { width: 100% !important; }
+  .chart-full { grid-column: 1 / -1; }
+
+  .cat-checkboxes {
+    max-height: 150px; overflow-y: auto; margin-top: 6px;
+    display: flex; flex-wrap: wrap; gap: 2px 12px;
+    border: 1px solid var(--border); border-radius: 4px;
+    padding: 6px 8px; background: var(--input-bg);
+  }
+  .cat-checkboxes label {
+    font-size: 11px; color: var(--text); cursor: pointer;
+    white-space: nowrap; display: flex; align-items: center; gap: 4px;
+  }
+
+  .status-bar {
+    margin-top: 12px; padding: 8px 12px;
+    font-size: 11px; font-family: var(--mono);
+    color: var(--text-muted); text-align: right;
+  }
+
+  .section { display: none; }
+  .section.active { display: block; }
+
+  @media (max-width: 900px) {
+    .controls { grid-template-columns: 1fr; }
+    .charts-container, .charts-explore { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>DTS Category Explorer (Grouped)</h1>
+  <span id="meta-info"></span>
+</header>
+
+<!-- ═══ CONTROLS ═══ -->
+<div class="controls">
+  <div class="card">
+    <div class="card-label">Settings</div>
+    <div class="card-row">
+      <label>Years</label>
+      <input type="number" class="yr" id="year-start" value="2019" min="2005" max="2026" onchange="onSharedChange()">
+      <span style="color:var(--text-muted)">–</span>
+      <input type="number" class="yr" id="year-end" value="2026" min="2005" max="2026" onchange="onSharedChange()">
+      <label style="min-width:auto">Agg</label>
+      <select id="aggregation" onchange="onSharedChange()">
+        <option value="D">Daily</option>
+        <option value="W" selected>Weekly</option>
+        <option value="ME">Monthly</option>
+        <option value="QE">Quarterly</option>
+        <option value="YE">Annual</option>
+      </select>
+    </div>
+    <div class="card-row">
+      <label>Rolling</label>
+      <input type="number" id="rolling" value="52" min="1" max="104" onchange="onSharedChange()">
+      <span style="font-size:12px;color:var(--text-muted)">periods</span>
+      <select id="rolling-type" onchange="onSharedChange()" style="min-width:70px">
+        <option value="sum" selected>Sum</option>
+        <option value="avg">Avg</option>
+      </select>
+      <div class="checkbox-row" style="margin-left:16px">
+        <input type="checkbox" id="active-only" onchange="onSharedChange()">
+        <span>Active in last year only</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Explore controls -->
+  <div class="card" id="ctrl-explore">
+    <div class="card-label">Explore</div>
+    <div class="card-row">
+      <label>Type</label>
+      <select id="exp-type" onchange="onExpTypeChange()">
+        <option value="withdrawals">Withdrawals</option>
+        <option value="deposits">Deposits</option>
+        <option value="net">Net (W - D)</option>
+      </select>
+      <label style="min-width:auto">Metric</label>
+      <select id="exp-metric" onchange="updateExplore()">
+        <option value="0">Levels ($B)</option>
+        <option value="1">YoY Change ($B)</option>
+        <option value="2">Shares (%)</option>
+        <option value="3">Share Change (pp)</option>
+      </select>
+    </div>
+    <div class="card-row">
+      <span id="exp-rank-wrap" style="display:none;align-items:center;gap:10px;">
+        <label>Rank</label>
+        <select id="exp-rank" onchange="updateExplore()">
+          <option value="positive">Most Positive</option>
+          <option value="negative">Most Negative</option>
+          <option value="abs">Top Absolute</option>
+        </select>
+      </span>
+      <label style="min-width:auto">Show</label>
+      <select id="exp-count" onchange="onExpCountChange()">
+        <option value="10">Top 10</option>
+        <option value="20">Top 20</option>
+        <option value="threshold">Min share %</option>
+      </select>
+      <span id="exp-thresh-wrap" style="display:none;align-items:center;gap:6px;">
+        <input type="number" id="exp-threshold" value="2" min="0" step="0.5" style="width:52px" onchange="updateExplore()">
+        <span style="font-size:11px;color:var(--text-muted)">%</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- Time Series controls -->
+  <div class="card" id="ctrl-ts" style="display:none">
+    <div class="card-label">Time Series</div>
+    <div class="card-row">
+      <label>Type</label>
+      <select id="ts-type" onchange="onTsTypeChange()">
+        <option value="withdrawals">Withdrawals</option>
+        <option value="deposits">Deposits</option>
+        <option value="net">Net (W - D)</option>
+      </select>
+      <label style="min-width:auto">Mode</label>
+      <select id="ts-mode" onchange="updateTimeSeries()">
+        <option value="0">Levels ($B)</option>
+        <option value="1">YoY Change ($B)</option>
+        <option value="2">Shares (%)</option>
+        <option value="3">Share Change (pp)</option>
+      </select>
+    </div>
+    <div class="card-row">
+      <label>Left</label>
+      <input type="number" class="yr" id="ts-left-y0" value="2019" min="2005" max="2026" onchange="updateTimeSeries()">
+      <span style="color:var(--text-muted)">–</span>
+      <input type="number" class="yr" id="ts-left-y1" value="2026" min="2005" max="2026" onchange="updateTimeSeries()">
+      <label style="min-width:auto">Right</label>
+      <input type="number" class="yr" id="ts-right-y0" value="2023" min="2005" max="2026" onchange="updateTimeSeries()">
+      <span style="color:var(--text-muted)">–</span>
+      <input type="number" class="yr" id="ts-right-y1" value="2026" min="2005" max="2026" onchange="updateTimeSeries()">
+    </div>
+  </div>
+
+  <!-- Block Plot controls -->
+  <div class="card" id="ctrl-blockplot" style="display:none">
+    <div class="card-label">Block Plot</div>
+    <div class="card-row">
+      <label>Type</label>
+      <select id="bp-type" onchange="updateBlockPlot()">
+        <option value="withdrawals">Withdrawals</option>
+        <option value="deposits">Deposits</option>
+        <option value="net">Net (W - D)</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Drivers controls -->
+  <div class="card" id="ctrl-drivers" style="display:none">
+    <div class="card-label">Drivers</div>
+    <div class="card-row">
+      <label>Agg</label>
+      <select id="drv-agg" onchange="onDriversAggChange()">
+        <option value="D">Daily</option>
+        <option value="W" selected>Weekly</option>
+        <option value="ME">Monthly</option>
+        <option value="QE">Quarterly</option>
+        <option value="YE">Annual</option>
+      </select>
+      <label style="min-width:auto">Show</label>
+      <select id="drv-count" onchange="updateDrivers()">
+        <option value="10">Top 10</option>
+        <option value="20">Top 20</option>
+      </select>
+    </div>
+    <div class="card-row">
+      <label>Period A</label>
+      <select id="drv-period-a" onchange="updateDrivers()" style="min-width:160px"></select>
+      <label style="min-width:auto">vs B</label>
+      <select id="drv-period-b" onchange="updateDrivers()" style="min-width:160px"></select>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ TAB BAR ═══ -->
+<div class="controls" style="grid-template-columns:1fr;">
+  <div class="card full-width">
+    <div class="settings-grid">
+      <div style="display:flex;gap:6px;">
+        <button class="btn tab-btn active" id="tab-explore" onclick="switchTab('explore')">Explore</button>
+        <button class="btn tab-btn" id="tab-ts" onclick="switchTab('ts')">Time Series</button>
+        <button class="btn tab-btn" id="tab-blockplot" onclick="switchTab('blockplot')">Block Plot</button>
+        <button class="btn tab-btn" id="tab-drivers" onclick="switchTab('drivers')">Drivers</button>
+        <button class="btn tab-btn" id="tab-grouped" onclick="switchTab('grouped')">Grouped</button>
+      </div>
+      <div style="margin-left:auto; display:flex; gap:8px; align-items:center;">
+        <button class="btn btn-accent" id="btn-update" onclick="fetchUpdate()">&#8635; Update Data</button>
+        <span id="update-status" style="font-size:11px;font-family:var(--mono);color:var(--text-muted);display:none;"></span>
+        <button class="btn" onclick="downloadImage()">&#11015; Image</button>
+        <button class="btn" onclick="downloadCSV()">&#11015; Data</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ EXPLORE ═══ -->
+<div class="section active" id="section-explore">
+  <div class="charts-explore">
+    <div class="chart-wrapper"><div id="explore-bar"></div></div>
+    <div class="chart-wrapper"><div id="explore-ts"></div></div>
+  </div>
+</div>
+
+<!-- ═══ TIME SERIES ═══ -->
+<div class="section" id="section-ts">
+  <div class="card" style="margin-bottom:14px;">
+    <div class="card-row">
+      <div class="card-label" style="margin:0">Categories</div>
+      <input type="text" id="cat-search" placeholder="Search..." style="flex:1;max-width:300px" oninput="renderCatList()">
+      <button class="btn" onclick="clearAllCats()" style="font-size:11px;padding:4px 10px">Clear</button>
+      <div class="checkbox-row" style="margin-left:auto">
+        <input type="checkbox" id="ts-show-total" checked onchange="updateTimeSeries()">
+        <span>Show Total</span>
+      </div>
+    </div>
+    <div class="tag-list" id="selected-tags"></div>
+    <div class="cat-checkboxes" id="cat-list"></div>
+  </div>
+  <div class="charts-container">
+    <div class="chart-wrapper"><div id="ts-sum-full"></div></div>
+    <div class="chart-wrapper"><div id="ts-sum-zoom"></div></div>
+  </div>
+  <div class="charts-container" style="margin-top:14px;">
+    <div class="chart-wrapper"><div id="ts-ind-full"></div></div>
+    <div class="chart-wrapper"><div id="ts-ind-zoom"></div></div>
+  </div>
+</div>
+
+<!-- ═══ BLOCK PLOT ═══ -->
+<div class="section" id="section-blockplot">
+  <div class="chart-wrapper chart-full" style="min-height:600px"><div id="blockplot-chart"></div></div>
+</div>
+
+<!-- ═══ DRIVERS ═══ -->
+<div class="section" id="section-drivers">
+  <div class="chart-wrapper chart-full" style="min-height:320px"><div id="drv-totals"></div></div>
+  <div class="charts-container" style="margin-top:60px;">
+    <div class="chart-wrapper" style="min-height:500px"><div id="drv-w-contrib"></div></div>
+    <div class="chart-wrapper" style="min-height:500px"><div id="drv-d-contrib"></div></div>
+  </div>
+</div>
+
+<!-- ═══ GROUPED DOCUMENTATION ═══ -->
+<div class="section" id="section-grouped">
+  <div class="card" style="max-width:1200px;margin:0 auto;">
+    <div class="card-label">Category Grouping, Data Sources &amp; Filtering</div>
+
+    <div style="margin:14px 0;">
+      <h4 style="font-size:12px;font-weight:600;margin:12px 0 8px;color:var(--text);">Category Name Consolidation</h4>
+      <p style="margin:0 0 12px;font-size:13px;color:var(--text-muted);line-height:1.6;">
+        This version merges categories that were renamed over time into continuous series.
+        For example, "Education Department programs" (2005–2019) and "Dept of Education (ED)" (2019–present)
+        are merged into a single "Dept of Education (ED)" series spanning the full date range.<br><br>
+        <strong>Hard cases:</strong> Pre-2020 "Medicare" was a single line that later split into 4 HHS subcategories.
+        The old data is grouped as "Medicare (pre-2020 combined)" and kept separate from the granular post-2020 series.
+        COVID-era programs (Coronavirus Relief Fund, Emergency Rental Assistance, etc.) are <em>not</em> merged
+        because they are genuinely separate programs, not renames.
+      </p>
+    </div>
+
+    <div style="margin:14px 0; border-top:1px solid var(--border); padding-top:12px;">
+      <h4 style="font-size:12px;font-weight:600;margin:12px 0 8px;color:var(--text);">Table Filtering &amp; Tax Consolidation</h4>
+      <p style="margin:0 0 12px;font-size:13px;color:var(--text-muted);line-height:1.6;">
+        <strong>Excluded Tables:</strong><br>
+        • <strong>Table III-B</strong> — Public Debt Cash Issues/Redemptions (debt rollover; accounting-only)<br>
+        • <strong>Table V</strong> — Transfers to/from Federal Reserve Account (intragovernmental transfers)<br><br>
+        <strong>Included Tables:</strong><br>
+        • <strong>Table II</strong> — General deposits and payments (always included)<br>
+        • <strong>Table IV</strong> — Federal Tax Deposits (always included; see special handling below)<br><br>
+        <strong>Tax Data Consolidation (Feb 2023 Structural Change):</strong><br>
+        Before Feb 2023, all withheld federal taxes (income, FICA, corporate, FUTA, excise, railroad retirement)
+        were reported as a single daily lump sum called "Cash FTD's Received (Table IV)" in Table IV.<br><br>
+        After Feb 2023, these taxes were broken out individually into Table II. The categories that were
+        <em>always</em> separate (non-withheld individual income, estate &amp; gift taxes) remained in Table II
+        throughout both periods.<br><br>
+        To create continuous time series across this structural change, we merge:<br>
+        • Pre-2023 "Cash FTD's Received (Table IV)" (the lump sum)<br>
+        • Post-2023 individual tax categories (Withheld Individual/FICA, Corporate Income, FUTA, etc.)<br>
+        → into one canonical "Taxes - All FTD" series<br><br>
+        This allows valid year-over-year comparisons despite the Feb 2023 table reorganization.
+        The always-separate categories (non-withheld, estate/gift) remain as their own distinct series.
+      </p>
+    </div>
+    <div style="overflow-x:auto;">
+      <table id="grouped-table" style="width:100%;border-collapse:collapse;font-size:12px;font-family:var(--font);">
+        <thead>
+          <tr style="border-bottom:2px solid var(--text);text-align:left;">
+            <th style="padding:8px 12px;font-weight:600;">Old / Discontinued Name</th>
+            <th style="padding:8px 12px;font-weight:600;">Canonical Name (current)</th>
+          </tr>
+        </thead>
+        <tbody id="grouped-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="status-bar" id="status"></div>
+
+<script>
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  CONSTANTS                                                          ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+const COLORS = [
+  '#1f77b4','#ff7f0e','#2ca02c','#d62728','#9467bd',
+  '#8c564b','#e377c2','#7f7f7f','#bcbd22','#17becf',
+  '#aec7e8','#ffbb78','#98df8a','#ff9896','#c5b0d5',
+  '#c49c94','#f7b6d2','#c7c7c7','#dbdb8d','#9edae5',
+];
+const FORMAT_CHANGE = '2022-04-18';
+const MODE_LABELS = ['Levels ($B)', 'YoY Change ($B)', 'Shares (%)', 'Share Change (pp)'];
+const YAXIS_LABELS = ['$ Billions', '$ Billions (YoY)', '% of Total', 'pp (YoY)'];
+const PLOTLY_CFG = { responsive: true, displayModeBar: false };
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  STATE                                                              ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+let currentTab = 'explore';
+let selectedCats = new Set();
+let allCatOptions = [];
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  DATA ACCESS                                                        ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+function getRaw(typeKey, catName) {
+  const s = DTS_DATA[typeKey]?.[catName];
+  if (!s) return { dates: [], values: [] };
+  return { dates: s.dates, values: s.values };
+}
+
+function getCategories(typeKey) {
+  return Object.keys(DTS_DATA[typeKey] || {})
+    .filter(k => k !== '__TOTAL__')
+    .sort();
+}
+
+function filterByYears(dates, values, y0, y1) {
+  const d0 = y0 + '-01-01', d1 = y1 + '-12-31';
+  const fd = [], fv = [];
+  for (let i = 0; i < dates.length; i++) {
+    if (dates[i] >= d0 && dates[i] <= d1) { fd.push(dates[i]); fv.push(values[i]); }
+  }
+  return { dates: fd, values: fv };
+}
+
+function getActiveSet(typeKey, y0, y1) {
+  const cats = getCategories(typeKey);
+  const cutoff = (y1 - 1) + '-01-01';
+  const end = y1 + '-12-31';
+  const active = new Set();
+  for (const cat of cats) {
+    const s = DTS_DATA[typeKey][cat];
+    for (let i = s.dates.length - 1; i >= 0; i--) {
+      if (s.dates[i] <= end && s.dates[i] >= cutoff) { active.add(cat); break; }
+      if (s.dates[i] < cutoff) break;
+    }
+  }
+  return active;
+}
+
+function getSettings() {
+  return {
+    y0: parseInt(document.getElementById('year-start').value) || 2005,
+    y1: parseInt(document.getElementById('year-end').value) || 2026,
+    period: document.getElementById('aggregation').value,
+    rolling: parseInt(document.getElementById('rolling').value) || 1,
+    rollingType: document.getElementById('rolling-type').value,
+    activeOnly: document.getElementById('active-only').checked,
+  };
+}
+
+function lastNonNull(vals) {
+  for (let i = vals.length - 1; i >= 0; i--) {
+    if (vals[i] !== null && !isNaN(vals[i])) return vals[i];
+  }
+  return null;
+}
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  TRANSFORMS                                                         ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+function resample(dates, values, period) {
+  if (period === 'D' || dates.length === 0) return { dates: [...dates], values: [...values] };
+  const buckets = new Map();
+  for (let i = 0; i < dates.length; i++) {
+    const d = dates[i], v = values[i];
+    if (v === null || isNaN(v)) continue;
+    const yr = parseInt(d.slice(0, 4)), mo = parseInt(d.slice(5, 7)) - 1;
+    let key;
+    if (period === 'W') {
+      const dt = new Date(d + 'T00:00:00');
+      const jan1 = new Date(yr, 0, 1);
+      key = yr * 100 + Math.floor(((dt - jan1) / 86400000 + jan1.getDay()) / 7);
+    } else if (period === 'ME') { key = yr * 100 + mo; }
+    else if (period === 'QE') { key = yr * 10 + Math.floor(mo / 3); }
+    else if (period === 'YE') { key = yr; }
+    if (!buckets.has(key)) buckets.set(key, { date: d, sum: v });
+    else { const b = buckets.get(key); b.sum += v; if (d > b.date) b.date = d; }
+  }
+  const entries = [...buckets.values()].sort((a, b) => a.date.localeCompare(b.date));
+  return { dates: entries.map(e => e.date), values: entries.map(e => e.sum) };
+}
+
+function rollingSmooth(values, window, type) {
+  if (window <= 1) return values;
+  const useSum = type === 'sum';
+  const out = [];
+  for (let i = 0; i < values.length; i++) {
+    let sum = 0, cnt = 0;
+    for (let j = Math.max(0, i - window + 1); j <= i; j++) {
+      if (values[j] !== null && !isNaN(values[j])) { sum += values[j]; cnt++; }
+    }
+    out.push(cnt > 0 ? (useSum ? (cnt < window ? null : sum) : sum / cnt) : null);
+  }
+  return out;
+}
+function rollingAvg(values, window) { return rollingSmooth(values, window, 'avg'); }
+
+function findYearAgo(dates, i) {
+  const targetDate = (parseInt(dates[i].slice(0, 4)) - 1) + dates[i].slice(4);
+  let lo = 0, hi = i - 1, best = -1, bestDist = Infinity;
+  while (lo <= hi) { const mid = (lo + hi) >> 1; if (dates[mid] < targetDate) lo = mid + 1; else hi = mid - 1; }
+  for (const idx of [lo - 1, lo]) {
+    if (idx >= 0 && idx < i) {
+      const dist = Math.abs(new Date(dates[idx]) - new Date(targetDate)) / 86400000;
+      if (dist < bestDist) { bestDist = dist; best = idx; }
+    }
+  }
+  return bestDist <= 45 ? best : -1;
+}
+
+function bsearch(sortedArr, target) {
+  let lo = 0, hi = sortedArr.length - 1;
+  while (lo <= hi) { const mid = (lo + hi) >> 1; if (sortedArr[mid] === target) return mid; if (sortedArr[mid] < target) lo = mid + 1; else hi = mid - 1; }
+  for (const idx of [lo - 1, lo]) {
+    if (idx >= 0 && idx < sortedArr.length && Math.abs(new Date(sortedArr[idx]) - new Date(target)) / 86400000 <= 5) return idx;
+  }
+  return -1;
+}
+
+function applyMode(dates, values, totDates, totValues, modeIdx) {
+  if (modeIdx === 0) return values;
+  if (modeIdx === 1) {
+    return values.map((v, i) => { const p = findYearAgo(dates, i); return (p === -1 || v === null || values[p] === null) ? null : v - values[p]; });
+  }
+  if (modeIdx === 2) {
+    return dates.map((d, i) => { if (values[i] === null) return null; const t = bsearch(totDates, d); return (t === -1 || totValues[t] === 0) ? null : (values[i] / totValues[t]) * 100; });
+  }
+  if (modeIdx === 3) {
+    const shares = applyMode(dates, values, totDates, totValues, 2);
+    return shares.map((s, i) => { if (s === null) return null; const p = findYearAgo(dates, i); return (p === -1 || shares[p] === null) ? null : s - shares[p]; });
+  }
+  return values;
+}
+
+function processSeries(typeKey, catName, settings, modeIdx) {
+  let { dates, values } = getRaw(typeKey, catName);
+  ({ dates, values } = filterByYears(dates, values, settings.y0, settings.y1));
+  ({ dates, values } = resample(dates, values, settings.period));
+  values = values.map(v => v / 1000);
+  values = rollingSmooth(values, settings.rolling, settings.rollingType);
+  let totDates = [], totValues = [];
+  if (modeIdx >= 2) {
+    let t = getRaw(typeKey, '__TOTAL__');
+    t = filterByYears(t.dates, t.values, settings.y0, settings.y1);
+    t = resample(t.dates, t.values, settings.period);
+    totDates = t.dates; totValues = rollingSmooth(t.values.map(v => v / 1000), settings.rolling, settings.rollingType);
+  }
+  values = applyMode(dates, values, totDates, totValues, modeIdx);
+  return { dates, values };
+}
+
+function processTotal(typeKey, settings, modeIdx) {
+  let { dates, values } = getRaw(typeKey, '__TOTAL__');
+  ({ dates, values } = filterByYears(dates, values, settings.y0, settings.y1));
+  ({ dates, values } = resample(dates, values, settings.period));
+  values = values.map(v => v / 1000);
+  values = rollingSmooth(values, settings.rolling, settings.rollingType);
+  if (modeIdx === 2) values = values.map(() => 100);
+  else if (modeIdx === 3) values = values.map(() => 0);
+  else values = applyMode(dates, values, dates, values, modeIdx);
+  return { dates, values };
+}
+
+function computeNetTotal(settings) {
+  let w = getRaw('withdrawals', '__TOTAL__');
+  w = filterByYears(w.dates, w.values, settings.y0, settings.y1);
+  w = resample(w.dates, w.values, settings.period);
+  let d = getRaw('deposits', '__TOTAL__');
+  d = filterByYears(d.dates, d.values, settings.y0, settings.y1);
+  d = resample(d.dates, d.values, settings.period);
+  const dates = [], values = [];
+  let di = 0;
+  for (let wi = 0; wi < w.dates.length; wi++) {
+    while (di < d.dates.length && d.dates[di] < w.dates[wi]) di++;
+    if (di < d.dates.length && d.dates[di] === w.dates[wi]) {
+      dates.push(w.dates[wi]);
+      values.push((w.values[wi] - d.values[di]) / 1000);
+    }
+  }
+  return { dates, values: rollingSmooth(values, settings.rolling, settings.rollingType) };
+}
+
+function processNetTotalWithMode(settings, modeIdx) {
+  const { dates, values } = computeNetTotal(settings);
+  if (modeIdx === 0) return { dates, values };
+  if (modeIdx === 1) return { dates, values: applyMode(dates, values, dates, values, 1) };
+  return { dates, values };
+}
+
+// Get share of respective total (levels-based) for a category
+function getCatShare(typeKey, catName, settings) {
+  let cat = getRaw(typeKey, catName);
+  cat = filterByYears(cat.dates, cat.values, settings.y0, settings.y1);
+  cat = resample(cat.dates, cat.values, settings.period);
+  const catVals = rollingSmooth(cat.values.map(v => v / 1000), settings.rolling, settings.rollingType);
+  let tot = getRaw(typeKey, '__TOTAL__');
+  tot = filterByYears(tot.dates, tot.values, settings.y0, settings.y1);
+  tot = resample(tot.dates, tot.values, settings.period);
+  const totVals = rollingSmooth(tot.values.map(v => v / 1000), settings.rolling, settings.rollingType);
+  const catLast = lastNonNull(catVals);
+  const totLast = lastNonNull(totVals);
+  if (catLast === null || totLast === null || totLast === 0) return 0;
+  return Math.abs(catLast / totLast) * 100;
+}
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  PLOTLY HELPERS                                                     ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+function baseLayout(title, yLabel, yearRange) {
+  const shapes = [];
+  if (!yearRange || (FORMAT_CHANGE >= yearRange[0] + '-01-01' && FORMAT_CHANGE <= yearRange[1] + '-12-31')) {
+    shapes.push({ type: 'line', xref: 'x', yref: 'paper', x0: FORMAT_CHANGE, x1: FORMAT_CHANGE, y0: 0, y1: 1, line: { color: '#c53030', width: 1, dash: 'dash' } });
+  }
+  return {
+    font: { family: 'DM Sans', size: 12 },
+    paper_bgcolor: 'white', plot_bgcolor: 'white',
+    margin: { t: 36, b: 50, l: 65, r: 20 },
+    legend: { x: 0.01, y: 0.99, bgcolor: 'rgba(255,255,255,0.85)', font: { size: 10 }, tracegroupgap: 2 },
+    xaxis: { showgrid: true, gridcolor: '#eee', zeroline: false },
+    yaxis: { showgrid: true, gridcolor: '#eee', zeroline: true, zerolinecolor: '#ccc', title: { text: yLabel, font: { size: 11 } } },
+    hovermode: 'x unified',
+    title: { text: title, font: { size: 13, family: 'DM Sans' }, x: 0.01 },
+    shapes,
+  };
+}
+
+function stripNull(dates, values) {
+  const d = [], v = [];
+  for (let i = 0; i < dates.length; i++) { if (values[i] !== null && !isNaN(values[i])) { d.push(dates[i]); v.push(values[i]); } }
+  return { dates: d, values: v };
+}
+
+// Net-mode helpers: compute W - D per category
+function getNetCategories(y0, y1, activeOnly) {
+  let wCats = getCategories('withdrawals');
+  let dCats = getCategories('deposits');
+  if (activeOnly) {
+    const wA = getActiveSet('withdrawals', y0, y1);
+    const dA = getActiveSet('deposits', y0, y1);
+    wCats = wCats.filter(c => wA.has(c));
+    dCats = dCats.filter(c => dA.has(c));
+  }
+  return [...new Set([...wCats, ...dCats])].sort();
+}
+
+function mergeNetSeries(wSeries, dSeries) {
+  if (!wSeries && !dSeries) return { dates: [], values: [] };
+  if (!wSeries) return { dates: dSeries.dates, values: dSeries.values.map(v => v === null ? null : -v) };
+  if (!dSeries) return { dates: wSeries.dates, values: wSeries.values };
+  const dateMap = new Map();
+  for (let i = 0; i < wSeries.dates.length; i++) dateMap.set(wSeries.dates[i], [wSeries.values[i], null]);
+  for (let i = 0; i < dSeries.dates.length; i++) {
+    const e = dateMap.get(dSeries.dates[i]);
+    if (e) e[1] = dSeries.values[i];
+    else dateMap.set(dSeries.dates[i], [null, dSeries.values[i]]);
+  }
+  const sorted = [...dateMap.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+  return {
+    dates: sorted.map(e => e[0]),
+    values: sorted.map(e => { const [w, d] = e[1]; if (w === null && d === null) return null; return (w || 0) - (d || 0); }),
+  };
+}
+
+function processNetCat(cat, settings, modeIdx) {
+  const wCats = getCategories('withdrawals');
+  const dCats = getCategories('deposits');
+  const wS = wCats.includes(cat) ? processSeries('withdrawals', cat, settings, modeIdx) : null;
+  const dS = dCats.includes(cat) ? processSeries('deposits', cat, settings, modeIdx) : null;
+  return mergeNetSeries(wS, dS);
+}
+
+function makeTotalTrace(settings, modeIdx, tsType) {
+  if (tsType === 'net') {
+    const nt = processNetTotalWithMode(settings, modeIdx);
+    const nc = stripNull(nt.dates, nt.values);
+    return { x: nc.dates, y: nc.values, name: 'Total Net (W-D)', line: { color: '#1a1a1a', width: 4 }, hovertemplate: '%{y:.2f}<extra>Total Net</extra>' };
+  }
+  const t = processTotal(tsType, settings, modeIdx);
+  const tc = stripNull(t.dates, t.values);
+  const color = tsType === 'withdrawals' ? '#2563eb' : '#c53030';
+  const label = tsType === 'withdrawals' ? 'Total W' : 'Total D';
+  return { x: tc.dates, y: tc.values, name: label, line: { color, width: 4 }, hovertemplate: `%{y:.2f}<extra>${label}</extra>` };
+}
+
+function filterByZoom(traces, zoomStart) {
+  if (!zoomStart) return traces;
+  return traces.map(t => {
+    const mask = (t.x || []).map((d, i) => ({ d, v: (t.y || [])[i] })).filter(p => p.d >= zoomStart);
+    return { ...t, x: mask.map(p => p.d), y: mask.map(p => p.v) };
+  });
+}
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  TAB MANAGEMENT                                                     ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+function switchTab(tab) {
+  currentTab = tab;
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.getElementById('section-' + tab).classList.add('active');
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + tab).classList.add('active');
+  document.getElementById('ctrl-explore').style.display = tab === 'explore' ? '' : 'none';
+  document.getElementById('ctrl-ts').style.display = tab === 'ts' ? '' : 'none';
+  document.getElementById('ctrl-blockplot').style.display = tab === 'blockplot' ? '' : 'none';
+  document.getElementById('ctrl-drivers').style.display = tab === 'drivers' ? '' : 'none';
+  if (tab === 'explore') updateExplore();
+  else if (tab === 'ts') { rebuildCatOptions(); updateTimeSeries(); }
+  else if (tab === 'blockplot') updateBlockPlot();
+  else if (tab === 'drivers') { populateDriverPeriods(); updateDrivers(); }
+  else if (tab === 'grouped') populateGroupedTable();
+}
+
+function onSharedChange() {
+  if (currentTab === 'explore') updateExplore();
+  else if (currentTab === 'ts') { rebuildCatOptions(); updateTimeSeries(); }
+  else if (currentTab === 'blockplot') updateBlockPlot();
+  else if (currentTab === 'drivers') { populateDriverPeriods(); updateDrivers(); }
+}
+
+function onTsTypeChange() { selectedCats.clear(); rebuildCatOptions(); updateTimeSeries(); }
+
+function onExpTypeChange() {
+  const isNet = document.getElementById('exp-type').value === 'net';
+  document.getElementById('exp-rank-wrap').style.display = isNet ? 'flex' : 'none';
+  const countSel = document.getElementById('exp-count');
+  const hasThresh = [...countSel.options].some(o => o.value === 'threshold');
+  if (isNet && hasThresh) {
+    if (countSel.value === 'threshold') countSel.value = '10';
+    for (let i = countSel.options.length - 1; i >= 0; i--) { if (countSel.options[i].value === 'threshold') countSel.remove(i); }
+  } else if (!isNet && !hasThresh) {
+    countSel.add(new Option('Min share %', 'threshold'));
+  }
+  document.getElementById('exp-thresh-wrap').style.display =
+    (!isNet && countSel.value === 'threshold') ? 'flex' : 'none';
+  updateExplore();
+}
+
+function onExpCountChange() {
+  const isNet = document.getElementById('exp-type').value === 'net';
+  document.getElementById('exp-thresh-wrap').style.display =
+    (!isNet && document.getElementById('exp-count').value === 'threshold') ? 'flex' : 'none';
+  updateExplore();
+}
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  EXPLORE TAB                                                        ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+function updateExplore() {
+  const settings = getSettings();
+  const typeKey = document.getElementById('exp-type').value;
+  const modeIdx = parseInt(document.getElementById('exp-metric').value);
+  const rank = document.getElementById('exp-rank').value;
+  const countSel = document.getElementById('exp-count').value;
+  const threshold = parseFloat(document.getElementById('exp-threshold').value) || 2;
+
+  const catMetrics = [];
+  const catSeries = {};
+
+  if (typeKey === 'net') {
+    const cats = getNetCategories(settings.y0, settings.y1, settings.activeOnly);
+    const wSet = new Set(getCategories('withdrawals'));
+    const dSet = new Set(getCategories('deposits'));
+    for (const cat of cats) {
+      const s = processNetCat(cat, settings, modeIdx);
+      const lastVal = lastNonNull(s.values);
+      if (lastVal === null) continue;
+      let share = 0;
+      if (wSet.has(cat)) share = Math.max(share, getCatShare('withdrawals', cat, settings));
+      if (dSet.has(cat)) share = Math.max(share, getCatShare('deposits', cat, settings));
+      catMetrics.push({ cat, val: lastVal, share });
+      catSeries[cat] = s;
+    }
+  } else {
+    let cats = getCategories(typeKey);
+    if (settings.activeOnly) {
+      const active = getActiveSet(typeKey, settings.y0, settings.y1);
+      cats = cats.filter(c => active.has(c));
+    }
+    for (const cat of cats) {
+      const s = processSeries(typeKey, cat, settings, modeIdx);
+      const lastVal = lastNonNull(s.values);
+      if (lastVal === null) continue;
+      const share = getCatShare(typeKey, cat, settings);
+      catMetrics.push({ cat, val: lastVal, share });
+      catSeries[cat] = s;
+    }
+  }
+
+  // Sort
+  const isNet = typeKey === 'net';
+  if (!isNet) {
+    // W or D: always show highest
+    catMetrics.sort((a, b) => b.val - a.val);
+  } else if (rank === 'positive') {
+    catMetrics.sort((a, b) => b.val - a.val);
+  } else if (rank === 'negative') {
+    catMetrics.sort((a, b) => a.val - b.val);
+  } else {
+    catMetrics.sort((a, b) => Math.abs(b.val) - Math.abs(a.val));
+  }
+
+  // Filter
+  let top;
+  if (countSel === 'threshold') {
+    top = catMetrics.filter(m => m.share >= threshold).slice(0, 40);
+  } else {
+    top = catMetrics.slice(0, parseInt(countSel));
+  }
+
+  if (top.length === 0) {
+    Plotly.react('explore-bar', [], { ...baseLayout('No data', ''), margin: { t: 36, b: 50, l: 200, r: 20 } }, PLOTLY_CFG);
+    Plotly.react('explore-ts', [], baseLayout('No data', ''), PLOTLY_CFG);
+    return;
+  }
+
+  const typeName = typeKey === 'net' ? 'Net (W - D)' : typeKey === 'withdrawals' ? 'Withdrawals' : 'Deposits';
+
+  // Bar chart
+  const barCats = top.map(m => m.cat.length > 40 ? m.cat.slice(0, 40) + '...' : m.cat).reverse();
+  const barVals = top.map(m => m.val).reverse();
+  const barColors = isNet
+    ? barVals.map(v => v >= 0 ? '#2563eb' : '#c53030')
+    : barVals.map(() => typeKey === 'withdrawals' ? '#2563eb' : '#c53030');
+  Plotly.react('explore-bar', [{
+    type: 'bar', orientation: 'h', x: barVals, y: barCats,
+    marker: { color: barColors }, hovertemplate: '%{y}: %{x:.2f}<extra></extra>',
+  }], {
+    font: { family: 'DM Sans', size: 12 }, paper_bgcolor: 'white', plot_bgcolor: 'white',
+    margin: { t: 36, b: 50, l: 200, r: 20 },
+    xaxis: { showgrid: true, gridcolor: '#eee', zeroline: true, zerolinecolor: '#ccc', title: { text: MODE_LABELS[modeIdx], font: { size: 11 } } },
+    yaxis: { showgrid: false, automargin: true, tickfont: { size: 10 } },
+    title: { text: `${typeName} — ${MODE_LABELS[modeIdx]}`, font: { size: 13 }, x: 0.01 },
+    showlegend: false, hovermode: 'closest',
+  }, PLOTLY_CFG);
+
+  // Time series
+  const tsTraces = top.map((m, i) => {
+    const s = catSeries[m.cat];
+    const c = stripNull(s.dates, s.values);
+    return {
+      x: c.dates, y: c.values,
+      name: m.cat.length > 35 ? m.cat.slice(0, 35) + '...' : m.cat,
+      line: { color: COLORS[i % COLORS.length], width: 2 },
+      hovertemplate: '%{y:.2f}<extra>%{fullData.name}</extra>',
+    };
+  });
+  Plotly.react('explore-ts', tsTraces, baseLayout(`Top ${top.length} — ${MODE_LABELS[modeIdx]}`, YAXIS_LABELS[modeIdx]), PLOTLY_CFG);
+
+  document.getElementById('status').textContent = `${top.length} categories shown · ${catMetrics.length} total in range`;
+}
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  TIME SERIES TAB                                                    ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+function rebuildCatOptions() {
+  const settings = getSettings();
+  const tsType = document.getElementById('ts-type').value;
+  let opts;
+  if (tsType === 'net') {
+    opts = getNetCategories(settings.y0, settings.y1, settings.activeOnly);
+  } else {
+    let cats = getCategories(tsType);
+    if (settings.activeOnly) { const a = getActiveSet(tsType, settings.y0, settings.y1); cats = cats.filter(c => a.has(c)); }
+    opts = cats;
+  }
+  allCatOptions = opts;
+  for (const c of [...selectedCats]) { if (!opts.includes(c)) selectedCats.delete(c); }
+  renderCatList(); renderSelectedTags();
+}
+
+function renderCatList() {
+  const search = document.getElementById('cat-search').value.toLowerCase();
+  const filtered = search ? allCatOptions.filter(c => c.toLowerCase().includes(search)) : allCatOptions;
+  document.getElementById('cat-list').innerHTML = filtered.map(c => {
+    const checked = selectedCats.has(c) ? 'checked' : '';
+    const esc = c.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    return `<label><input type="checkbox" value="${esc}" ${checked} onchange="toggleCat(this)">${c}</label>`;
+  }).join('');
+}
+
+function renderSelectedTags() {
+  const el = document.getElementById('selected-tags');
+  if (selectedCats.size === 0) { el.innerHTML = ''; return; }
+  el.innerHTML = [...selectedCats].map(c => {
+    const esc = c.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    return `<span class="tag">${c}<button onclick="removeCat('${esc}')">&#215;</button></span>`;
+  }).join('');
+}
+
+function toggleCat(cb) { if (cb.checked) selectedCats.add(cb.value); else selectedCats.delete(cb.value); renderSelectedTags(); updateTimeSeries(); }
+function removeCat(name) { selectedCats.delete(name); renderCatList(); renderSelectedTags(); updateTimeSeries(); }
+function clearAllCats() { selectedCats.clear(); renderCatList(); renderSelectedTags(); updateTimeSeries(); }
+
+function updateTimeSeries() {
+  const baseSettings = getSettings(); // shared agg, rolling, activeOnly
+  const tsType = document.getElementById('ts-type').value;
+  const modeIdx = parseInt(document.getElementById('ts-mode').value);
+  const showTotal = document.getElementById('ts-show-total').checked;
+
+  const leftY0 = parseInt(document.getElementById('ts-left-y0').value) || 2005;
+  const leftY1 = parseInt(document.getElementById('ts-left-y1').value) || 2026;
+  const rightY0 = parseInt(document.getElementById('ts-right-y0').value) || 2023;
+  const rightY1 = parseInt(document.getElementById('ts-right-y1').value) || 2026;
+
+  const leftSettings = { ...baseSettings, y0: leftY0, y1: leftY1 };
+  const rightSettings = { ...baseSettings, y0: rightY0, y1: rightY1 };
+
+  const catArr = [...selectedCats];
+
+  // Build traces for a given settings object
+  function buildPanelTraces(settings) {
+    const totalTraces = showTotal ? [makeTotalTrace(settings, modeIdx, tsType)] : [];
+    const catTraces = [];
+    for (let i = 0; i < catArr.length; i++) {
+      const catStr = catArr[i];
+      let s;
+      if (tsType === 'net') {
+        s = processNetCat(catStr, settings, modeIdx);
+      } else {
+        s = processSeries(tsType, catStr, settings, modeIdx);
+      }
+      const c = stripNull(s.dates, s.values);
+      catTraces.push({
+        x: c.dates, y: c.values,
+        name: catStr.length > 45 ? catStr.slice(0, 45) + '...' : catStr,
+        line: { color: COLORS[i % COLORS.length], width: 2 },
+        hovertemplate: '%{y:.2f}<extra>%{fullData.name}</extra>',
+      });
+    }
+    const sumTrace = buildSumTrace(catArr, tsType, settings, modeIdx);
+    return { totalTraces, catTraces, sumTrace };
+  }
+
+  const left = buildPanelTraces(leftSettings);
+  const right = buildPanelTraces(rightSettings);
+
+  // Top row: Sum charts
+  const leftSumTraces = [...left.totalTraces];
+  if (left.sumTrace) leftSumTraces.push(left.sumTrace);
+  const rightSumTraces = [...right.totalTraces];
+  if (right.sumTrace) rightSumTraces.push(right.sumTrace);
+
+  Plotly.react('ts-sum-full', leftSumTraces,
+    baseLayout(`Sum of ${catArr.length} — ${leftY0}–${leftY1}`, YAXIS_LABELS[modeIdx], [leftY0, leftY1]), PLOTLY_CFG);
+  Plotly.react('ts-sum-zoom', rightSumTraces,
+    baseLayout(`Sum — ${rightY0}–${rightY1}`, YAXIS_LABELS[modeIdx], [rightY0, rightY1]), PLOTLY_CFG);
+
+  // Bottom row: Individual charts
+  const leftIndTraces = [...left.totalTraces, ...left.catTraces];
+  const rightIndTraces = [...right.totalTraces, ...right.catTraces];
+
+  Plotly.react('ts-ind-full', leftIndTraces,
+    baseLayout(`Individual — ${leftY0}–${leftY1}`, YAXIS_LABELS[modeIdx], [leftY0, leftY1]), PLOTLY_CFG);
+  Plotly.react('ts-ind-zoom', rightIndTraces,
+    baseLayout(`Individual — ${rightY0}–${rightY1}`, YAXIS_LABELS[modeIdx], [rightY0, rightY1]), PLOTLY_CFG);
+
+  document.getElementById('status').textContent = `${selectedCats.size} categories selected · ${MODE_LABELS[modeIdx]}`;
+}
+
+function buildSumTrace(catArr, tsType, settings, modeIdx) {
+  if (catArr.length === 0) return null;
+  // Sum raw levels first, then apply mode
+  const allSeries = [];
+  for (const catStr of catArr) {
+    let s;
+    if (tsType === 'net') {
+      s = processNetCat(catStr, settings, 0); // levels for summing
+    } else {
+      s = processSeries(tsType, catStr, settings, 0);
+    }
+    allSeries.push(s);
+  }
+
+  // Collect all dates and sum
+  const dateMap = new Map();
+  for (const s of allSeries) {
+    for (let i = 0; i < s.dates.length; i++) {
+      if (s.values[i] !== null && !isNaN(s.values[i])) {
+        dateMap.set(s.dates[i], (dateMap.get(s.dates[i]) || 0) + s.values[i]);
+      }
+    }
+  }
+  const sorted = [...dateMap.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+  if (sorted.length === 0) return null;
+
+  let dates = sorted.map(e => e[0]);
+  let values = sorted.map(e => e[1]);
+
+  // Apply mode transform to the summed series
+  if (modeIdx > 0) {
+    // Need total for shares
+    const tk = tsType === 'net' ? 'withdrawals' : tsType;
+    let totDates = [], totValues = [];
+    if (modeIdx >= 2) {
+      let t = getRaw(tk, '__TOTAL__');
+      t = filterByYears(t.dates, t.values, settings.y0, settings.y1);
+      t = resample(t.dates, t.values, settings.period);
+      totDates = t.dates; totValues = rollingSmooth(t.values.map(v => v / 1000), settings.rolling, settings.rollingType);
+    }
+    values = applyMode(dates, values, totDates, totValues, modeIdx);
+  }
+
+  const c = stripNull(dates, values);
+  return {
+    x: c.dates, y: c.values, name: `Sum (${catArr.length})`,
+    line: { color: '#ff7f0e', width: 3 },
+    hovertemplate: '%{y:.2f}<extra>Sum of selected</extra>',
+  };
+}
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  BLOCK PLOT TAB                                                     ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+function updateBlockPlot() {
+  const settings = getSettings();
+  const typeKey = document.getElementById('bp-type').value;
+  const years = [];
+  for (let y = settings.y0; y <= settings.y1; y++) years.push(y);
+
+  const catTotals = [];
+
+  if (typeKey === 'net') {
+    const allCats = [...new Set([...getCategories('withdrawals'), ...getCategories('deposits')])];
+    for (const cat of allCats) {
+      const annual = {};
+      const wS = getRaw('withdrawals', cat);
+      for (let i = 0; i < wS.dates.length; i++) {
+        const yr = parseInt(wS.dates[i].slice(0, 4));
+        if (yr >= settings.y0 && yr <= settings.y1) annual[yr] = (annual[yr] || 0) + wS.values[i];
+      }
+      const dS = getRaw('deposits', cat);
+      for (let i = 0; i < dS.dates.length; i++) {
+        const yr = parseInt(dS.dates[i].slice(0, 4));
+        if (yr >= settings.y0 && yr <= settings.y1) annual[yr] = (annual[yr] || 0) - dS.values[i];
+      }
+      if (Object.keys(annual).length === 0) continue;
+      const avg = Object.values(annual).reduce((a, b) => a + b, 0) / Math.max(1, Object.keys(annual).length);
+      catTotals.push({ cat, annual, avg: Math.abs(avg) });
+    }
+  } else {
+    const cats = getCategories(typeKey);
+    for (const cat of cats) {
+      const s = getRaw(typeKey, cat);
+      const annual = {};
+      for (let i = 0; i < s.dates.length; i++) {
+        const yr = parseInt(s.dates[i].slice(0, 4));
+        if (yr >= settings.y0 && yr <= settings.y1) annual[yr] = (annual[yr] || 0) + s.values[i];
+      }
+      const avg = Object.values(annual).reduce((a, b) => a + b, 0) / Math.max(1, Object.keys(annual).length);
+      catTotals.push({ cat, annual, avg: Math.abs(avg) });
+    }
+  }
+
+  catTotals.sort((a, b) => b.avg - a.avg);
+  const topCats = catTotals.slice(0, 60);
+
+  const zData = [], hoverText = [];
+  const yLabels = topCats.map(c => c.cat.length > 45 ? c.cat.slice(0, 45) + '...' : c.cat);
+
+  for (const c of topCats) {
+    const row = [], hrow = [];
+    for (const yr of years) {
+      const v = (c.annual[yr] || 0) / 1000;
+      row.push(v > 0 ? Math.log10(v + 0.01) : (v < 0 ? -Math.log10(Math.abs(v) + 0.01) : 0));
+      hrow.push(`${c.cat}<br>${yr}: $${v.toFixed(1)}B`);
+    }
+    zData.push(row); hoverText.push(hrow);
+  }
+
+  const isNet = typeKey === 'net';
+  Plotly.react('blockplot-chart', [{
+    z: zData, x: years.map(String), y: yLabels, type: 'heatmap',
+    colorscale: isNet ? 'RdBu' : (typeKey === 'withdrawals' ? [[0,'#ffffff'],[1,'#2563eb']] : [[0,'#ffffff'],[1,'#c53030']]),
+    reversescale: isNet,
+    hoverinfo: 'text', text: hoverText, showscale: true,
+    colorbar: { title: 'log $B', titleside: 'right' },
+    zmid: isNet ? 0 : undefined,
+  }], {
+    font: { family: 'DM Sans', size: 12 }, paper_bgcolor: 'white', plot_bgcolor: 'white',
+    margin: { t: 36, b: 50, l: 300, r: 80 },
+    title: { text: `Annual $B — ${typeKey === 'net' ? 'Net (W-D)' : typeKey === 'withdrawals' ? 'Withdrawals' : 'Deposits'}`, font: { size: 13 }, x: 0.01 },
+    xaxis: { dtick: 1 }, yaxis: { automargin: true },
+  }, PLOTLY_CFG);
+
+  document.getElementById('status').textContent = `${topCats.length} categories · ${years.length} years`;
+}
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  DRIVERS TAB                                                        ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+function onDriversAggChange() { populateDriverPeriods(); updateDrivers(); }
+
+function populateDriverPeriods() {
+  const settings = getSettings();
+  const agg = document.getElementById('drv-agg').value;
+
+  let { dates, values } = getRaw('withdrawals', '__TOTAL__');
+  ({ dates, values } = filterByYears(dates, values, settings.y0, settings.y1));
+  const resampled = resample(dates, values, agg);
+
+  const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const periods = resampled.dates.map(d => {
+    let label;
+    if (agg === 'YE') label = d.slice(0, 4);
+    else if (agg === 'QE') {
+      const mo = parseInt(d.slice(5, 7));
+      label = `${d.slice(0, 4)}-Q${Math.ceil(mo / 3)}`;
+    } else if (agg === 'ME') {
+      label = `${months[parseInt(d.slice(5, 7)) - 1]} ${d.slice(0, 4)}`;
+    } else {
+      label = d;
+    }
+    return { date: d, label };
+  });
+
+  const selA = document.getElementById('drv-period-a');
+  const selB = document.getElementById('drv-period-b');
+  const prevA = selA.value, prevB = selB.value;
+
+  selA.innerHTML = periods.map(p => `<option value="${p.date}">${p.label}</option>`).join('');
+  selB.innerHTML = periods.map(p => `<option value="${p.date}">${p.label}</option>`).join('');
+
+  if (periods.length >= 2) {
+    if ([...selA.options].some(o => o.value === prevA)) { selA.value = prevA; }
+    else {
+      const last = periods.length - 1;
+      let defA = agg === 'YE' ? last - 1 : agg === 'QE' ? last - 4 : agg === 'ME' ? last - 12 : last - 52;
+      selA.selectedIndex = Math.max(0, defA);
+    }
+    if ([...selB.options].some(o => o.value === prevB)) { selB.value = prevB; }
+    else { selB.selectedIndex = periods.length - 1; }
+  }
+}
+
+function computeContributions(typeKey, agg, periodA, periodB, y0, y1, rolling, rollingType) {
+  const cats = getCategories(typeKey);
+
+  let total = getRaw(typeKey, '__TOTAL__');
+  total = filterByYears(total.dates, total.values, y0, y1);
+  total = resample(total.dates, total.values, agg);
+  const totalVals = rollingSmooth(total.values, rolling, rollingType);
+  const totalMap = new Map(total.dates.map((d, i) => [d, totalVals[i] / 1000]));
+  const totalA = totalMap.get(periodA) || 0;
+  const totalB = totalMap.get(periodB) || 0;
+
+  if (totalA === 0) return { contributions: [], totalA, totalB, totalChange: totalB - totalA };
+
+  const contributions = [];
+  for (const cat of cats) {
+    let s = getRaw(typeKey, cat);
+    s = filterByYears(s.dates, s.values, y0, y1);
+    s = resample(s.dates, s.values, agg);
+    const smoothed = rollingSmooth(s.values, rolling, rollingType);
+    const catMap = new Map(s.dates.map((d, i) => [d, smoothed[i] / 1000]));
+    const catA = catMap.get(periodA) || 0;
+    const catB = catMap.get(periodB) || 0;
+    const change = catB - catA;
+    const contrib = (change / Math.abs(totalA)) * 100;
+    if (Math.abs(contrib) < 0.001) continue;
+    contributions.push({ cat, valA: catA, valB: catB, change, contrib });
+  }
+
+  contributions.sort((a, b) => Math.abs(b.contrib) - Math.abs(a.contrib));
+  return { contributions, totalA, totalB, totalChange: totalB - totalA };
+}
+
+function updateDrivers() {
+  const settings = getSettings();
+  const agg = document.getElementById('drv-agg').value;
+  const periodA = document.getElementById('drv-period-a').value;
+  const periodB = document.getElementById('drv-period-b').value;
+  const topN = parseInt(document.getElementById('drv-count').value) || 10;
+
+  if (!periodA || !periodB) return;
+
+  // Top chart: W / D / Net totals (use shared settings for agg/rolling)
+  const wTotal = processTotal('withdrawals', settings, 0);
+  const dTotal = processTotal('deposits', settings, 0);
+  const netTotal = computeNetTotal(settings);
+
+  const wc = stripNull(wTotal.dates, wTotal.values);
+  const dc = stripNull(dTotal.dates, dTotal.values);
+  const nc = stripNull(netTotal.dates, netTotal.values);
+
+  const totalTraces = [
+    { x: wc.dates, y: wc.values, name: 'Total W', line: { color: '#2563eb', width: 3 }, hovertemplate: '%{y:.2f}<extra>Total W</extra>' },
+    { x: dc.dates, y: dc.values, name: 'Total D', line: { color: '#c53030', width: 3 }, hovertemplate: '%{y:.2f}<extra>Total D</extra>' },
+    { x: nc.dates, y: nc.values, name: 'Net (W-D)', line: { color: '#1a1a1a', width: 3 }, hovertemplate: '%{y:.2f}<extra>Net</extra>' },
+  ];
+
+  const topLayout = baseLayout('Totals — W / D / Net', '$ Billions');
+  topLayout.shapes.push(
+    { type: 'line', xref: 'x', yref: 'paper', x0: periodA, x1: periodA, y0: 0, y1: 1, line: { color: '#2d5a27', width: 2, dash: 'dot' } },
+    { type: 'line', xref: 'x', yref: 'paper', x0: periodB, x1: periodB, y0: 0, y1: 1, line: { color: '#ff7f0e', width: 2, dash: 'dot' } },
+  );
+  topLayout.margin.b = 30;
+  Plotly.react('drv-totals', totalTraces, topLayout, PLOTLY_CFG);
+
+  // Contributions
+  const wResult = computeContributions('withdrawals', agg, periodA, periodB, settings.y0, settings.y1, settings.rolling, settings.rollingType);
+  const dResult = computeContributions('deposits', agg, periodA, periodB, settings.y0, settings.y1, settings.rolling, settings.rollingType);
+
+  const aLabel = document.getElementById('drv-period-a').selectedOptions[0]?.text || periodA;
+  const bLabel = document.getElementById('drv-period-b').selectedOptions[0]?.text || periodB;
+
+  function plotContrib(divId, result, title, topN) {
+    const top = result.contributions.slice(0, topN);
+    const cats = top.map(c => c.cat.length > 30 ? c.cat.slice(0, 30) + '…' : c.cat);
+    const vals = top.map(c => c.contrib);
+    const colors = vals.map(v => v >= 0 ? '#2563eb' : '#c53030');
+    const hoverText = top.map(c =>
+      `${c.cat}<br>A: $${c.valA.toFixed(2)}B → B: $${c.valB.toFixed(2)}B<br>Δ: $${c.change.toFixed(2)}B (${c.contrib.toFixed(2)}pp)`
+    );
+
+    Plotly.react(divId, [{
+      type: 'bar', x: cats, y: vals,
+      marker: { color: colors },
+      hoverinfo: 'text', hovertext: hoverText, textposition: 'none',
+    }], {
+      font: { family: 'DM Sans', size: 12 }, paper_bgcolor: 'white', plot_bgcolor: 'white',
+      margin: { t: 40, b: 150, l: 60, r: 20 },
+      xaxis: { showgrid: false, tickangle: -45, tickfont: { size: 9 }, automargin: true },
+      yaxis: { showgrid: true, gridcolor: '#eee', zeroline: true, zerolinecolor: '#999',
+        title: { text: 'Contribution (pp)', font: { size: 11 } } },
+      title: { text: `${title}: ${aLabel} → ${bLabel}`, font: { size: 12 }, x: 0.01 },
+      showlegend: false, hovermode: 'closest',
+    }, PLOTLY_CFG);
+  }
+
+  const wPct = wResult.totalA !== 0 ? ((wResult.totalB / wResult.totalA - 1) * 100).toFixed(1) : '—';
+  const dPct = dResult.totalA !== 0 ? ((dResult.totalB / dResult.totalA - 1) * 100).toFixed(1) : '—';
+
+  plotContrib('drv-w-contrib', wResult, `W Drivers (Δ$${wResult.totalChange.toFixed(1)}B, ${wPct}%)`, topN);
+  plotContrib('drv-d-contrib', dResult, `D Drivers (Δ$${dResult.totalChange.toFixed(1)}B, ${dPct}%)`, topN);
+
+  document.getElementById('status').textContent =
+    `W: $${wResult.totalA.toFixed(1)}B → $${wResult.totalB.toFixed(1)}B (${wPct}%) · ` +
+    `D: $${dResult.totalA.toFixed(1)}B → $${dResult.totalB.toFixed(1)}B (${dPct}%)`;
+}
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  GROUPED DOCUMENTATION TABLE                                        ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+// Single source of truth: category_map.json, embedded by dts_data_prep_grouped.py.
+const CATEGORY_MAPPINGS = (DTS_DATA.metadata && DTS_DATA.metadata.category_map) || [];
+
+let groupedTablePopulated = false;
+
+function populateGroupedTable() {
+  if (groupedTablePopulated) return;
+  groupedTablePopulated = true;
+
+  const tbody = document.getElementById('grouped-tbody');
+  const rows = CATEGORY_MAPPINGS.map(m => {
+    const note = m.note ? ` <span style="color:var(--text-muted);font-style:italic">(${m.note})</span>` : '';
+    return `<tr style="border-bottom:1px solid #eee;">
+      <td style="padding:6px 12px;color:var(--red);font-family:var(--mono);font-size:11px;">${m.old}</td>
+      <td style="padding:6px 12px;font-family:var(--mono);font-size:11px;">${m.canonical}${note}</td>
+    </tr>`;
+  }).join('');
+  tbody.innerHTML = rows;
+
+  document.getElementById('status').textContent =
+    `${CATEGORY_MAPPINGS.length} category mappings applied to build continuous series`;
+}
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  EXPORTS                                                            ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+function downloadImage() {
+  const ids = { explore: ['explore-bar', 'explore-ts'], ts: ['ts-sum-full', 'ts-ind-full'], blockplot: ['blockplot-chart'], drivers: ['drv-w-contrib', 'drv-d-contrib'] }[currentTab] || [];
+  if (ids.length === 1) {
+    Plotly.downloadImage(ids[0], { format: 'png', width: 1400, height: 700, scale: 2, filename: 'dts_' + currentTab });
+  } else if (ids.length === 2) {
+    Promise.all([
+      Plotly.toImage(ids[0], { format: 'png', width: 800, height: 500, scale: 2 }),
+      Plotly.toImage(ids[1], { format: 'png', width: 800, height: 500, scale: 2 }),
+    ]).then(([img1, img2]) => {
+      const canvas = document.createElement('canvas');
+      canvas.width = 3200; canvas.height = 1000;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, 3200, 1000);
+      const i1 = new Image(), i2 = new Image();
+      i1.onload = () => { ctx.drawImage(i1, 0, 0, 1600, 1000);
+        i2.onload = () => { ctx.drawImage(i2, 1600, 0, 1600, 1000);
+          const link = document.createElement('a'); link.download = `dts_${currentTab}.png`; link.href = canvas.toDataURL('image/png'); link.click();
+        }; i2.src = img2; }; i1.src = img1;
+    });
+  }
+}
+
+function downloadCSV() {
+  const settings = getSettings();
+  let typeKey = currentTab === 'blockplot' ? document.getElementById('bp-type').value
+    : currentTab === 'explore' ? document.getElementById('exp-type').value
+    : document.getElementById('ts-type').value;
+  if (typeKey === 'net') typeKey = 'withdrawals';
+  const modeIdx = currentTab === 'explore' ? parseInt(document.getElementById('exp-metric').value)
+    : currentTab === 'ts' ? parseInt(document.getElementById('ts-mode').value) : 0;
+  const cats = getCategories(typeKey);
+  const allDates = new Set(), catData = {};
+  for (const cat of cats.slice(0, 50)) {
+    const s = processSeries(typeKey, cat, settings, modeIdx); catData[cat] = {};
+    for (let i = 0; i < s.dates.length; i++) { if (s.values[i] !== null && !isNaN(s.values[i])) { catData[cat][s.dates[i]] = s.values[i]; allDates.add(s.dates[i]); } }
+  }
+  const sorted = [...allDates].sort();
+  const header = 'date,' + Object.keys(catData).map(c => '"' + c.replace(/"/g, '""') + '"').join(',');
+  const rows = sorted.map(d => d + ',' + Object.keys(catData).map(c => catData[c][d] !== undefined ? catData[c][d].toFixed(2) : '').join(','));
+  const blob = new Blob([header + '\n' + rows.join('\n')], { type: 'text/csv' });
+  const link = document.createElement('a'); link.download = `dts_${typeKey}_${MODE_LABELS[modeIdx].replace(/[^a-zA-Z0-9]/g, '_')}.csv`; link.href = URL.createObjectURL(blob); link.click();
+}
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  LIVE UPDATE FROM API                                               ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+const API_URL = 'https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash';
+
+// Exclusions come from category_map.py via DTS_DATA.metadata (single source).
+const EXCLUDE_CATS = new Set((DTS_DATA.metadata && DTS_DATA.metadata.exclude_cats) || []);
+const EXCLUDE_RE = new RegExp((DTS_DATA.metadata && DTS_DATA.metadata.exclude_re) || 'Table III|Table V\\b');
+
+// Resolved old -> canonical lookup (chains already followed), same source as above.
+const CATEGORY_MAP = Object.fromEntries(CATEGORY_MAPPINGS.map(m => [m.old, m.canonical]));
+
+function mapCategory(cat) {
+  if (cat.startsWith('Change in Balance of Uncollected Funds')) return 'Change in Balance of Uncollected Funds';
+  if (CATEGORY_MAP[cat]) return CATEGORY_MAP[cat];
+  const k = normKey(cat);
+  return KNOWN_BY_KEY[k] || cat;
+}
+// B9: a re-spelled line (case, whitespace, dashes) resolves to the spelling already in the data.
+function normKey(s) { return String(s).replace(/[\u2012\u2013\u2014]/g, '-').replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase(); }
+const KNOWN_BY_KEY = {};
+for (const side of ['withdrawals', 'deposits']) for (const name of Object.keys(DTS_DATA[side] || {})) KNOWN_BY_KEY[normKey(name)] = name;
+for (const m of CATEGORY_MAPPINGS) KNOWN_BY_KEY[normKey(m.old)] = m.canonical;
+
+function setUpdateStatus(msg) {
+  const el = document.getElementById('update-status');
+  if (msg) { el.textContent = msg; el.style.display = ''; }
+  else { el.textContent = ''; el.style.display = 'none'; }
+}
+
+async function fetchUpdate() {
+  const btn = document.getElementById('btn-update');
+  btn.disabled = true;
+  btn.textContent = 'Updating…';
+
+  try {
+    // Parse last date from metadata
+    const rangeStr = DTS_DATA.metadata.date_range;
+    const lastDate = rangeStr.split(' to ')[1];
+    setUpdateStatus(`Fetching data after ${lastDate}…`);
+
+    // Fetch all pages of new data
+    const allRows = [];
+    let page = 1;
+    let totalPages = 1;
+    while (page <= totalPages) {
+      const params = new URLSearchParams({
+        fields: 'record_date,transaction_catg,transaction_type,transaction_today_amt',
+        'filter': `record_date:gt:${lastDate}`,
+        'page[size]': '10000',
+        'page[number]': String(page),
+      });
+      const resp = await fetch(`${API_URL}?${params}`);
+      if (!resp.ok) throw new Error(`API error: ${resp.status}`);
+      const json = await resp.json();
+      allRows.push(...json.data);
+      totalPages = json.meta?.['total-pages'] || 1;
+      setUpdateStatus(`Fetched page ${page}/${totalPages} (${allRows.length} rows)…`);
+      page++;
+    }
+
+    if (allRows.length === 0) {
+      setUpdateStatus('Already up to date — no new data.');
+      btn.disabled = false;
+      btn.textContent = '✓ Up to date';
+      setTimeout(() => { btn.textContent = '↻ Update Data'; }, 3000);
+      return;
+    }
+
+    // Process and merge new rows
+    let added = 0;
+    const newMaxDate = { val: lastDate };
+
+    for (const row of allRows) {
+      const cat = row.transaction_catg;
+      const amt = parseFloat(row.transaction_today_amt);
+      const date = row.record_date;
+      const txType = row.transaction_type;
+
+      // Exclusion filters
+      if (isNaN(amt)) continue;
+      if (EXCLUDE_CATS.has(cat)) continue;
+      if (EXCLUDE_RE.test(cat)) continue;
+
+      // Map category
+      const mapped = mapCategory(cat);
+
+      // Determine type key (API may return singular or plural)
+      let typeKey;
+      if (txType.startsWith('Withdraw')) typeKey = 'withdrawals';
+      else if (txType.startsWith('Deposit')) typeKey = 'deposits';
+      else continue;
+
+      // Ensure category exists
+      if (!DTS_DATA[typeKey][mapped]) {
+        DTS_DATA[typeKey][mapped] = { dates: [], values: [] };
+      }
+
+      // Append (data is date-sorted from API)
+      const series = DTS_DATA[typeKey][mapped];
+      const lastIdx = series.dates.length - 1;
+      if (lastIdx >= 0 && series.dates[lastIdx] === date) {
+        // Same date — add to existing (multiple categories merge into one date)
+        series.values[lastIdx] += amt;
+      } else {
+        series.dates.push(date);
+        series.values.push(amt);
+      }
+
+      // Update __TOTAL__
+      if (!DTS_DATA[typeKey]['__TOTAL__']) {
+        DTS_DATA[typeKey]['__TOTAL__'] = { dates: [], values: [] };
+      }
+      const total = DTS_DATA[typeKey]['__TOTAL__'];
+      const tLastIdx = total.dates.length - 1;
+      if (tLastIdx >= 0 && total.dates[tLastIdx] === date) {
+        total.values[tLastIdx] += amt;
+      } else {
+        total.dates.push(date);
+        total.values.push(0 + amt);
+      }
+
+      if (date > newMaxDate.val) newMaxDate.val = date;
+      added++;
+    }
+
+    // Round values for newly added dates (match precision of original data)
+    for (const typeKey of ['withdrawals', 'deposits']) {
+      for (const cat of Object.keys(DTS_DATA[typeKey])) {
+        const s = DTS_DATA[typeKey][cat];
+        for (let i = s.values.length - 1; i >= 0; i--) {
+          if (s.dates[i] <= lastDate) break;
+          s.values[i] = Math.round(s.values[i] * 10) / 10;
+        }
+      }
+    }
+
+    // Update metadata
+    DTS_DATA.metadata.date_range = rangeStr.split(' to ')[0] + ' to ' + newMaxDate.val;
+    DTS_DATA.metadata.n_withdrawal_cats = Object.keys(DTS_DATA.withdrawals).filter(k => k !== '__TOTAL__').length;
+    DTS_DATA.metadata.n_deposit_cats = Object.keys(DTS_DATA.deposits).filter(k => k !== '__TOTAL__').length;
+    DTS_DATA.metadata.generated = new Date().toISOString().slice(0, 16).replace('T', ' ');
+
+    // Update header
+    const m = DTS_DATA.metadata;
+    document.getElementById('meta-info').textContent =
+      `${m.n_withdrawal_cats} W + ${m.n_deposit_cats} D categories · ${m.date_range} · generated ${m.generated}`;
+
+    // Refresh current view
+    refreshCurrentTab();
+
+    const newDays = new Set(allRows.map(r => r.record_date)).size;
+    setUpdateStatus(`Added ${newDays} new day(s) through ${newMaxDate.val}`);
+    btn.textContent = '✓ Updated';
+    setTimeout(() => { btn.textContent = '↻ Update Data'; setUpdateStatus(''); }, 5000);
+
+  } catch (err) {
+    setUpdateStatus('Error: ' + err.message);
+    btn.textContent = '↻ Update Data';
+    console.error('Update failed:', err);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function refreshCurrentTab() {
+  if (currentTab === 'explore') updateExplore();
+  else if (currentTab === 'ts') updateTimeSeries();
+  else if (currentTab === 'blockplot') updateBlockPlot();
+  else if (currentTab === 'drivers') updateDrivers();
+}
+
+// ╔══════════════════════════════════════════════════════════════════════╗
+// ║  INIT                                                               ║
+// ╚══════════════════════════════════════════════════════════════════════╝
+
+function init() {
+  if (typeof DTS_DATA === 'undefined') {
+    document.getElementById('status').textContent = 'ERROR: dts_data.js not found. Run: python dts_data_prep.py';
+    return;
+  }
+  const m = DTS_DATA.metadata;
+  document.getElementById('meta-info').textContent =
+    `${m.n_withdrawal_cats} W + ${m.n_deposit_cats} D categories · ${m.date_range} · generated ${m.generated}`;
+  updateExplore();
+}
+
+window.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
